@@ -16,6 +16,7 @@ import {
 } from "@/lib/lobby/presence";
 import { getMode, type ModeId } from "@/lib/modes";
 import { usePreload3D } from "@/components/penal/usePreload3D";
+import { trackLeave } from "@/lib/lobby/pendingLeave";
 import { Page } from "@/components/ui/Page";
 import { TeamMark } from "@/components/common/TeamMark";
 
@@ -98,12 +99,19 @@ export function Lobby({ code, modeId, startsAt, serverNow, userId, username, fav
   useEffect(() => {
     if (!started) return;
     let active = true;
+    let polls = 0;
     const poll = async () => {
       const { data } = await supabase.rpc("get_active_tournament");
       if (!active) return;
       if ((data as { tournament_id?: string } | null)?.tournament_id) {
         navPush("/partido");
+        return;
       }
+      // Cada ~3,5 s sin torneo: ¿la sala se canceló (te sacaron, quedó vacía)? → a Jugar con el aviso,
+      // en vez de "Armando torneo…" para siempre.
+      if (++polls % 5 !== 0) return;
+      const { data: room } = await supabase.from("rooms").select("status").eq("code", code).maybeSingle();
+      if (active && (!room || room.status === "cancelled")) navPush("/jugar?aviso=room_cancelled");
     };
     void poll();
     // Poll rápido (700ms): apenas el server arma el torneo, saltar a /partido para no comerse parte
@@ -113,17 +121,20 @@ export function Lobby({ code, modeId, startsAt, serverNow, userId, username, fav
       active = false;
       clearInterval(id);
     };
-  }, [started, supabase, navPush]);
+  }, [started, supabase, navPush, code]);
 
-  // Salir navega YA (feedback 14/11: "volver tarda un montón"); el leave corre en paralelo y, si se
-  // perdiera, la sala igual arranca sin vos (quedás como desconectado: respuestas al azar).
+  // Salir navega YA (feedback 14/11: "volver tarda un montón"); el leave corre en paralelo y Jugar lo
+  // espera antes de buscar sala (`trackLeave`). El RPC va primero: el canal se cierra igual al desmontar.
   function onLeave() {
     setLeaving(true);
     const channel = channelRef.current;
-    navLeave("/jugar", async () => {
-      if (channel) await supabase.removeChannel(channel);
-      await supabase.rpc("leave_room", { p_code: code });
-    }, { refresh: true });
+    navLeave("/jugar", () =>
+      trackLeave(
+        (async () => {
+          await supabase.rpc("leave_room", { p_code: code });
+          if (channel) await supabase.removeChannel(channel);
+        })(),
+      ), { refresh: true });
   }
 
   async function onCopy() {

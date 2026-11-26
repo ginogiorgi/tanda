@@ -5,5 +5,7 @@
  * el documento.
  */
 export default function GameLayout({ children }: { children: React.ReactNode }) {
-  return <main className="flex w-full flex-1 flex-col pb-[env(safe-area-inset-bottom)]">{children}</main>;
+  // Sin padding de área segura acá: sumaba alto al viewport del stage → scroll y franja de papel abajo.
+  // Lo que se toca va dentro del stage con su propio margen (`bottom-[max(4%,env(safe-area-inset-bottom))]`).
+  return <main className="flex w-full flex-1 flex-col">{children}</main>;
 }

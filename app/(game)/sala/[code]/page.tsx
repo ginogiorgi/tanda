@@ -36,6 +36,8 @@ export default async function SalaPage({
   const { data: fav } = room && !user.isAnonymous ? await supabase.rpc("lobby_favorite", { p_mode: room.mode_id }) : { data: null };
   if (!room) redirect("/jugar?aviso=room_not_found");
   if (room.status === "cancelled") redirect("/jugar?aviso=room_cancelled");
+  // Sos miembro y el torneo ya arrancó (volviste a la sala, o "Jugar" te reanudó) → al partido.
+  if (room.status !== "lobby") redirect("/partido");
 
   return (
     <div className="flex w-full flex-1 flex-col">

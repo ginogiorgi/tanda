@@ -80,7 +80,7 @@ const STALL_FATAL_MS = 45_000;
  */
 export function PenalLive(props: PenalLiveProps) {
   return (
-    <GameStage>
+    <GameStage className="bg-scene-grass">
       <PenalView {...props} />
     </GameStage>
   );
@@ -688,12 +688,12 @@ function PenalView({ matchId, ranked = false, onResult, serverPenal = null }: Pe
           el globo. El ancla ocupa el alto del stage (para que `max-h-full` tenga referencia) pero no
           recibe toques: solo la tarjeta. Si no entra (360×640), scrollea SOLO la tarjeta. */}
       <div
-        className="fade-in pointer-events-none absolute inset-x-0 bottom-[4%] top-16 md:top-[4%] z-10 mx-auto flex w-full max-w-md flex-col px-4"
+        className="fade-in pointer-events-none absolute inset-x-0 bottom-[max(4%,env(safe-area-inset-bottom))] top-16 md:top-[4%] z-10 mx-auto flex w-full max-w-md flex-col px-4"
       >
       {/* Hoja del programa: papel con borde de tinta sobre la escena (se lee siempre, sin blur). */}
       <div
         data-layer="card"
-        className={`pointer-events-auto flex max-h-full flex-col gap-5 overflow-y-auto rounded-[6px] border-2 bg-bg-elevated p-4 shadow-pop ${
+        className={`pointer-events-auto flex max-h-full flex-col gap-5 overflow-y-auto rounded-[6px] border-2 bg-bg-elevated p-4 shadow-pop [@media(max-height:760px)]:gap-3 ${
           isSecondChance ? "border-accent-orange" : "border-ink"
         }`}
       >
@@ -710,25 +710,26 @@ function PenalView({ matchId, ranked = false, onResult, serverPenal = null }: Pe
       />
       {/* Feedback 4 #13: sin "Penal Nº N · Elegí" (el HUD ya dice qué penal es); queda el aviso de 2ª chance.
           Feedback 4 #15: el sonido es un globo arriba a la derecha (MuteBalloon), no va en esta fila. */}
-      <div className="flex items-center justify-between">
+      {/* 10.13: en 2ª chance, la fila del reloj ES el banner (naranja, prominente). Antes iba un banner
+          aparte que sumaba ~90 px y la hoja scrolleaba en celus chicos (lanzamiento). */}
+      <div
+        className={`flex items-center justify-between gap-3 ${
+          isSecondChance ? "fade-in rounded-[4px] border-2 border-ink bg-accent-orange px-3 py-2 text-on-fill" : ""
+        }`}
+      >
         {isSecondChance && (
-          <span className="text-xs font-bold uppercase tracking-[0.18em] text-accent-orange">2ª chance</span>
+          <span className="flex min-w-0 flex-col">
+            <span className="font-display text-2xl font-black uppercase leading-none">Segunda chance</span>
+            <span className="text-xs font-medium leading-tight">Erraron los dos: quedan 2 opciones</span>
+          </span>
         )}
-        <span className="ml-auto font-display text-4xl font-black leading-none tabular-nums text-fg">{seconds}</span>
+        <span
+          className={`ml-auto font-display text-4xl font-black leading-none tabular-nums ${isSecondChance ? "" : "text-fg"}`}
+        >
+          {seconds}
+        </span>
       </div>
       <TimeBar fraction={displayRemaining / totalMs} />
-
-      {/* 10.13: banner prominente — que se note que entraste en otra fase del penal. */}
-      {isSecondChance && (
-        <div className="fade-in rounded-[4px] border-2 border-ink bg-accent-orange px-4 py-3 text-center text-on-fill">
-          <p className="font-display text-2xl font-black uppercase leading-none">
-            Segunda chance
-          </p>
-          <p className="mt-1 text-sm font-medium">
-            Erraron los dos — quedan 2 opciones. ¡Última oportunidad!
-          </p>
-        </div>
-      )}
 
       {/* 10.11: confirmación de que tu respuesta quedó fija + el segundo exacto. */}
       {answered && !locked && answeredAtSec != null && (

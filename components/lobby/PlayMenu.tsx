@@ -3,6 +3,7 @@
 import { useId, useState } from "react";
 import { useNav } from "@/lib/nav/useNav";
 import { browserClient } from "@/lib/supabase/lazy";
+import { settledLeave } from "@/lib/lobby/pendingLeave";
 import { roomErrorMessage, GENERIC_RETRY_MESSAGE } from "@/lib/errors";
 import { Button } from "@/components/ui/Button";
 import { Input } from "@/components/ui/Input";
@@ -50,6 +51,7 @@ export function PlayMenu({
   ) {
     setError(null);
     setBusy(key);
+    await settledLeave(); // una salida de sala en vuelo llega antes que el próximo quick_play
     const { data, error: rpcError } = await rpc(await browserClient());
     if (rpcError) {
       setBusy(null);

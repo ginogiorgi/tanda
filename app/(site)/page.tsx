@@ -3,6 +3,7 @@ import { HelpSheet } from "@/components/ui/HelpSheet";
 import { HOWTO } from "@/lib/help/howto";
 import { getSession } from "@/lib/supabase/session";
 import { GuestButton } from "@/components/lobby/GuestButton";
+import { ActiveMatchActions } from "@/components/lobby/ActiveMatchActions";
 import { ROOM_ERROR_MESSAGES } from "@/lib/errors";
 import { JsonLd } from "@/components/common/JsonLd";
 import { buttonVariants } from "@/components/ui/Button";
@@ -50,22 +51,15 @@ export default async function Home({
         <h1 aria-label="Tanda">
           <Wordmark stamp={false} className="text-[6.5rem] sm:text-[10rem] sm:[@media(max-height:920px)]:text-[8rem]" />
         </h1>
-        {/* Filete + bajada: presentación del juego, solo en la landing (logueado ya lo conocés). */}
+        {/* Filete de programa impreso (doble línea de tinta con la "edición" al medio), solo en la landing. */}
         {!user && (
-          <>
-            {/* Filete de programa impreso: doble línea de tinta con la "edición" al medio. */}
-            <div className="flex w-full max-w-md items-center gap-3" aria-hidden>
-              <span className="h-[3px] flex-1 bg-ink" />
-              <span className="font-display text-sm font-extrabold uppercase tracking-[0.2em] text-fg">
-                Trivia de penales
-              </span>
-              <span className="h-[3px] flex-1 bg-ink" />
-            </div>
-            <p className="max-w-md text-balance text-base text-fg-muted sm:text-lg">
-              Cada pregunta es un penal. Respondé bien y más rápido que tu rival para meter el gol o
-              atajar. Mundial o fútbol argentino: una sola copa.
-            </p>
-          </>
+          <div className="flex w-full max-w-md items-center gap-3" aria-hidden>
+            <span className="h-[3px] flex-1 bg-ink" />
+            <span className="font-display text-sm font-extrabold uppercase tracking-[0.2em] text-fg">
+              Trivia de penales
+            </span>
+            <span className="h-[3px] flex-1 bg-ink" />
+          </div>
         )}
       </div>
 
@@ -92,14 +86,7 @@ export default async function Home({
             )}
           </p>
           {hasActiveMatch ? (
-            <>
-              <Link href="/partido" className={buttonVariants({ variant: "primary", size: "lg", className: "h-14 text-2xl" })}>
-                Volver al partido
-              </Link>
-              <Link href="/jugar" className={buttonVariants({ variant: "outline", size: "lg" })}>
-                Jugar
-              </Link>
-            </>
+            <ActiveMatchActions />
           ) : (
             <Link href="/jugar" className={buttonVariants({ variant: "primary", size: "lg", className: "h-14 text-2xl" })}>
               Jugar

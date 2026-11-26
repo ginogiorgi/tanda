@@ -21,7 +21,7 @@ export function GameStage({
       data-stage
       className={cn(
         "relative w-full flex-1 shrink-0 overflow-hidden md:min-h-[34rem]",
-        header ? "max-md:min-h-[calc(100svh-var(--header-h))]" : "max-md:min-h-svh",
+        header ? "max-md:min-h-[calc(100dvh-var(--header-h))]" : "max-md:min-h-dvh",
         className,
       )}
     >

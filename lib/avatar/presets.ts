@@ -23,14 +23,14 @@ const p = (
 });
 
 export const PRESETS: readonly { label: string; avatar: AvatarV2 }[] = [
-  p("El 9", "male", "#A06B45", "parted", "#1E1B19", "#8FB2D3", "#1C1C1C", "#1C1C1C"),
-  p("La 10", "female", "#E0B593", "long", "#5B3E2B", "#2C4A9A", "#ECE6D8", "#A8352B"),
-  p("El 5", "male", "#4D3020", "buzz", "#1E1B19", "#A8352B", "#1F2B47", "#ECE6D8"),
-  p("La 7", "female", "#764A2E", "bun", "#1E1B19", "#C4A042", "#1C1C1C", "#1C1C1C"),
-  p("El arquero", "male", "#F2D3BC", "long", "#CFAE76", "#2E5A3C", "#1C1C1C", "#C4A042"),
-  p("La 4", "female", "#C68E66", "ponytail", "#3A2A20", "#6B2433", "#ECE6D8", "#2C4A9A"),
-  p("El 8", "male", "#C68E66", "none", "#1E1B19", "#ECE6D8", "#1F2B47", "#8A8984"),
-  p("El capitán", "male", "#E0B593", "bun", "#A9A6A0", "#1C1C1C", "#8A8984", "#A8352B"),
+  p("El Pibe", "male", "#A06B45", "parted", "#1E1B19", "#8FB2D3", "#1C1C1C", "#1C1C1C"),
+  p("La Zurda", "female", "#E0B593", "long", "#5B3E2B", "#2C4A9A", "#ECE6D8", "#A8352B"),
+  p("El Tanque", "male", "#4D3020", "buzz", "#1E1B19", "#A8352B", "#1F2B47", "#ECE6D8"),
+  p("La Garra", "female", "#764A2E", "bun", "#1E1B19", "#C4A042", "#1C1C1C", "#1C1C1C"),
+  p("El Muro", "male", "#F2D3BC", "long", "#CFAE76", "#2E5A3C", "#1C1C1C", "#C4A042"),
+  p("La Bruja", "female", "#C68E66", "ponytail", "#3A2A20", "#6B2433", "#ECE6D8", "#2C4A9A"),
+  p("El Flaco", "male", "#C68E66", "none", "#1E1B19", "#ECE6D8", "#1F2B47", "#8A8984"),
+  p("El Patrón", "male", "#E0B593", "bun", "#A9A6A0", "#1C1C1C", "#8A8984", "#A8352B"),
 ];
 
 /** ¿La ropa se distingue de la piel? */

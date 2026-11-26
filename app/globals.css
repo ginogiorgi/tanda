@@ -27,6 +27,9 @@
   --on-fill: #ffffff; /* texto/ícono sobre relleno saturado (brand, blue, accent, success) */
   /* Cielo de la escena 3D (PenalScene `SKY`): fondo del placeholder → sin pantallazo claro (feedback 4 #12). */
   --scene-sky: #d9d3c5;
+  /* Pasto de la escena (Stadium `GRASS_B`): fondo del stage del penal → si el canvas tarda un frame en
+     acompañar el alto del viewport, abajo se ve pasto y no el papel. */
+  --scene-grass: #2e7834;
 
   /* Bordes: `ink` = línea dura de imprenta; `border` = filete suave; `ring` = filete visible. */
   --ink: #141414;
@@ -80,6 +83,7 @@
   --color-ink: var(--ink);
   --color-on-fill: var(--on-fill);
   --color-scene-sky: var(--scene-sky);
+  --color-scene-grass: var(--scene-grass);
 
   --color-border: var(--border);
   --color-ring: var(--ring);

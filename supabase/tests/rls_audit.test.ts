@@ -19,6 +19,7 @@ afterAll(closePool);
 const AUTH_ALLOWLIST = [
   // RPCs de cliente
   "abandon",
+  "abandon_active",
   "begin_presentation",
   "create_room",
   "get_active_match",

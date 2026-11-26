@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { getSession } from "@/lib/supabase/session";
 import { PlayMenu } from "@/components/lobby/PlayMenu";
+import { ActiveMatchActions } from "@/components/lobby/ActiveMatchActions";
 import { ROOM_ERROR_MESSAGES } from "@/lib/errors";
 import { MODE_LIST, isModeId, type ModeId } from "@/lib/modes";
 import { Page } from "@/components/ui/Page";
@@ -24,9 +25,10 @@ export default async function JugarPage({
   const { aviso } = await searchParams;
   const avisoMsg = aviso ? ROOM_ERROR_MESSAGES[aviso] : null;
 
-  const [modesRes, rankedRes] = await Promise.all([
+  const [modesRes, rankedRes, activeRes] = await Promise.all([
     supabase.from("game_modes").select("id").eq("active", true).order("sort"),
     supabase.rpc("get_ranked_me"),
+    supabase.rpc("get_active_tournament"),
   ]);
   if (modesRes.error) console.error("[jugar] game_modes", modesRes.error.code, modesRes.error.message);
   if (rankedRes.error) console.error("[jugar] get_ranked_me", rankedRes.error.code, rankedRes.error.message);
@@ -42,6 +44,12 @@ export default async function JugarPage({
         <p className="rounded-[4px] border-2 border-ink bg-bg-elevated px-3 py-2 text-sm font-semibold text-brand-ink">
           {avisoMsg}
         </p>
+      )}
+      {activeRes.data?.tournament_id && (
+        <section className="flex flex-col gap-3 rounded-[6px] border-2 border-ink bg-bg-elevated p-4 shadow-card">
+          <p className="font-display text-xl font-extrabold uppercase">Tenés un partido en curso</p>
+          <ActiveMatchActions compact />
+        </section>
       )}
       <PlayMenu activeModes={activeModes} ranked={rankedRes.data ?? null} />
     </Page>

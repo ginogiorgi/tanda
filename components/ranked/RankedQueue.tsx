@@ -9,12 +9,11 @@
  */
 
 import { useEffect, useRef, useState } from "react";
-import Link from "next/link";
 import { createClient } from "@/lib/supabase/client";
-import { fire } from "@/lib/supabase/fire";
+import { settledLeave, trackLeave } from "@/lib/lobby/pendingLeave";
+import { ActiveMatchActions } from "@/components/lobby/ActiveMatchActions";
 import type { RankedMe, RankedPoll } from "@/lib/ranked/types";
 import { othersWaiting, RANKED_QUEUE_CHANNEL, waitingLabel } from "@/lib/ranked/queue";
-import { buttonVariants } from "@/components/ui/Button";
 import { ScreenHeader } from "@/components/ui/ScreenHeader";
 import { useNav } from "@/lib/nav/useNav";
 import { Card } from "@/components/ui/Card";
@@ -66,6 +65,8 @@ export function RankedQueue({ me, userId }: { me: RankedMe; userId: string }) {
     };
 
     const enqueue = async () => {
+      await settledLeave();
+      if (!active) return;
       const { data, error } = await supabase.rpc("ranked_enqueue");
       if (!active) return;
       if (error) {
@@ -92,7 +93,7 @@ export function RankedQueue({ me, userId }: { me: RankedMe; userId: string }) {
       active = false;
       clearInterval(poll);
       clearInterval(tick);
-      if (!matchedRef.current) fire(supabase.rpc("ranked_cancel"), "ranked_cancel");
+      if (!matchedRef.current) void trackLeave(supabase.rpc("ranked_cancel"));
     };
   }, [supabase, navPush]);
 
@@ -113,7 +114,7 @@ export function RankedQueue({ me, userId }: { me: RankedMe; userId: string }) {
   // los 15s sin latido). Antes esperaba el RPC y el botón parecía colgado (feedback 14/11).
   function cancel() {
     matchedRef.current = true; // evita el doble cancel del cleanup
-    navLeave("/jugar", () => supabase.rpc("ranked_cancel"));
+    navLeave("/jugar", () => trackLeave(supabase.rpc("ranked_cancel")));
   }
 
   return (
@@ -148,11 +149,9 @@ export function RankedQueue({ me, userId }: { me: RankedMe; userId: string }) {
         ) : view === "busy" ? (
           <div className="flex flex-col items-center gap-3 text-center">
             <p className="text-sm font-semibold text-brand-ink">
-              Ya estás en un torneo. Terminalo (o abandonalo) para jugar ranked.
+              Ya estás en un torneo. Terminalo o salí de él para jugar ranked.
             </p>
-            <Link href="/partido" className={buttonVariants({ variant: "primary", size: "sm" })}>
-              Volver al partido
-            </Link>
+            <ActiveMatchActions compact />
           </div>
         ) : (
           <p className="text-center text-sm font-semibold text-brand-ink">

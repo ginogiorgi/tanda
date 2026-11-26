@@ -13,6 +13,7 @@ export const ROOM_ERROR_MESSAGES: Record<string, string> = {
   room_closed: `Esa sala ya cerró: pasaron los ${FORMATS.worldcup.lobbyS} segundos.`,
   already_started: "Esa partida ya arrancó.",
   room_full: "Esa sala está llena.",
+  in_match: "Ya estás en un partido: terminalo o salí de él para entrar a otro.",
   no_match: "No tenés un partido en curso.",
   invalid_mode: "Ese modo todavía no está disponible.",
 };

@@ -68,6 +68,7 @@ export type Database = {
       resolve_penalty: { Args: { p_penalty: string }; Returns: undefined };
       open_next_round: { Args: { p_tournament: string }; Returns: undefined };
       abandon: { Args: { p_match: string }; Returns: undefined };
+      abandon_active: { Args: Empty; Returns: undefined };
       begin_presentation: { Args: { p_tournament: string }; Returns: undefined };
       quick_play: { Args: { p_mode?: ModeId }; Returns: RoomRef[] };
       create_room: { Args: { p_mode?: ModeId }; Returns: RoomRef[] };

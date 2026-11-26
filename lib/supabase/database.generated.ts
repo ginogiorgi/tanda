@@ -608,6 +608,9 @@ isOneToOne: false
             "abandon":
 { Args: { "p_match": string }; Returns: undefined
                            },
+"abandon_active":
+{ Args: Record<PropertyKey, never>; Returns: undefined
+                           },
 "advance_ko_round":
 { Args: { "p_tournament": string }; Returns: undefined
                            },
@@ -757,6 +760,9 @@ isOneToOne: false
 "lobby_favorite":
 { Args: { "p_mode": string }; Returns: Json
                            },
+"lobby_leave_internal":
+{ Args: { "p_room": string,"p_uid": string }; Returns: undefined
+                           },
 "log_client_event":
 { Args: { "p_detail": Json,"p_kind": string,"p_route": string }; Returns: undefined
                            },
@@ -792,6 +798,11 @@ isOneToOne: false
                            },
 "participant_brief":
 { Args: { "p_part": string }; Returns: Json
+                           },
+"player_alive_room":
+{ Args: { "p_uid": string }; Returns: {
+              "code": string,"mode_id": string,"room_id": string,"tournament_id": string
+            }[]
                            },
 "precompute_bot_intents":
 { Args: { "p_penalty": string }; Returns: undefined
@@ -888,6 +899,9 @@ isOneToOne: false
                            },
 "realtime_tournament_member":
 { Args: { "p_topic": string }; Returns: boolean
+                           },
+"release_other_lobbies":
+{ Args: { "p_drop_queue": boolean,"p_keep": string,"p_uid": string }; Returns: undefined
                            },
 "resolve_penalty":
 { Args: { "p_penalty": string }; Returns: undefined
