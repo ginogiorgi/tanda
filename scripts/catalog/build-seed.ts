@@ -7,13 +7,15 @@
  *                                           → solo ese modo (y opcionalmente lo activa en game_modes)
  *
  * Archivos por modo: data/teams/<mode>.json y data/questions/<mode>.json (opcional mientras se arma).
- * La migración es un *sync* idempotente (upsert por clave natural). No borra filas: retirar preguntas
- * se hace con una migración propia para no romper el historial que las referencia.
+ * La migración es un *sync* idempotente (upsert por clave natural). No borra filas: la pregunta que sale de
+ * `data/` queda `retired` (el sorteo la ignora; los penales jugados la siguen referenciando).
  */
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { z } from "zod";
-import { MODES, questionSchema, teamSchema } from "../../lib/catalog/schema";
+import { BANK_PREFIX, MODES, QUESTION_BANKS, questionSchema, teamSchema } from "../../lib/catalog/schema";
+
+type Question = z.infer<typeof questionSchema>;
 
 const root = join(import.meta.dirname, "..", "..");
 
@@ -52,7 +54,7 @@ const catalog = MODES.map((mode) => {
     console.error(`✗ ${mode}: ${teams.length} equipos, el formato pide ${ROOM_SIZE[mode]}`);
     process.exit(1);
   }
-  const prefix = mode === "worldcup" ? "wc-" : `${mode}-`;
+  const prefix = BANK_PREFIX[mode];
   const bad = questions.find((q) => !q.key.startsWith(prefix));
   if (bad) {
     console.error(`✗ ${qPath}: ${bad.key} no empieza con ${prefix}`);
@@ -60,7 +62,17 @@ const catalog = MODES.map((mode) => {
   }
   return { mode, teams, questions };
 });
-assertUnique(catalog.flatMap((c) => c.questions.map((q) => q.key)), "pregunta");
+/** Bancos de preguntas sin equipos (no son modos de sala): `ranked`, fútbol del mundo. */
+const extraBanks = QUESTION_BANKS.filter((b) => !MODES.some((m) => m === b)).map((bank) => {
+  const questions = load(`data/questions/${bank}.json`, questionSchema);
+  const bad = questions.find((q) => !q.key.startsWith(BANK_PREFIX[bank]));
+  if (bad) {
+    console.error(`✗ data/questions/${bank}.json: ${bad.key} no empieza con ${BANK_PREFIX[bank]}`);
+    process.exit(1);
+  }
+  return { mode: bank, questions };
+});
+assertUnique([...catalog, ...extraBanks].flatMap((c) => c.questions.map((q) => q.key)), "pregunta");
 
 const [, , target, ...flags] = process.argv;
 const onlyMode = flags.includes("--mode") ? flags[flags.indexOf("--mode") + 1] : undefined;
@@ -71,10 +83,33 @@ if (onlyMode && !MODES.some((m) => m === onlyMode)) {
 }
 if (!target) {
   for (const c of catalog) console.log(`✓ ${c.mode}: ${c.teams.length} equipos, ${c.questions.length} preguntas`);
+  for (const b of extraBanks) console.log(`✓ ${b.mode}: ${b.questions.length} preguntas`);
   process.exit(0);
 }
 
 const selected = onlyMode ? catalog.filter((c) => c.mode === onlyMode) : catalog;
+
+/** Upsert del banco + retiro de lo que salió de `data/` (los penales jugados siguen referenciándolas). */
+function questionsSql(mode: string, questions: Question[]): string {
+  const qRows = questions
+    .map(
+      (q) =>
+        `  (${lit(mode)}, ${lit(q.key)}, ${lit(q.category)}, ${lit(q.difficulty)}, ${lit(q.prompt)}, ${lit(JSON.stringify(q.options))}::jsonb, ${q.answer}, ${lit(q.topic ?? null)})`,
+    )
+    .join(",\n");
+  return `insert into public.questions (mode_id, source_key, category, difficulty, prompt, options, correct_index, topic)
+values
+${qRows}
+on conflict (source_key) do update set
+  mode_id = excluded.mode_id, category = excluded.category, difficulty = excluded.difficulty,
+  prompt = excluded.prompt, options = excluded.options, correct_index = excluded.correct_index,
+  topic = excluded.topic, retired = false;
+
+update public.questions set retired = true
+  where mode_id = ${lit(mode)} and not retired
+    and source_key <> all (array[${questions.map((q) => lit(q.key)).join(", ")}]);
+`;
+}
 const blocks = selected.map(({ mode, teams, questions }) => {
   const teamRows = teams
     .map(
@@ -93,26 +128,17 @@ on conflict (mode_id, code) do update set
 
   if (questions.length === 0) return `-- ── ${mode} ──\n${teamSql}\n`;
 
-  const qRows = questions
-    .map(
-      (q) =>
-        `  (${lit(mode)}, ${lit(q.key)}, ${lit(q.category)}, ${lit(q.difficulty)}, ${lit(q.prompt)}, ${lit(JSON.stringify(q.options))}::jsonb, ${q.answer}, ${lit(q.topic ?? null)})`,
-    )
-    .join(",\n");
   return `-- ── ${mode} ──
 ${teamSql}
 
-insert into public.questions (mode_id, source_key, category, difficulty, prompt, options, correct_index, topic)
-values
-${qRows}
-on conflict (source_key) do update set
-  mode_id = excluded.mode_id, category = excluded.category, difficulty = excluded.difficulty,
-  prompt = excluded.prompt, options = excluded.options, correct_index = excluded.correct_index,
-  topic = excluded.topic;
-`;
+${questionsSql(mode, questions)}`;
 });
+if (!onlyMode) for (const b of extraBanks) blocks.push(`-- ── ${b.mode} (solo preguntas) ──\n${questionsSql(b.mode, b.questions)}`);
 
-const summary = selected.map((c) => `${c.mode}: ${c.teams.length} equipos · ${c.questions.length} preguntas`).join(" | ");
+const summary = [
+  ...selected.map((c) => `${c.mode}: ${c.teams.length} equipos · ${c.questions.length} preguntas`),
+  ...(onlyMode ? [] : extraBanks.map((b) => `${b.mode}: ${b.questions.length} preguntas`)),
+].join(" | ");
 const sql = `-- GENERADO por scripts/catalog/build-seed.ts desde data/. NO editar a mano.
 -- ${summary}
 

@@ -19,10 +19,10 @@
  *  · Posición de la correcta (alerta si alguna posición se aleja >5 pp del tercio).
  *  · Pirámide de dificultad (easy ≥ medium ≥ hard ≥ very_hard).
  */
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { z } from "zod";
-import { DIFFICULTIES, MODES, questionSchema } from "../../lib/catalog/schema";
+import { DIFFICULTIES, QUESTION_BANKS, questionSchema } from "../../lib/catalog/schema";
 
 type Question = z.infer<typeof questionSchema>;
 
@@ -167,7 +167,8 @@ const reviewed = new Set(
 );
 
 let failed = false;
-for (const mode of MODES) {
+for (const mode of QUESTION_BANKS) {
+  if (!existsSync(join(root, `data/questions/${mode}.json`))) continue; // banco todavía no creado
   const rawText = readFileSync(join(root, `data/questions/${mode}.json`), "utf8");
   const raw: unknown = JSON.parse(rawText);
   const qs = z.array(questionSchema).parse(raw);

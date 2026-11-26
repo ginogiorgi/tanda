@@ -29,6 +29,9 @@ export const questionSchema = z
 
 export const KIT_PATTERNS = ["solid", "vstripes", "hstripes", "sash", "halves", "hoops", "band", "chevron", "checks"] as const;
 export const MODES = ["worldcup", "arg"] as const;
+/** Bancos de preguntas: uno por modo jugable + `ranked` (fútbol del mundo, solo lo sortea la ranked). */
+export const QUESTION_BANKS = ["worldcup", "arg", "ranked"] as const;
+export const BANK_PREFIX: Record<(typeof QUESTION_BANKS)[number], string> = { worldcup: "wc-", arg: "arg-", ranked: "rk-" };
 
 export const teamSchema = z
   .object({

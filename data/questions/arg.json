@@ -290,7 +290,7 @@
       "Flamengo"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-024",
@@ -303,7 +303,7 @@
       "Santiago"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-025",
@@ -316,7 +316,7 @@
       "Boca"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-026",
@@ -329,7 +329,7 @@
       "Ramón Díaz"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-027",
@@ -342,7 +342,7 @@
       "Asunción"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-028",
@@ -355,7 +355,7 @@
       "Darío Benedetto"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-029",
@@ -380,7 +380,7 @@
       "Ignacio Scocco"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-031",
@@ -393,7 +393,7 @@
       "Lucas Pratto"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-032",
@@ -455,7 +455,7 @@
       "Atlético Nacional"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-037",
@@ -481,7 +481,7 @@
       "River"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-039",
@@ -584,7 +584,7 @@
       "Boca"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-047",
@@ -597,7 +597,7 @@
       "Diego Simeone"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-048",
@@ -610,7 +610,7 @@
       "River"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-049",
@@ -623,7 +623,7 @@
       "Carlos Bianchi"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-050",
@@ -635,7 +635,8 @@
       "Miguel Russo",
       "Alfio Basile"
     ],
-    "answer": 0
+    "answer": 0,
+    "topic": "arg-007"
   },
   {
     "key": "arg-051",
@@ -648,7 +649,7 @@
       "Milan"
     ],
     "answer": 2,
-    "topic": "arg-051"
+    "topic": "arg-007"
   },
   {
     "key": "arg-052",
@@ -661,7 +662,7 @@
       "Bayern Múnich"
     ],
     "answer": 0,
-    "topic": "arg-051"
+    "topic": "arg-007"
   },
   {
     "key": "arg-053",
@@ -868,7 +869,8 @@
       "Independiente",
       "Lanús"
     ],
-    "answer": 0
+    "answer": 0,
+    "topic": "arg-069"
   },
   {
     "key": "arg-070",
@@ -1001,18 +1003,6 @@
       "Excursionistas"
     ],
     "answer": 0
-  },
-  {
-    "key": "arg-081",
-    "category": "clasicos",
-    "difficulty": "easy",
-    "prompt": "¿Qué equipos juegan el Superclásico del fútbol argentino?",
-    "options": [
-      "River y Racing",
-      "Boca y San Lorenzo",
-      "Boca y River"
-    ],
-    "answer": 2
   },
   {
     "key": "arg-082",
@@ -1317,7 +1307,8 @@
       "Pompeya",
       "Parque Patricios"
     ],
-    "answer": 2
+    "answer": 2,
+    "topic": "arg-106"
   },
   {
     "key": "arg-107",
@@ -1545,8 +1536,7 @@
       "El Santo",
       "El Tomba"
     ],
-    "answer": 0,
-    "topic": "arg-125"
+    "answer": 0
   },
   {
     "key": "arg-126",
@@ -1864,19 +1854,6 @@
     "answer": 2
   },
   {
-    "key": "arg-152",
-    "category": "geografia",
-    "difficulty": "easy",
-    "prompt": "¿De qué provincia es Atlético Tucumán?",
-    "options": [
-      "Santiago del Estero",
-      "Tucumán",
-      "Salta"
-    ],
-    "answer": 1,
-    "topic": "arg-125"
-  },
-  {
     "key": "arg-153",
     "category": "geografia",
     "difficulty": "easy",
@@ -1898,8 +1875,7 @@
       "Rosario",
       "Santa Fe"
     ],
-    "answer": 2,
-    "topic": "arg-154"
+    "answer": 2
   },
   {
     "key": "arg-155",
@@ -1923,7 +1899,8 @@
       "San Juan",
       "Mendoza"
     ],
-    "answer": 2
+    "answer": 2,
+    "topic": "arg-156"
   },
   {
     "key": "arg-157",
@@ -1960,18 +1937,6 @@
       "Lanús"
     ],
     "answer": 1
-  },
-  {
-    "key": "arg-160",
-    "category": "geografia",
-    "difficulty": "easy",
-    "prompt": "¿En qué ciudad juegan Central y Newell's?",
-    "options": [
-      "Rosario",
-      "Santa Fe",
-      "Córdoba"
-    ],
-    "answer": 0
   },
   {
     "key": "arg-161",
@@ -2067,7 +2032,8 @@
       "Marcelo Bielsa",
       "Ramón Díaz"
     ],
-    "answer": 0
+    "answer": 0,
+    "topic": "arg-007"
   },
   {
     "key": "arg-169",
@@ -2080,7 +2046,7 @@
       "6"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-170",
@@ -2093,7 +2059,7 @@
       "7"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-171",
@@ -2133,31 +2099,6 @@
     "topic": "arg-173"
   },
   {
-    "key": "arg-174",
-    "category": "curiosidades",
-    "difficulty": "easy",
-    "prompt": "¿Qué organismo organiza el fútbol argentino?",
-    "options": [
-      "Conmebol",
-      "FIFA",
-      "AFA"
-    ],
-    "answer": 2
-  },
-  {
-    "key": "arg-175",
-    "category": "curiosidades",
-    "difficulty": "easy",
-    "prompt": "¿En qué ciudad tiene su sede la AFA?",
-    "options": [
-      "Buenos Aires",
-      "Rosario",
-      "Córdoba"
-    ],
-    "answer": 0,
-    "topic": "arg-154"
-  },
-  {
     "key": "arg-176",
     "category": "curiosidades",
     "difficulty": "easy",
@@ -2178,18 +2119,6 @@
       "La Guardia Imperial",
       "Los Borrachos del Tablón",
       "La Gloriosa Butteler"
-    ],
-    "answer": 0
-  },
-  {
-    "key": "arg-178",
-    "category": "clasicos",
-    "difficulty": "easy",
-    "prompt": "¿A cuántas cuadras están aproximadamente las canchas de Racing e Independiente?",
-    "options": [
-      "Unas dos",
-      "Unas veinte",
-      "Unas cincuenta"
     ],
     "answer": 0
   },
@@ -2396,19 +2325,8 @@
       "Chiquito",
       "Dibu"
     ],
-    "answer": 2
-  },
-  {
-    "key": "arg-196",
-    "category": "internacionales",
-    "difficulty": "easy",
-    "prompt": "¿Cómo se llama el trofeo de clubes más importante de Sudamérica?",
-    "options": [
-      "Copa Libertadores",
-      "Recopa",
-      "Copa Sudamericana"
-    ],
-    "answer": 0
+    "answer": 2,
+    "topic": "arg-195"
   },
   {
     "key": "arg-197",
@@ -2553,18 +2471,6 @@
       "Manuel Belgrano",
       "Domingo Sarmiento",
       "José de San Martín"
-    ],
-    "answer": 0
-  },
-  {
-    "key": "arg-209",
-    "category": "curiosidades",
-    "difficulty": "easy",
-    "prompt": "¿Cuántos jugadores tiene un equipo en cancha al empezar un partido?",
-    "options": [
-      "11",
-      "10",
-      "12"
     ],
     "answer": 0
   },
@@ -2796,8 +2702,7 @@
       "La Ciudadela",
       "Monumental José Fierro"
     ],
-    "answer": 2,
-    "topic": "arg-125"
+    "answer": 2
   },
   {
     "key": "arg-229",
@@ -2885,18 +2790,6 @@
     "answer": 0
   },
   {
-    "key": "arg-236",
-    "category": "curiosidades",
-    "difficulty": "easy",
-    "prompt": "¿Cuántos puntos se suman por partido ganado en el fútbol argentino?",
-    "options": [
-      "1",
-      "3",
-      "2"
-    ],
-    "answer": 1
-  },
-  {
     "key": "arg-237",
     "category": "curiosidades",
     "difficulty": "easy",
@@ -2936,7 +2829,7 @@
     "key": "arg-240",
     "category": "curiosidades",
     "difficulty": "easy",
-    "prompt": "¿Qué club de Bajo Flores juega en Primera?",
+    "prompt": "¿Qué club de Primera tiene su estadio en Bajo Flores?",
     "options": [
       "Barracas Central",
       "Deportivo Riestra",
@@ -2978,8 +2871,7 @@
       "Celeste y blanco",
       "Verde"
     ],
-    "answer": 1,
-    "topic": "arg-125"
+    "answer": 1
   },
   {
     "key": "arg-244",
@@ -3068,7 +2960,7 @@
       "River"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-251",
@@ -3082,19 +2974,6 @@
     ],
     "answer": 0,
     "topic": "arg-251"
-  },
-  {
-    "key": "arg-252",
-    "category": "historia",
-    "difficulty": "easy",
-    "prompt": "¿Qué selección ganó el Mundial jugado en Argentina en 1978?",
-    "options": [
-      "Argentina",
-      "Países Bajos",
-      "Brasil"
-    ],
-    "answer": 0,
-    "topic": "arg-009"
   },
   {
     "key": "arg-253",
@@ -3361,7 +3240,7 @@
       "River"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-273"
   },
   {
     "key": "arg-274",
@@ -3400,7 +3279,7 @@
       "Talleres"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-273"
   },
   {
     "key": "arg-277",
@@ -3514,7 +3393,7 @@
       "Patronato"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-285"
   },
   {
     "key": "arg-286",
@@ -3527,7 +3406,7 @@
       "River"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-032"
   },
   {
     "key": "arg-287",
@@ -3654,7 +3533,7 @@
       "Racing"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-297",
@@ -3667,7 +3546,7 @@
       "Estudiantes de Buenos Aires"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-298",
@@ -3680,7 +3559,7 @@
       "Independiente del Valle"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-299",
@@ -3718,7 +3597,7 @@
       "River"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-302",
@@ -3731,7 +3610,7 @@
       "Marcelo Barovero"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-303",
@@ -3743,8 +3622,7 @@
       "River",
       "Rosario Central"
     ],
-    "answer": 2,
-    "topic": "arg-009"
+    "answer": 2
   },
   {
     "key": "arg-304",
@@ -3757,7 +3635,7 @@
       "River"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-305",
@@ -3796,7 +3674,7 @@
       "Godoy Cruz"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-308",
@@ -3809,7 +3687,7 @@
       "Boca"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-032"
   },
   {
     "key": "arg-309",
@@ -3822,7 +3700,7 @@
       "Rosario Central"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-032"
   },
   {
     "key": "arg-310",
@@ -3835,7 +3713,7 @@
       "Huracán"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-032"
   },
   {
     "key": "arg-311",
@@ -3848,7 +3726,7 @@
       "Atlético Nacional"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-312",
@@ -3874,7 +3752,7 @@
       "Marcelo Gallardo"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-314",
@@ -3887,7 +3765,7 @@
       "Huracán"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-315",
@@ -3900,7 +3778,7 @@
       "Huracán"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-316",
@@ -3976,8 +3854,7 @@
       "Boca",
       "Arsenal de Sarandí"
     ],
-    "answer": 2,
-    "topic": "arg-009"
+    "answer": 2
   },
   {
     "key": "arg-322",
@@ -3990,7 +3867,7 @@
       "Corinthians"
     ],
     "answer": 2,
-    "topic": "arg-322"
+    "topic": "arg-1002"
   },
   {
     "key": "arg-323",
@@ -4090,7 +3967,7 @@
       "Cruzeiro"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-331",
@@ -4142,7 +4019,7 @@
       "Juan Sebastián Verón"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-335",
@@ -4230,7 +4107,7 @@
       "River"
     ],
     "answer": 0,
-    "topic": "arg-341"
+    "topic": "arg-007"
   },
   {
     "key": "arg-342",
@@ -4243,7 +4120,7 @@
       "Santos"
     ],
     "answer": 2,
-    "topic": "arg-051"
+    "topic": "arg-007"
   },
   {
     "key": "arg-343",
@@ -4268,7 +4145,8 @@
       "Palmeiras",
       "Cruz Azul"
     ],
-    "answer": 2
+    "answer": 2,
+    "topic": "arg-007"
   },
   {
     "key": "arg-345",
@@ -4293,7 +4171,8 @@
       "Faryd Mondragón",
       "René Higuita"
     ],
-    "answer": 0
+    "answer": 0,
+    "topic": "arg-007"
   },
   {
     "key": "arg-347",
@@ -4306,7 +4185,7 @@
       "Palmeiras"
     ],
     "answer": 2,
-    "topic": "arg-051"
+    "topic": "arg-007"
   },
   {
     "key": "arg-348",
@@ -4318,7 +4197,8 @@
       "Instituto",
       "Talleres"
     ],
-    "answer": 2
+    "answer": 2,
+    "topic": "arg-348"
   },
   {
     "key": "arg-349",
@@ -4331,7 +4211,7 @@
       "Boca"
     ],
     "answer": 2,
-    "topic": "arg-051"
+    "topic": "arg-007"
   },
   {
     "key": "arg-350",
@@ -4344,7 +4224,7 @@
       "Cruzeiro"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-351",
@@ -4357,7 +4237,7 @@
       "Américo Gallego"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-352",
@@ -4684,13 +4564,14 @@
     "key": "arg-378",
     "category": "internacionales",
     "difficulty": "medium",
-    "prompt": "¿Qué Copa Sudamericanas ganó Boca?",
+    "prompt": "¿Qué Copas Sudamericanas ganó Boca?",
     "options": [
       "2004 y 2005",
       "2008 y 2009",
       "2002 y 2014"
     ],
-    "answer": 0
+    "answer": 0,
+    "topic": "arg-007"
   },
   {
     "key": "arg-379",
@@ -4703,7 +4584,7 @@
       "3"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-380",
@@ -4716,7 +4597,7 @@
       "4"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-381",
@@ -4729,7 +4610,7 @@
       "0"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-382",
@@ -5144,7 +5025,7 @@
       "Peñarol"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-416",
@@ -5157,7 +5038,7 @@
       "Ramón Díaz"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-417",
@@ -5170,7 +5051,7 @@
       "Liverpool"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-418",
@@ -5226,7 +5107,7 @@
     "key": "arg-422",
     "category": "titulos",
     "difficulty": "medium",
-    "prompt": "¿Qué club ganó la liga 1978 en el Metropolitano?",
+    "prompt": "¿Qué club ganó el Metropolitano 1978?",
     "options": [
       "Ferro",
       "Quilmes",
@@ -5245,7 +5126,7 @@
       "Bayern Múnich"
     ],
     "answer": 1,
-    "topic": "arg-423"
+    "topic": "arg-007"
   },
   {
     "key": "arg-424",
@@ -5282,7 +5163,7 @@
       "Liverpool"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-427",
@@ -5321,7 +5202,7 @@
       "Ricardo Pavoni"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-430",
@@ -5443,7 +5324,7 @@
       "River"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-440",
@@ -5456,7 +5337,7 @@
       "River"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-441",
@@ -5481,7 +5362,7 @@
       "River"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-443",
@@ -5494,7 +5375,7 @@
       "Boca"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-444",
@@ -5531,7 +5412,7 @@
       "Real Madrid"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-447",
@@ -5570,7 +5451,7 @@
       "Racing"
     ],
     "answer": 1,
-    "topic": "arg-322"
+    "topic": "arg-1002"
   },
   {
     "key": "arg-450",
@@ -5595,7 +5476,7 @@
       "Inter"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-452",
@@ -5608,7 +5489,7 @@
       "Juan Sebastián Verón"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-453",
@@ -5621,20 +5502,20 @@
       "Javier Mascherano"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-454",
     "category": "internacionales",
     "difficulty": "hard",
-    "prompt": "¿Quién le hizo el gol del triunfo a Boca en la final de la Libertadores 2007 ante Grêmio en la vuelta?",
+    "prompt": "¿Quién hizo los dos goles de Boca ante Grêmio en la vuelta de la final de la Libertadores 2007?",
     "options": [
       "Rodrigo Palacio",
-      "Juan Román Riquelme (dos)",
+      "Juan Román Riquelme",
       "Martín Palermo"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-455",
@@ -5647,7 +5528,7 @@
       "Milan"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-456",
@@ -5672,7 +5553,8 @@
       "Carlos Tevez",
       "Guillermo Barros Schelotto"
     ],
-    "answer": 1
+    "answer": 1,
+    "topic": "arg-007"
   },
   {
     "key": "arg-458",
@@ -5685,7 +5567,7 @@
       "Atlético Paranaense"
     ],
     "answer": 1,
-    "topic": "arg-341"
+    "topic": "arg-007"
   },
   {
     "key": "arg-459",
@@ -5698,7 +5580,7 @@
       "Racing"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-460",
@@ -5711,7 +5593,7 @@
       "1-1 y Boca ganó por penales"
     ],
     "answer": 2,
-    "topic": "arg-051"
+    "topic": "arg-007"
   },
   {
     "key": "arg-461",
@@ -5724,7 +5606,7 @@
       "Guillermo Barros Schelotto"
     ],
     "answer": 1,
-    "topic": "arg-051"
+    "topic": "arg-007"
   },
   {
     "key": "arg-462",
@@ -5737,7 +5619,7 @@
       "Cienciano"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-463",
@@ -5749,7 +5631,8 @@
       "River",
       "San Lorenzo"
     ],
-    "answer": 2
+    "answer": 2,
+    "topic": "arg-463"
   },
   {
     "key": "arg-464",
@@ -5787,7 +5670,7 @@
       "Bernabéu"
     ],
     "answer": 0,
-    "topic": "arg-051"
+    "topic": "arg-007"
   },
   {
     "key": "arg-467",
@@ -5800,7 +5683,7 @@
       "Juan Román Riquelme"
     ],
     "answer": 0,
-    "topic": "arg-051"
+    "topic": "arg-007"
   },
   {
     "key": "arg-468",
@@ -5813,7 +5696,7 @@
       "Vélez"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-469",
@@ -5864,7 +5747,7 @@
       "Racing"
     ],
     "answer": 1,
-    "topic": "arg-472"
+    "topic": "arg-032"
   },
   {
     "key": "arg-473",
@@ -6762,7 +6645,7 @@
     "key": "arg-546",
     "category": "idolos",
     "difficulty": "hard",
-    "prompt": "¿Quiénes completaban «La Máquina» con Muñoz, Moreno, Pedernera y Labruna?",
+    "prompt": "¿Quién completaba «La Máquina» de River con Muñoz, Moreno, Pedernera y Labruna?",
     "options": [
       "Amadeo Carrizo",
       "Alfredo Di Stéfano",
@@ -6997,7 +6880,7 @@
       "Juan Gilberto Funes"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-566",
@@ -7072,7 +6955,7 @@
       "Jorge Burruchaga"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-572",
@@ -7097,7 +6980,7 @@
       "América de Cali"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-574",
@@ -7110,7 +6993,7 @@
       "River"
     ],
     "answer": 0,
-    "topic": "arg-423"
+    "topic": "arg-007"
   },
   {
     "key": "arg-575",
@@ -7123,7 +7006,7 @@
       "Olimpia"
     ],
     "answer": 1,
-    "topic": "arg-423"
+    "topic": "arg-007"
   },
   {
     "key": "arg-576",
@@ -7136,7 +7019,7 @@
       "Alfio Basile"
     ],
     "answer": 1,
-    "topic": "arg-423"
+    "topic": "arg-007"
   },
   {
     "key": "arg-577",
@@ -7149,7 +7032,7 @@
       "Deportivo Cali"
     ],
     "answer": 0,
-    "topic": "arg-423"
+    "topic": "arg-007"
   },
   {
     "key": "arg-578",
@@ -7174,7 +7057,7 @@
       "Estudiantes"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-580",
@@ -7283,7 +7166,8 @@
       "Nacional de Montevideo",
       "Universitario"
     ],
-    "answer": 1
+    "answer": 1,
+    "topic": "arg-007"
   },
   {
     "key": "arg-589",
@@ -7296,7 +7180,7 @@
       "Racing"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-590",
@@ -7408,7 +7292,7 @@
       "Gustavo Alfaro"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-599",
@@ -7458,7 +7342,7 @@
       "Carlos Bianchi"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-032"
   },
   {
     "key": "arg-603",
@@ -7471,7 +7355,7 @@
       "Boca"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-604",
@@ -7535,7 +7419,7 @@
       "Boca"
     ],
     "answer": 2,
-    "topic": "arg-051"
+    "topic": "arg-007"
   },
   {
     "key": "arg-609",
@@ -7561,7 +7445,7 @@
       "Julio César Falcioni"
     ],
     "answer": 2,
-    "topic": "arg-051"
+    "topic": "arg-007"
   },
   {
     "key": "arg-611",
@@ -7574,7 +7458,7 @@
       "Vélez"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-612",
@@ -7587,7 +7471,7 @@
       "Leonardo Astrada"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-613",
@@ -7639,7 +7523,7 @@
       "River"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-617",
@@ -7664,7 +7548,7 @@
       "Diego Simeone"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-619",
@@ -7781,7 +7665,7 @@
       "Leonardo Astrada"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-628",
@@ -7794,7 +7678,7 @@
       "Boca"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-629",
@@ -7807,7 +7691,7 @@
       "Banfield"
     ],
     "answer": 1,
-    "topic": "arg-051"
+    "topic": "arg-007"
   },
   {
     "key": "arg-630",
@@ -7820,7 +7704,7 @@
       "Manuel Pellegrini"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-631",
@@ -7833,7 +7717,7 @@
       "Gimnasia"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-632",
@@ -7846,7 +7730,7 @@
       "Manuel Pellegrini"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-633",
@@ -7885,7 +7769,7 @@
       "Boca"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-636",
@@ -7898,7 +7782,7 @@
       "Gimnasia"
     ],
     "answer": 0,
-    "topic": "arg-051"
+    "topic": "arg-007"
   },
   {
     "key": "arg-637",
@@ -7949,7 +7833,7 @@
       "River"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-641",
@@ -7962,7 +7846,7 @@
       "Colo-Colo"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-642",
@@ -8026,7 +7910,7 @@
       "Independiente"
     ],
     "answer": 2,
-    "topic": "arg-472"
+    "topic": "arg-032"
   },
   {
     "key": "arg-647",
@@ -8324,7 +8208,7 @@
       "José Omar Pastoriza"
     ],
     "answer": 2,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-671",
@@ -8336,7 +8220,8 @@
       "San Lorenzo",
       "Estudiantes"
     ],
-    "answer": 0
+    "answer": 0,
+    "topic": "arg-1008"
   },
   {
     "key": "arg-672",
@@ -8374,7 +8259,7 @@
       "River"
     ],
     "answer": 2,
-    "topic": "arg-674"
+    "topic": "arg-1007"
   },
   {
     "key": "arg-675",
@@ -8399,7 +8284,8 @@
       "River",
       "Talleres"
     ],
-    "answer": 0
+    "answer": 0,
+    "topic": "arg-676"
   },
   {
     "key": "arg-677",
@@ -8412,7 +8298,7 @@
       "Vélez"
     ],
     "answer": 0,
-    "topic": "arg-674"
+    "topic": "arg-1007"
   },
   {
     "key": "arg-678",
@@ -8461,7 +8347,7 @@
       "Olimpia"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-682",
@@ -8474,7 +8360,7 @@
       "Olimpia"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-683",
@@ -8487,7 +8373,7 @@
       "Carlos Timoteo Griguol"
     ],
     "answer": 1,
-    "topic": "arg-674"
+    "topic": "arg-1007"
   },
   {
     "key": "arg-684",
@@ -8499,7 +8385,8 @@
       "25 años sin títulos",
       "10 años sin títulos"
     ],
-    "answer": 0
+    "answer": 0,
+    "topic": "arg-1007"
   },
   {
     "key": "arg-685",
@@ -8524,7 +8411,7 @@
       "Peñarol"
     ],
     "answer": 0,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-687",
@@ -8537,7 +8424,7 @@
       "Universitario"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-688",
@@ -8550,7 +8437,7 @@
       "Peñarol"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-689",
@@ -8637,7 +8524,7 @@
       "Nacional"
     ],
     "answer": 1,
-    "topic": "arg-009"
+    "topic": "arg-007"
   },
   {
     "key": "arg-696",
@@ -8662,7 +8549,7 @@
       "Peñarol"
     ],
     "answer": 0,
-    "topic": "arg-051"
+    "topic": "arg-007"
   },
   {
     "key": "arg-698",
@@ -8699,5 +8586,3854 @@
       "Racing"
     ],
     "answer": 0
+  },
+  {
+    "key": "arg-701",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿En qué estadio ganó Argentina la final de la Copa América 2021?",
+    "options": [
+      "Maracaná",
+      "Monumental",
+      "Centenario"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-702",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Quién hizo el gol de Argentina en la final de la Copa América 2021 ante Brasil?",
+    "options": [
+      "Ángel Di María",
+      "Lautaro Martínez",
+      "Lionel Messi"
+    ],
+    "answer": 0,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-703",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿A qué selección le ganó Argentina la final de la Copa América 2024?",
+    "options": [
+      "Colombia",
+      "Uruguay",
+      "Brasil"
+    ],
+    "answer": 0,
+    "topic": "arg-009"
+  },
+  {
+    "key": "arg-704",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Quién marcó el gol del título en la final de la Copa América 2024?",
+    "options": [
+      "Julián Álvarez",
+      "Lautaro Martínez",
+      "Ángel Di María"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-705",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿A qué selección le ganó Argentina la Finalissima 2022 en Wembley?",
+    "options": [
+      "Italia",
+      "Inglaterra",
+      "España"
+    ],
+    "answer": 0,
+    "topic": "arg-285"
+  },
+  {
+    "key": "arg-706",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Qué DT dirigió a Argentina en las Copas América 2021 y 2024?",
+    "options": [
+      "Jorge Sampaoli",
+      "Gerardo Martino",
+      "Lionel Scaloni"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-707",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Contra qué selección perdió Argentina las finales de las Copas América 2015 y 2016?",
+    "options": [
+      "Brasil",
+      "Chile",
+      "Colombia"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-708",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Cuántas Copas América tiene Argentina tras ganar la de 2024?",
+    "options": [
+      "16",
+      "15",
+      "14"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-709",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Qué selección tenía el récord de Copas América hasta que Argentina lo superó en 2024?",
+    "options": [
+      "Brasil",
+      "Chile",
+      "Uruguay"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-710",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Quién es el máximo goleador histórico de la Selección Argentina?",
+    "options": [
+      "Gabriel Batistuta",
+      "Lionel Messi",
+      "Hernán Crespo"
+    ],
+    "answer": 1,
+    "topic": "arg-370"
+  },
+  {
+    "key": "arg-711",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Qué DT llevó a Argentina a la final del Mundial de Italia 90?",
+    "options": [
+      "Carlos Bilardo",
+      "Alfio Basile",
+      "César Luis Menotti"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-712",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Qué DT ganó con Argentina las Copas América 1991 y 1993?",
+    "options": [
+      "Carlos Bilardo",
+      "Daniel Passarella",
+      "Alfio Basile"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-713",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Qué DT dirigió a Argentina en el Mundial 2018?",
+    "options": [
+      "Lionel Scaloni",
+      "Jorge Sampaoli",
+      "Edgardo Bauza"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-714",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Qué DT dirigió a Argentina en el Mundial de Sudáfrica 2010?",
+    "options": [
+      "Diego Maradona",
+      "Alfio Basile",
+      "Sergio Batista"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-715",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Cuántos Mundiales Sub-20 ganó Argentina, récord del torneo?",
+    "options": [
+      "Cuatro",
+      "Tres",
+      "Seis"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-716",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Qué astro argentino fue la figura del Mundial Sub-20 de Japón 1979?",
+    "options": [
+      "Mario Kempes",
+      "Diego Maradona",
+      "Daniel Passarella"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-717",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Qué jugador fue goleador y figura de Argentina campeona del Mundial Sub-20 2005?",
+    "options": [
+      "Lionel Messi",
+      "Sergio Agüero",
+      "Pablo Zabaleta"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-718",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Qué medalla ganó Argentina en fútbol en los Juegos de Atenas 2004 y Pekín 2008?",
+    "options": [
+      "Plata",
+      "Bronce",
+      "Oro"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-719",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Quién hizo el gol de Argentina en la final olímpica de Pekín 2008 ante Nigeria?",
+    "options": [
+      "Lionel Messi",
+      "Ángel Di María",
+      "Juan Román Riquelme"
+    ],
+    "answer": 1,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-720",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Quién fue el goleador de Argentina campeona olímpica en Atenas 2004?",
+    "options": [
+      "Carlos Tevez",
+      "Javier Saviola",
+      "Andrés D'Alessandro"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-721",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Qué arquero atajó para Argentina en la final de la Copa América 2021?",
+    "options": [
+      "Franco Armani",
+      "Juan Musso",
+      "Emiliano Martínez"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-722",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Qué capitán argentino levantó la Copa del Mundo en 1978?",
+    "options": [
+      "Mario Kempes",
+      "Daniel Passarella",
+      "Ubaldo Fillol"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-723",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Qué número de camiseta usó Maradona en la Selección?",
+    "options": [
+      "10",
+      "9",
+      "7"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-724",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿En qué país se jugó la Copa América 2024 que ganó Argentina?",
+    "options": [
+      "Brasil",
+      "Ecuador",
+      "Estados Unidos"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-725",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿En qué país se jugó la Copa América 2021 que ganó Argentina?",
+    "options": [
+      "Argentina",
+      "Brasil",
+      "Colombia"
+    ],
+    "answer": 1,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-726",
+    "category": "idolos",
+    "difficulty": "easy",
+    "prompt": "¿De qué club se declara hincha Lionel Messi?",
+    "options": [
+      "Newell's",
+      "Rosario Central",
+      "River"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-727",
+    "category": "idolos",
+    "difficulty": "easy",
+    "prompt": "¿De qué club era hincha Diego Maradona?",
+    "options": [
+      "Argentinos Juniors",
+      "Napoli",
+      "Boca"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-728",
+    "category": "idolos",
+    "difficulty": "easy",
+    "prompt": "¿A qué club argentino volvió Sergio «Chiquito» Romero en 2023?",
+    "options": [
+      "Racing",
+      "Boca",
+      "Independiente"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-729",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué club es conocido como «el Rey de Copas»?",
+    "options": [
+      "Independiente",
+      "Boca",
+      "Estudiantes"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-730",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tenía Claudio Caniggia?",
+    "options": [
+      "El Burrito",
+      "El Piojo",
+      "El Pájaro"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-731",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Claudio López, ex Racing?",
+    "options": [
+      "El Pájaro",
+      "El Piojo",
+      "El Mono"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-732",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Cómo le decían los hinchas de la Fiorentina a Gabriel Batistuta?",
+    "options": [
+      "Batigol",
+      "El Matador",
+      "El Pibe"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-733",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Sergio Agüero?",
+    "options": [
+      "Pipa",
+      "Pocho",
+      "Kun"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-734",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Gonzalo Higuaín?",
+    "options": [
+      "Kun",
+      "Pipita",
+      "Toto"
+    ],
+    "answer": 1,
+    "topic": "arg-734"
+  },
+  {
+    "key": "arg-735",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Ángel Di María?",
+    "options": [
+      "Fideo",
+      "Burrito",
+      "Pipa"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-736",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Julián Álvarez?",
+    "options": [
+      "El Toro",
+      "El Fideo",
+      "La Araña"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-737",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Lautaro Martínez?",
+    "options": [
+      "La Araña",
+      "El Toro",
+      "El Tucu"
+    ],
+    "answer": 1,
+    "topic": "arg-195"
+  },
+  {
+    "key": "arg-738",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Carlos Bianchi?",
+    "options": [
+      "El Virrey",
+      "El Bambino",
+      "El Bocha"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-739",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Diego Simeone?",
+    "options": [
+      "El Tata",
+      "El Pelado",
+      "El Cholo"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-740",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Marcelo Bielsa?",
+    "options": [
+      "El Tata",
+      "El Loco",
+      "El Cholo"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-741",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Ezequiel Lavezzi?",
+    "options": [
+      "El Pocho",
+      "El Kun",
+      "El Pipa"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-742",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Javier Mascherano?",
+    "options": [
+      "El Burrito",
+      "El Pocho",
+      "El Jefecito"
+    ],
+    "answer": 2,
+    "topic": "arg-742"
+  },
+  {
+    "key": "arg-743",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Marcos Acuña?",
+    "options": [
+      "El Cuti",
+      "El Huevo",
+      "El Tucu"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-744",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Oscar Ruggeri?",
+    "options": [
+      "El Cabezón",
+      "El Mariscal",
+      "El Negro"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-745",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tenía Ángel Labruna?",
+    "options": [
+      "El Nene",
+      "El Bocha",
+      "El Feo"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-746",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tenía el arquero de River Amadeo Carrizo?",
+    "options": [
+      "El Pato",
+      "Tarzán",
+      "El Loco"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-747",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Mario Kempes?",
+    "options": [
+      "El Matador",
+      "El Pelado",
+      "El Bambino"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-748",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Aldosivi de Mar del Plata?",
+    "options": [
+      "El Lobo",
+      "El Halcón",
+      "El Tiburón"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-749",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Barracas Central?",
+    "options": [
+      "El Malevo",
+      "El Guapo",
+      "El Globo"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-750",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Deportivo Riestra?",
+    "options": [
+      "El Malevo",
+      "El Guapo",
+      "El Calamar"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-751",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Independiente Rivadavia de Mendoza?",
+    "options": [
+      "El Tomba",
+      "El Lobo",
+      "La Lepra"
+    ],
+    "answer": 2,
+    "topic": "arg-156"
+  },
+  {
+    "key": "arg-752",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Sarmiento de Junín?",
+    "options": [
+      "El Tomba",
+      "El Verde",
+      "El Granate"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-753",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene San Martín de San Juan?",
+    "options": [
+      "El Verdinegro",
+      "El Santo",
+      "El Lobo"
+    ],
+    "answer": 0,
+    "topic": "arg-753"
+  },
+  {
+    "key": "arg-754",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Arsenal de Sarandí?",
+    "options": [
+      "El Taladro",
+      "El Halcón",
+      "El Viaducto"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-755",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Quilmes?",
+    "options": [
+      "El Calamar",
+      "El Cervecero",
+      "El Taladro"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-756",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Ferro Carril Oeste?",
+    "options": [
+      "El Verdolaga",
+      "El Fortín",
+      "El Bohemio"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-757",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Chacarita Juniors?",
+    "options": [
+      "El Bohemio",
+      "El Albo",
+      "El Funebrero"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-758",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Atlanta?",
+    "options": [
+      "El Funebrero",
+      "El Bohemio",
+      "El Cervecero"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-759",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene San Martín de Tucumán?",
+    "options": [
+      "El Santo",
+      "El Decano",
+      "El Ferroviario"
+    ],
+    "answer": 0,
+    "topic": "arg-753"
+  },
+  {
+    "key": "arg-760",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Olimpo de Bahía Blanca?",
+    "options": [
+      "El Tiburón",
+      "El Celeste",
+      "El Aurinegro"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-761",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Nueva Chicago?",
+    "options": [
+      "El Bohemio",
+      "El Torito de Mataderos",
+      "El Funebrero"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-762",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene All Boys?",
+    "options": [
+      "El Albo",
+      "El Verdolaga",
+      "El Calamar"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-763",
+    "category": "geografia",
+    "difficulty": "easy",
+    "prompt": "¿De qué ciudad es Aldosivi?",
+    "options": [
+      "Bahía Blanca",
+      "Necochea",
+      "Mar del Plata"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-764",
+    "category": "geografia",
+    "difficulty": "easy",
+    "prompt": "¿De qué provincia es Estudiantes de Río Cuarto, ascendido a Primera en 2025?",
+    "options": [
+      "San Luis",
+      "Córdoba",
+      "La Pampa"
+    ],
+    "answer": 1,
+    "topic": "arg-764"
+  },
+  {
+    "key": "arg-765",
+    "category": "geografia",
+    "difficulty": "easy",
+    "prompt": "¿En qué barrio porteño juega Nueva Chicago?",
+    "options": [
+      "Mataderos",
+      "Liniers",
+      "Floresta"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-766",
+    "category": "geografia",
+    "difficulty": "easy",
+    "prompt": "¿En qué barrio porteño está la cancha de Ferro Carril Oeste?",
+    "options": [
+      "Flores",
+      "Almagro",
+      "Caballito"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-767",
+    "category": "geografia",
+    "difficulty": "easy",
+    "prompt": "¿En qué barrio porteño está la cancha de Atlanta?",
+    "options": [
+      "Chacarita",
+      "Villa Crespo",
+      "Palermo"
+    ],
+    "answer": 1,
+    "topic": "arg-106"
+  },
+  {
+    "key": "arg-768",
+    "category": "geografia",
+    "difficulty": "easy",
+    "prompt": "¿De qué ciudad es Olimpo?",
+    "options": [
+      "Bahía Blanca",
+      "Mar del Plata",
+      "Tandil"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-769",
+    "category": "geografia",
+    "difficulty": "easy",
+    "prompt": "¿De qué provincia es Gimnasia y Esgrima, ascendido a Primera en 2025 desde Cuyo?",
+    "options": [
+      "San Juan",
+      "San Luis",
+      "Mendoza"
+    ],
+    "answer": 2,
+    "topic": "arg-764"
+  },
+  {
+    "key": "arg-770",
+    "category": "geografia",
+    "difficulty": "easy",
+    "prompt": "¿De qué provincia es Patronato?",
+    "options": [
+      "Corrientes",
+      "Entre Ríos",
+      "Santa Fe"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-771",
+    "category": "estadios",
+    "difficulty": "easy",
+    "prompt": "¿Qué estadio se conoce como «el Coloso del Parque»?",
+    "options": [
+      "El de Newell's",
+      "El de Rosario Central",
+      "El de Colón"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-772",
+    "category": "estadios",
+    "difficulty": "easy",
+    "prompt": "¿Qué club juega en el estadio Juan Domingo Perón de Alta Córdoba?",
+    "options": [
+      "Talleres",
+      "Belgrano",
+      "Instituto"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-773",
+    "category": "estadios",
+    "difficulty": "easy",
+    "prompt": "¿Qué club juega de local en el estadio José María Minella?",
+    "options": [
+      "Olimpo",
+      "Aldosivi",
+      "Temperley"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-774",
+    "category": "clasicos",
+    "difficulty": "easy",
+    "prompt": "¿Contra quién juega Aldosivi el clásico marplatense?",
+    "options": [
+      "Alvarado",
+      "Kimberley",
+      "Cadetes"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-775",
+    "category": "titulos",
+    "difficulty": "easy",
+    "prompt": "¿Qué club ganó el Torneo Clausura 2025?",
+    "options": [
+      "Racing",
+      "Rosario Central",
+      "Estudiantes"
+    ],
+    "answer": 2,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-776",
+    "category": "titulos",
+    "difficulty": "easy",
+    "prompt": "¿Contra quién ganó Estudiantes la final del Clausura 2025?",
+    "options": [
+      "Rosario Central",
+      "Racing",
+      "Boca"
+    ],
+    "answer": 1,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-777",
+    "category": "titulos",
+    "difficulty": "easy",
+    "prompt": "¿Cómo se definió la final del Clausura 2025 entre Estudiantes y Racing?",
+    "options": [
+      "Por penales",
+      "En los 90 minutos",
+      "Con gol de oro"
+    ],
+    "answer": 0,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-778",
+    "category": "titulos",
+    "difficulty": "easy",
+    "prompt": "¿Qué club ganó la Copa Argentina 2025, su primer título de Primera?",
+    "options": [
+      "Argentinos Juniors",
+      "Belgrano",
+      "Independiente Rivadavia"
+    ],
+    "answer": 2,
+    "topic": "arg-005"
+  },
+  {
+    "key": "arg-779",
+    "category": "titulos",
+    "difficulty": "easy",
+    "prompt": "¿Contra quién ganó Independiente Rivadavia la final de la Copa Argentina 2025?",
+    "options": [
+      "Belgrano",
+      "Argentinos Juniors",
+      "River"
+    ],
+    "answer": 1,
+    "topic": "arg-005"
+  },
+  {
+    "key": "arg-780",
+    "category": "titulos",
+    "difficulty": "easy",
+    "prompt": "¿Qué club recibió el título de campeón de Liga 2025 por sumar más puntos en el año?",
+    "options": [
+      "Rosario Central",
+      "Boca",
+      "Platense"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-781",
+    "category": "titulos",
+    "difficulty": "easy",
+    "prompt": "¿Qué club ganó la Recopa Sudamericana 2025 ante Botafogo?",
+    "options": [
+      "River",
+      "Boca",
+      "Racing"
+    ],
+    "answer": 2,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-782",
+    "category": "internacionales",
+    "difficulty": "easy",
+    "prompt": "¿Qué DT dirigía a Boca en la final de la Libertadores 2023?",
+    "options": [
+      "Hugo Ibarra",
+      "Jorge Almirón",
+      "Diego Martínez"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-783",
+    "category": "internacionales",
+    "difficulty": "easy",
+    "prompt": "¿Qué arquero fue figura de Boca en las tandas de penales de la Libertadores 2023?",
+    "options": [
+      "Sergio Romero",
+      "Javier García",
+      "Leandro Brey"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-784",
+    "category": "internacionales",
+    "difficulty": "easy",
+    "prompt": "¿Qué club alemán le ganó 2-1 a Boca en el Mundial de Clubes 2025?",
+    "options": [
+      "Borussia Dortmund",
+      "Bayer Leverkusen",
+      "Bayern Múnich"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-785",
+    "category": "internacionales",
+    "difficulty": "easy",
+    "prompt": "¿Con qué club portugués empató Boca 2-2 en el Mundial de Clubes 2025?",
+    "options": [
+      "Porto",
+      "Benfica",
+      "Sporting"
+    ],
+    "answer": 1,
+    "topic": "arg-785"
+  },
+  {
+    "key": "arg-786",
+    "category": "internacionales",
+    "difficulty": "easy",
+    "prompt": "¿Qué club italiano le ganó 2-0 a River en el Mundial de Clubes 2025?",
+    "options": [
+      "Inter",
+      "Juventus",
+      "Milan"
+    ],
+    "answer": 0,
+    "topic": "arg-786"
+  },
+  {
+    "key": "arg-787",
+    "category": "internacionales",
+    "difficulty": "easy",
+    "prompt": "¿A qué club japonés le ganó River 3-1 en el Mundial de Clubes 2025?",
+    "options": [
+      "Kashima Antlers",
+      "Yokohama F. Marinos",
+      "Urawa Red Diamonds"
+    ],
+    "answer": 2,
+    "topic": "arg-786"
+  },
+  {
+    "key": "arg-788",
+    "category": "internacionales",
+    "difficulty": "easy",
+    "prompt": "¿Qué DT dirigió a River en el Mundial de Clubes 2025?",
+    "options": [
+      "Martín Demichelis",
+      "Marcelo Gallardo",
+      "Ramón Díaz"
+    ],
+    "answer": 1,
+    "topic": "arg-788"
+  },
+  {
+    "key": "arg-789",
+    "category": "internacionales",
+    "difficulty": "easy",
+    "prompt": "¿Con qué club neozelandés empató Boca en el Mundial de Clubes 2025?",
+    "options": [
+      "Auckland City",
+      "Wellington Phoenix",
+      "Team Wellington"
+    ],
+    "answer": 0,
+    "topic": "arg-785"
+  },
+  {
+    "key": "arg-790",
+    "category": "internacionales",
+    "difficulty": "easy",
+    "prompt": "¿Qué competencia juegan los campeones de la Libertadores y la Sudamericana?",
+    "options": [
+      "La Supercopa Argentina",
+      "La Copa Suruga",
+      "La Recopa Sudamericana"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-791",
+    "category": "internacionales",
+    "difficulty": "easy",
+    "prompt": "¿Cuál es la segunda copa de clubes de la Conmebol, detrás de la Libertadores?",
+    "options": [
+      "La Recopa",
+      "La Copa Sudamericana",
+      "La Copa Mercosur"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-792",
+    "category": "historia",
+    "difficulty": "easy",
+    "prompt": "¿En qué categoría jugó River la temporada 2011-12?",
+    "options": [
+      "Primera B Nacional",
+      "Primera B Metropolitana",
+      "Federal A"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-793",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Qué selección le ganó 3-0 a Argentina la final de la Copa América 2007?",
+    "options": [
+      "Uruguay",
+      "Chile",
+      "Brasil"
+    ],
+    "answer": 2,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-795",
+    "category": "tecnicos",
+    "difficulty": "easy",
+    "prompt": "¿Qué DT volvió a Boca a mediados de 2025, tras la salida de Fernando Gago?",
+    "options": [
+      "Miguel Ángel Russo",
+      "Martín Palermo",
+      "Hugo Ibarra"
+    ],
+    "answer": 0,
+    "topic": "arg-795"
+  },
+  {
+    "key": "arg-796",
+    "category": "tecnicos",
+    "difficulty": "easy",
+    "prompt": "¿Qué DT dirigió a River entre 2022 y 2024, entre los ciclos de Gallardo?",
+    "options": [
+      "Ramón Díaz",
+      "Hernán Crespo",
+      "Martín Demichelis"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-797",
+    "category": "tecnicos",
+    "difficulty": "easy",
+    "prompt": "¿Qué DT es apodado «el Narigón»?",
+    "options": [
+      "César Luis Menotti",
+      "Carlos Bilardo",
+      "Alfio Basile"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-798",
+    "category": "tecnicos",
+    "difficulty": "easy",
+    "prompt": "¿Qué DT es apodado «el Flaco» y fue campeón del mundo en 1978?",
+    "options": [
+      "César Luis Menotti",
+      "Carlos Bilardo",
+      "Daniel Passarella"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-799",
+    "category": "camisetas",
+    "difficulty": "easy",
+    "prompt": "¿Qué colores tiene la camiseta de Aldosivi?",
+    "options": [
+      "Azul y blanco",
+      "Rojo y negro",
+      "Verde y amarillo"
+    ],
+    "answer": 2,
+    "topic": "arg-138"
+  },
+  {
+    "key": "arg-800",
+    "category": "camisetas",
+    "difficulty": "easy",
+    "prompt": "¿Qué colores tiene la camiseta de Ferro Carril Oeste?",
+    "options": [
+      "Rojo y blanco",
+      "Verde y blanco",
+      "Azul y amarillo"
+    ],
+    "answer": 1,
+    "topic": "arg-138"
+  },
+  {
+    "key": "arg-801",
+    "category": "camisetas",
+    "difficulty": "easy",
+    "prompt": "¿De qué colores es la camiseta de Chacarita Juniors?",
+    "options": [
+      "Rojo, blanco y negro",
+      "Verde y blanco",
+      "Azul y oro"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-802",
+    "category": "camisetas",
+    "difficulty": "easy",
+    "prompt": "¿Qué colores tiene la camiseta de Atlanta?",
+    "options": [
+      "Rojo y blanco",
+      "Verde y negro",
+      "Azul y amarillo"
+    ],
+    "answer": 2,
+    "topic": "arg-138"
+  },
+  {
+    "key": "arg-803",
+    "category": "camisetas",
+    "difficulty": "easy",
+    "prompt": "¿Qué colores tiene la camiseta de Quilmes?",
+    "options": [
+      "Roja",
+      "Blanca con detalles azules",
+      "Verde y amarilla"
+    ],
+    "answer": 1,
+    "topic": "arg-138"
+  },
+  {
+    "key": "arg-804",
+    "category": "camisetas",
+    "difficulty": "easy",
+    "prompt": "¿Qué colores tiene la camiseta de Olimpo?",
+    "options": [
+      "Amarillo y negro",
+      "Rojo y negro",
+      "Celeste y blanco"
+    ],
+    "answer": 0,
+    "topic": "arg-138"
+  },
+  {
+    "key": "arg-805",
+    "category": "camisetas",
+    "difficulty": "easy",
+    "prompt": "¿Qué colores usa San Martín de San Juan?",
+    "options": [
+      "Azul y amarillo",
+      "Rojo y blanco",
+      "Verde y negro"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-806",
+    "category": "camisetas",
+    "difficulty": "easy",
+    "prompt": "¿Qué colores tiene la camiseta de Arsenal de Sarandí?",
+    "options": [
+      "Verde y blanco",
+      "Celeste y rojo",
+      "Azul y oro"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-808",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué goleador de Boca es apodado «el Pipa»?",
+    "options": [
+      "Ramón Ábila",
+      "Lucas Pratto",
+      "Darío Benedetto"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-809",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Lucas Pratto?",
+    "options": [
+      "El Pipa",
+      "El Oso",
+      "El Tanque"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-810",
+    "category": "ascensos",
+    "difficulty": "easy",
+    "prompt": "¿Cómo se llama la categoría de ascenso por debajo de la Primera Nacional en el área metropolitana?",
+    "options": [
+      "Primera B Metropolitana",
+      "Federal A",
+      "Primera C"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-811",
+    "category": "ascensos",
+    "difficulty": "easy",
+    "prompt": "¿Qué torneo nacional del ascenso reúne a los clubes indirectamente afiliados del interior?",
+    "options": [
+      "Primera B Metropolitana",
+      "Primera C",
+      "Torneo Federal A"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-812",
+    "category": "idolos",
+    "difficulty": "easy",
+    "prompt": "¿Cuántos Balones de Oro ganó Lionel Messi?",
+    "options": [
+      "7",
+      "8",
+      "6"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-813",
+    "category": "historia",
+    "difficulty": "easy",
+    "prompt": "¿Quién es presidente de la AFA desde 2017?",
+    "options": [
+      "Julio Grondona",
+      "Luis Segura",
+      "Claudio Tapia"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-814",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Quién es el jugador con más partidos en la historia de la Selección Argentina?",
+    "options": [
+      "Lionel Messi",
+      "Javier Mascherano",
+      "Javier Zanetti"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-815",
+    "category": "idolos",
+    "difficulty": "easy",
+    "prompt": "¿A qué club se fue Maradona desde Boca en 1982?",
+    "options": [
+      "Napoli",
+      "Barcelona",
+      "Sevilla"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-816",
+    "category": "camisetas",
+    "difficulty": "easy",
+    "prompt": "¿Qué marca vistió a Argentina en los Mundiales 2014, 2018 y 2022?",
+    "options": [
+      "Nike",
+      "Puma",
+      "Adidas"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-817",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿Qué selección ganó la Copa América 2011 jugada en Argentina?",
+    "options": [
+      "Uruguay",
+      "Paraguay",
+      "Brasil"
+    ],
+    "answer": 0,
+    "topic": "arg-817"
+  },
+  {
+    "key": "arg-818",
+    "category": "curiosidades",
+    "difficulty": "easy",
+    "prompt": "¿De qué club era hincha el papa Francisco?",
+    "options": [
+      "Huracán",
+      "San Lorenzo",
+      "Boca"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-819",
+    "category": "titulos",
+    "difficulty": "easy",
+    "prompt": "¿Qué partido enfrenta a fin de año a los campeones del Apertura y del Clausura?",
+    "options": [
+      "La Supercopa Argentina",
+      "La Copa de la Liga",
+      "El Trofeo de Campeones"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-820",
+    "category": "titulos",
+    "difficulty": "easy",
+    "prompt": "¿Qué club argentino ganó la Copa Sudamericana 2025?",
+    "options": [
+      "Lanús",
+      "Racing",
+      "Independiente"
+    ],
+    "answer": 0,
+    "topic": "arg-020"
+  },
+  {
+    "key": "arg-821",
+    "category": "internacionales",
+    "difficulty": "easy",
+    "prompt": "¿Qué club brasileño ganó la Libertadores 2025 en Lima?",
+    "options": [
+      "Palmeiras",
+      "Flamengo",
+      "Botafogo"
+    ],
+    "answer": 1,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-822",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Alexis Mac Allister?",
+    "options": [
+      "El Ruso",
+      "El Tucu",
+      "El Colorado"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-823",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Lisandro Martínez en Inglaterra?",
+    "options": [
+      "El Carnicero",
+      "El Toro",
+      "El Cuti"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-824",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Gonzalo Montiel?",
+    "options": [
+      "Huevo",
+      "Cachete",
+      "Cuti"
+    ],
+    "answer": 1,
+    "topic": "arg-734"
+  },
+  {
+    "key": "arg-825",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene el exarquero Germán Burgos?",
+    "options": [
+      "El Pato",
+      "Chiquito",
+      "El Mono"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-826",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Pablo Aimar?",
+    "options": [
+      "El Payasito",
+      "El Conejo",
+      "El Burrito"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-827",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Hernán Crespo?",
+    "options": [
+      "Batigol",
+      "Valdanito",
+      "El Torito"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-828",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Javier Saviola?",
+    "options": [
+      "El Payasito",
+      "El Pocho",
+      "El Conejo"
+    ],
+    "answer": 2,
+    "topic": "arg-742"
+  },
+  {
+    "key": "arg-829",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Fernando Cavenaghi?",
+    "options": [
+      "El Torito",
+      "El Conejo",
+      "El Pipa"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-830",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Rodrigo Palacio?",
+    "options": [
+      "La Joya",
+      "El Trenza",
+      "El Chino"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-831",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Paulo Dybala?",
+    "options": [
+      "El Trenza",
+      "El Pocho",
+      "La Joya"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-832",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Gabriel Heinze?",
+    "options": [
+      "El Gringo",
+      "El Polaco",
+      "El Ruso"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-833",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Martín Demichelis?",
+    "options": [
+      "Muñeco",
+      "Micho",
+      "Cholo"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-834",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Ricardo Gareca?",
+    "options": [
+      "El Tolo",
+      "El Bambino",
+      "El Tigre"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-835",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tenía Alejandro Sabella?",
+    "options": [
+      "Pachorra",
+      "Tolo",
+      "Bambino"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-836",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Américo Gallego?",
+    "options": [
+      "El Tigre",
+      "El Tolo",
+      "El Coco"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-837",
+    "category": "apodos",
+    "difficulty": "easy",
+    "prompt": "¿Qué apodo tiene Julio César Falcioni?",
+    "options": [
+      "El Virrey",
+      "El Narigón",
+      "El Emperador"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-838",
+    "category": "estadios",
+    "difficulty": "easy",
+    "prompt": "¿Qué capacidad aproximada tiene el Monumental tras su remodelación de 2023?",
+    "options": [
+      "84.000",
+      "60.000",
+      "100.000"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-839",
+    "category": "estadios",
+    "difficulty": "easy",
+    "prompt": "¿Qué club juega de local en «la Ciudadela»?",
+    "options": [
+      "Atlético Tucumán",
+      "San Martín de Tucumán",
+      "Central Córdoba"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-840",
+    "category": "clasicos",
+    "difficulty": "easy",
+    "prompt": "¿Qué selección eliminó por penales a la Argentina local en la Copa América 2011?",
+    "options": [
+      "Paraguay",
+      "Colombia",
+      "Uruguay"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-841",
+    "category": "idolos",
+    "difficulty": "easy",
+    "prompt": "¿Qué ídolo de Racing fue elegido presidente del club en 2023?",
+    "options": [
+      "Diego Milito",
+      "Lisandro López",
+      "Claudio López"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-842",
+    "category": "titulos",
+    "difficulty": "medium",
+    "prompt": "¿En qué estadio se jugó la final del Clausura 2025 entre Estudiantes y Racing?",
+    "options": [
+      "Mario Alberto Kempes",
+      "Madre de Ciudades",
+      "Estadio Único de La Plata"
+    ],
+    "answer": 1,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-843",
+    "category": "titulos",
+    "difficulty": "medium",
+    "prompt": "¿En qué estadio se jugó la final de la Copa Argentina 2025?",
+    "options": [
+      "El Malvinas Argentinas",
+      "El Monumental",
+      "El de Instituto, en Córdoba"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-844",
+    "category": "titulos",
+    "difficulty": "medium",
+    "prompt": "¿Contra quién ganó Lanús la final de la Sudamericana 2025?",
+    "options": [
+      "Atlético Mineiro",
+      "Fluminense",
+      "Cruzeiro"
+    ],
+    "answer": 0,
+    "topic": "arg-020"
+  },
+  {
+    "key": "arg-845",
+    "category": "titulos",
+    "difficulty": "medium",
+    "prompt": "¿Cómo se definió la final de la Sudamericana 2025 que ganó Lanús?",
+    "options": [
+      "1-0 en el alargue",
+      "0-0 y penales",
+      "2-1 en los 90 minutos"
+    ],
+    "answer": 1,
+    "topic": "arg-020"
+  },
+  {
+    "key": "arg-846",
+    "category": "titulos",
+    "difficulty": "medium",
+    "prompt": "¿En qué ciudad ganó Lanús la Sudamericana 2025?",
+    "options": [
+      "Montevideo",
+      "Lima",
+      "Asunción"
+    ],
+    "answer": 2,
+    "topic": "arg-020"
+  },
+  {
+    "key": "arg-847",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT llevó a Lanús a ganar la Sudamericana 2025?",
+    "options": [
+      "Mauricio Pellegrino",
+      "Ricardo Zielinski",
+      "Jorge Almirón"
+    ],
+    "answer": 0,
+    "topic": "arg-020"
+  },
+  {
+    "key": "arg-848",
+    "category": "titulos",
+    "difficulty": "medium",
+    "prompt": "¿Cuántas Copas Sudamericanas tiene Lanús tras la de 2025?",
+    "options": [
+      "Una",
+      "Dos",
+      "Tres"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-849",
+    "category": "ascensos",
+    "difficulty": "medium",
+    "prompt": "¿Qué club ascendió directo a Primera como campeón de la Primera Nacional 2025?",
+    "options": [
+      "Estudiantes de Río Cuarto",
+      "Deportivo Madryn",
+      "Gimnasia de Mendoza"
+    ],
+    "answer": 2,
+    "topic": "arg-764"
+  },
+  {
+    "key": "arg-850",
+    "category": "ascensos",
+    "difficulty": "medium",
+    "prompt": "¿Qué club ascendió a Primera en 2025 junto a Gimnasia de Mendoza?",
+    "options": [
+      "Estudiantes de Río Cuarto",
+      "Atlanta",
+      "Chacarita"
+    ],
+    "answer": 0,
+    "topic": "arg-764"
+  },
+  {
+    "key": "arg-851",
+    "category": "ascensos",
+    "difficulty": "medium",
+    "prompt": "¿Qué dos clubes descendieron de Primera al cierre de 2025?",
+    "options": [
+      "Aldosivi y Talleres",
+      "Godoy Cruz y San Martín de San Juan",
+      "Sarmiento y Riestra"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-852",
+    "category": "ascensos",
+    "difficulty": "medium",
+    "prompt": "¿Qué club ganó la Primera Nacional 2021 y volvió a Primera?",
+    "options": [
+      "Barracas Central",
+      "Belgrano",
+      "Tigre"
+    ],
+    "answer": 2,
+    "topic": "arg-852"
+  },
+  {
+    "key": "arg-853",
+    "category": "ascensos",
+    "difficulty": "medium",
+    "prompt": "¿Qué club ascendió a Primera en 2021 junto a Tigre?",
+    "options": [
+      "Barracas Central",
+      "Instituto",
+      "Deportivo Riestra"
+    ],
+    "answer": 0,
+    "topic": "arg-852"
+  },
+  {
+    "key": "arg-854",
+    "category": "ascensos",
+    "difficulty": "medium",
+    "prompt": "¿Qué club ganó la Primera Nacional 2022 y volvió a Primera?",
+    "options": [
+      "Instituto",
+      "Belgrano",
+      "Tigre"
+    ],
+    "answer": 1,
+    "topic": "arg-854"
+  },
+  {
+    "key": "arg-855",
+    "category": "ascensos",
+    "difficulty": "medium",
+    "prompt": "¿Qué club cordobés ascendió a Primera en 2022 junto a Belgrano?",
+    "options": [
+      "Talleres",
+      "Racing de Córdoba",
+      "Instituto"
+    ],
+    "answer": 2,
+    "topic": "arg-854"
+  },
+  {
+    "key": "arg-856",
+    "category": "ascensos",
+    "difficulty": "medium",
+    "prompt": "¿Qué dos clubes ascendieron a Primera en 2019?",
+    "options": [
+      "Arsenal y Central Córdoba",
+      "Platense y Sarmiento",
+      "Tigre y Barracas Central"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-857",
+    "category": "ascensos",
+    "difficulty": "medium",
+    "prompt": "¿En qué año volvió Racing a Primera tras su descenso de 1983?",
+    "options": [
+      "1984",
+      "1985",
+      "1988"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-858",
+    "category": "ascensos",
+    "difficulty": "medium",
+    "prompt": "¿En qué año volvió San Lorenzo a Primera tras su descenso de 1981?",
+    "options": [
+      "1983",
+      "1985",
+      "1982"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-859",
+    "category": "titulos",
+    "difficulty": "medium",
+    "prompt": "¿Qué club ganó el Nacional 1976 en una final ante River, con gol de Rubén Suñé?",
+    "options": [
+      "Boca",
+      "Huracán",
+      "Independiente"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-860",
+    "category": "titulos",
+    "difficulty": "medium",
+    "prompt": "¿Qué club ganó el campeonato 1985-86 y luego la Libertadores 1986?",
+    "options": [
+      "Boca",
+      "River",
+      "Argentinos Juniors"
+    ],
+    "answer": 1,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-861",
+    "category": "titulos",
+    "difficulty": "medium",
+    "prompt": "¿Cómo se llamó al Racing campeón de 1966 dirigido por Juan José Pizzuti?",
+    "options": [
+      "La Academia de Oro",
+      "Los Matadores",
+      "El Equipo de José"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-862",
+    "category": "titulos",
+    "difficulty": "medium",
+    "prompt": "¿Cuántos partidos invicto estuvo el Boca de Bianchi entre 1998 y 1999, récord del profesionalismo?",
+    "options": [
+      "40",
+      "30",
+      "50"
+    ],
+    "answer": 0,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-863",
+    "category": "titulos",
+    "difficulty": "medium",
+    "prompt": "¿Qué club argentino ganó la Supercopa Sudamericana 1989 ante Independiente?",
+    "options": [
+      "Racing",
+      "Boca",
+      "River"
+    ],
+    "answer": 1,
+    "topic": "arg-032"
+  },
+  {
+    "key": "arg-864",
+    "category": "titulos",
+    "difficulty": "medium",
+    "prompt": "¿Qué club argentino ganó la Recopa Sudamericana 1990?",
+    "options": [
+      "River",
+      "Independiente",
+      "Boca"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-865",
+    "category": "titulos",
+    "difficulty": "medium",
+    "prompt": "¿Cuántas Recopas Sudamericanas ganó Boca?",
+    "options": [
+      "Cuatro",
+      "Dos",
+      "Seis"
+    ],
+    "answer": 0,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-866",
+    "category": "titulos",
+    "difficulty": "medium",
+    "prompt": "¿Cuántas Recopas Sudamericanas ganó River?",
+    "options": [
+      "Una",
+      "Tres",
+      "Cinco"
+    ],
+    "answer": 1,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-867",
+    "category": "titulos",
+    "difficulty": "medium",
+    "prompt": "¿Qué club argentino ganó la Copa Suruga Bank 2008 en Japón?",
+    "options": [
+      "Lanús",
+      "Estudiantes",
+      "Arsenal"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-868",
+    "category": "titulos",
+    "difficulty": "medium",
+    "prompt": "¿Qué club argentino ganó la Recopa Sudamericana 2021 ante Palmeiras?",
+    "options": [
+      "Defensa y Justicia",
+      "River",
+      "Lanús"
+    ],
+    "answer": 0,
+    "topic": "arg-868"
+  },
+  {
+    "key": "arg-869",
+    "category": "titulos",
+    "difficulty": "medium",
+    "prompt": "¿Qué club ganó la Copa Conmebol 1996?",
+    "options": [
+      "Talleres",
+      "Lanús",
+      "Rosario Central"
+    ],
+    "answer": 1,
+    "topic": "arg-020"
+  },
+  {
+    "key": "arg-870",
+    "category": "internacionales",
+    "difficulty": "medium",
+    "prompt": "¿Quién abrió el marcador de River en la final de la Libertadores 2015 ante Tigres?",
+    "options": [
+      "Carlos Sánchez",
+      "Ramiro Funes Mori",
+      "Lucas Alario"
+    ],
+    "answer": 2,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-871",
+    "category": "internacionales",
+    "difficulty": "medium",
+    "prompt": "¿Quién fue el capitán de River campeón de la Libertadores 2018?",
+    "options": [
+      "Leonardo Ponzio",
+      "Javier Pinola",
+      "Franco Armani"
+    ],
+    "answer": 0,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-872",
+    "category": "internacionales",
+    "difficulty": "medium",
+    "prompt": "¿Qué club brasileño le ganó a Racing la semifinal de la Libertadores 2025?",
+    "options": [
+      "Palmeiras",
+      "Flamengo",
+      "Botafogo"
+    ],
+    "answer": 1,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-873",
+    "category": "internacionales",
+    "difficulty": "medium",
+    "prompt": "¿Contra qué club brasileño ganó Racing la Recopa Sudamericana 2025?",
+    "options": [
+      "Flamengo",
+      "Fluminense",
+      "Botafogo"
+    ],
+    "answer": 2,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-874",
+    "category": "internacionales",
+    "difficulty": "medium",
+    "prompt": "¿Contra qué club ganó Talleres la final de la Copa Conmebol 1999?",
+    "options": [
+      "CSA de Brasil",
+      "Peñarol",
+      "Colo-Colo"
+    ],
+    "answer": 0,
+    "topic": "arg-348"
+  },
+  {
+    "key": "arg-876",
+    "category": "internacionales",
+    "difficulty": "medium",
+    "prompt": "¿Qué club brasileño eliminó a River en la semifinal de la Libertadores 2024?",
+    "options": [
+      "Botafogo",
+      "Flamengo",
+      "Atlético Mineiro"
+    ],
+    "answer": 2,
+    "topic": "arg-876"
+  },
+  {
+    "key": "arg-877",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT llevó a Independiente a ganar la Sudamericana 2017?",
+    "options": [
+      "Ariel Holan",
+      "Gabriel Milito",
+      "Ricardo Pavoni"
+    ],
+    "answer": 0,
+    "topic": "arg-032"
+  },
+  {
+    "key": "arg-878",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT llevó a Independiente a ganar la Sudamericana 2010?",
+    "options": [
+      "Américo Gallego",
+      "Antonio Mohamed",
+      "Daniel Garnero"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-879",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT llevó a San Lorenzo a ganar la Sudamericana 2002?",
+    "options": [
+      "Manuel Pellegrini",
+      "Néstor Gorosito",
+      "Rubén Darío Insúa"
+    ],
+    "answer": 2,
+    "topic": "arg-463"
+  },
+  {
+    "key": "arg-880",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT llevó a Lanús a la final de la Libertadores 2017?",
+    "options": [
+      "Jorge Almirón",
+      "Guillermo Barros Schelotto",
+      "Luis Zubeldía"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-881",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT dirigió al Huracán del Clausura 2009, recordado por su juego?",
+    "options": [
+      "Claudio Ubeda",
+      "Ángel Cappa",
+      "Héctor Rivoira"
+    ],
+    "answer": 1,
+    "topic": "arg-469"
+  },
+  {
+    "key": "arg-882",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT dirigió a Argentina en el Mundial 2006?",
+    "options": [
+      "Marcelo Bielsa",
+      "Alfio Basile",
+      "José Pékerman"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-883",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT dirigió a Argentina en el Mundial de Francia 1998?",
+    "options": [
+      "Daniel Passarella",
+      "Alfio Basile",
+      "José Pékerman"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-884",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT dirigió a Argentina en el Mundial 1994?",
+    "options": [
+      "Carlos Bilardo",
+      "Alfio Basile",
+      "Daniel Passarella"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-885",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT dirigió a Argentina en el Mundial de España 1982?",
+    "options": [
+      "Carlos Bilardo",
+      "Juan Carlos Lorenzo",
+      "César Luis Menotti"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-886",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT dirigió a Argentina en la Copa América 2015?",
+    "options": [
+      "Gerardo Martino",
+      "Alejandro Sabella",
+      "Edgardo Bauza"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-887",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT llevó a Argentina a ganar los Mundiales Sub-20 de 1995, 1997 y 2001?",
+    "options": [
+      "Hugo Tocalli",
+      "José Pékerman",
+      "Francisco Ferraro"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-888",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT llevó a Argentina al oro olímpico de Atenas 2004?",
+    "options": [
+      "Sergio Batista",
+      "José Pékerman",
+      "Marcelo Bielsa"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-889",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT llevó a Argentina al oro olímpico de Pekín 2008?",
+    "options": [
+      "Sergio Batista",
+      "Marcelo Bielsa",
+      "Alfio Basile"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-890",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT dirigió a Boca en el Mundial de Clubes 2025?",
+    "options": [
+      "Fernando Gago",
+      "Miguel Ángel Russo",
+      "Diego Martínez"
+    ],
+    "answer": 1,
+    "topic": "arg-788"
+  },
+  {
+    "key": "arg-891",
+    "category": "seleccion",
+    "difficulty": "medium",
+    "prompt": "¿Quién hizo los dos goles de Argentina en la final de la Copa América 1993 ante México?",
+    "options": [
+      "Diego Simeone",
+      "Claudio Caniggia",
+      "Gabriel Batistuta"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-892",
+    "category": "seleccion",
+    "difficulty": "medium",
+    "prompt": "¿En qué país ganó Argentina la Copa América 1993?",
+    "options": [
+      "Ecuador",
+      "Uruguay",
+      "Bolivia"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-893",
+    "category": "seleccion",
+    "difficulty": "medium",
+    "prompt": "¿En qué país ganó Argentina la Copa América 1991?",
+    "options": [
+      "Paraguay",
+      "Chile",
+      "Brasil"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-894",
+    "category": "seleccion",
+    "difficulty": "medium",
+    "prompt": "¿Qué dos argentinos erraron en la tanda de la final de la Copa América 2016?",
+    "options": [
+      "Higuaín y Agüero",
+      "Mascherano y Banega",
+      "Messi y Biglia"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-895",
+    "category": "seleccion",
+    "difficulty": "medium",
+    "prompt": "¿Qué argentinos erraron en la tanda de la final de la Copa América 2015?",
+    "options": [
+      "Higuaín y Banega",
+      "Messi y Biglia",
+      "Agüero y Tevez"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-896",
+    "category": "seleccion",
+    "difficulty": "medium",
+    "prompt": "¿Quién fue la figura de Argentina en el Mundial Sub-20 2001?",
+    "options": [
+      "Andrés D'Alessandro",
+      "Javier Saviola",
+      "Esteban Cambiasso"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-897",
+    "category": "seleccion",
+    "difficulty": "medium",
+    "prompt": "¿Quién fue la figura de Argentina campeona del Mundial Sub-20 2007?",
+    "options": [
+      "Ángel Di María",
+      "Ever Banega",
+      "Sergio Agüero"
+    ],
+    "answer": 2,
+    "topic": "arg-897"
+  },
+  {
+    "key": "arg-898",
+    "category": "seleccion",
+    "difficulty": "medium",
+    "prompt": "¿A quién superó Messi en 2016 como máximo goleador de la Selección?",
+    "options": [
+      "Gabriel Batistuta",
+      "Hernán Crespo",
+      "Diego Maradona"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-899",
+    "category": "seleccion",
+    "difficulty": "medium",
+    "prompt": "¿A quién superó Messi como el jugador con más partidos en la Selección?",
+    "options": [
+      "Javier Zanetti",
+      "Javier Mascherano",
+      "Roberto Ayala"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-900",
+    "category": "seleccion",
+    "difficulty": "medium",
+    "prompt": "¿Qué arquero atajó para Argentina en el Mundial 1986?",
+    "options": [
+      "Ubaldo Fillol",
+      "Luis Islas",
+      "Nery Pumpido"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-901",
+    "category": "seleccion",
+    "difficulty": "medium",
+    "prompt": "¿Qué color de camiseta usó Argentina ante Inglaterra en los cuartos de 1986?",
+    "options": [
+      "Azul",
+      "Blanca",
+      "Negra"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-902",
+    "category": "seleccion",
+    "difficulty": "medium",
+    "prompt": "¿Qué marca vistió a Argentina en el Mundial 1986?",
+    "options": [
+      "Adidas",
+      "Le Coq Sportif",
+      "Umbro"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-903",
+    "category": "seleccion",
+    "difficulty": "medium",
+    "prompt": "¿En qué estadio perdió Argentina la final de la Copa América 2016?",
+    "options": [
+      "Rose Bowl",
+      "Soldier Field",
+      "MetLife Stadium"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-904",
+    "category": "seleccion",
+    "difficulty": "medium",
+    "prompt": "¿En qué ciudad se jugó la final de la Copa América 2024?",
+    "options": [
+      "Miami",
+      "Nueva York",
+      "Los Ángeles"
+    ],
+    "answer": 0,
+    "topic": "arg-904"
+  },
+  {
+    "key": "arg-905",
+    "category": "seleccion",
+    "difficulty": "medium",
+    "prompt": "¿Qué selección le ganó a Argentina la Copa América 2019 en semifinales?",
+    "options": [
+      "Chile",
+      "Brasil",
+      "Uruguay"
+    ],
+    "answer": 1,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-906",
+    "category": "seleccion",
+    "difficulty": "medium",
+    "prompt": "¿En qué Copa América salió Argentina tercera tras ganarle a Chile, con la expulsión de Messi?",
+    "options": [
+      "2015",
+      "2021",
+      "2019"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-907",
+    "category": "seleccion",
+    "difficulty": "medium",
+    "prompt": "¿Qué selección le ganó la final de la Copa Confederaciones 2005 a Argentina?",
+    "options": [
+      "Brasil",
+      "México",
+      "Alemania"
+    ],
+    "answer": 0,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-908",
+    "category": "seleccion",
+    "difficulty": "medium",
+    "prompt": "¿Qué Copa ganó Argentina en 1992 en Arabia Saudita?",
+    "options": [
+      "La Copa América",
+      "La Copa Confederaciones",
+      "La Copa Artemio Franchi"
+    ],
+    "answer": 1,
+    "topic": "arg-908"
+  },
+  {
+    "key": "arg-909",
+    "category": "seleccion",
+    "difficulty": "medium",
+    "prompt": "¿Contra qué selección ganó Argentina la Copa Artemio Franchi de 1993?",
+    "options": [
+      "Brasil",
+      "Italia",
+      "Dinamarca"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-910",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿Qué argentino ganó dos Balones de Oro con el Real Madrid, en 1957 y 1959?",
+    "options": [
+      "Alfredo Di Stéfano",
+      "Omar Sívori",
+      "Héctor Rial"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-911",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿Qué argentino ganó el Balón de Oro de 1961 jugando para Italia?",
+    "options": [
+      "Alfredo Di Stéfano",
+      "Omar Sívori",
+      "Antonio Angelillo"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-912",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿En qué club argentino jugó Riquelme en 2014, tras dejar Boca?",
+    "options": [
+      "Tigre",
+      "Racing",
+      "Argentinos Juniors"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-913",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿En qué club español terminó Maradona su etapa europea, en 1992-93?",
+    "options": [
+      "Sevilla",
+      "Barcelona",
+      "Atlético de Madrid"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-914",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿Qué ídolo de Estudiantes fue elegido presidente del club en 2014?",
+    "options": [
+      "Mariano Andújar",
+      "Juan Sebastián Verón",
+      "José Luis Calderón"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-915",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿Qué ídolo de Independiente es «el Bocha» y debutó en 1972?",
+    "options": [
+      "Daniel Bertoni",
+      "Ricardo Pavoni",
+      "Ricardo Bochini"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-916",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿En qué club se retiró Martín Palermo como jugador?",
+    "options": [
+      "Boca",
+      "Estudiantes",
+      "Villarreal"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-917",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿En qué club debutó Martín Palermo?",
+    "options": [
+      "Boca",
+      "Estudiantes",
+      "Gimnasia"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-918",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿En qué club argentino jugó Zanetti en Primera antes de ir al Inter?",
+    "options": [
+      "Lanús",
+      "Independiente",
+      "Banfield"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-919",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿En qué club debutó Esteban Cambiasso en Primera?",
+    "options": [
+      "Independiente",
+      "River",
+      "Argentinos Juniors"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-920",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿En qué club debutó Pablo Zabaleta?",
+    "options": [
+      "Huracán",
+      "San Lorenzo",
+      "Vélez"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-922",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿En qué club debutó Sergio Romero?",
+    "options": [
+      "Racing",
+      "Independiente",
+      "Boca"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-923",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿En qué club argentino jugaba Enzo Fernández antes de ir al Benfica?",
+    "options": [
+      "Defensa y Justicia",
+      "River",
+      "Boca"
+    ],
+    "answer": 1,
+    "topic": "arg-923"
+  },
+  {
+    "key": "arg-924",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿A qué club argentino fue a préstamo Enzo Fernández antes de consolidarse en River?",
+    "options": [
+      "Argentinos Juniors",
+      "Huracán",
+      "Defensa y Justicia"
+    ],
+    "answer": 2,
+    "topic": "arg-923"
+  },
+  {
+    "key": "arg-925",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿A qué club inglés pasó Julián Álvarez desde River?",
+    "options": [
+      "Manchester City",
+      "Chelsea",
+      "Liverpool"
+    ],
+    "answer": 0,
+    "topic": "arg-925"
+  },
+  {
+    "key": "arg-926",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿A qué club pasó Julián Álvarez en 2024 desde el Manchester City?",
+    "options": [
+      "Barcelona",
+      "Atlético de Madrid",
+      "Chelsea"
+    ],
+    "answer": 1,
+    "topic": "arg-925"
+  },
+  {
+    "key": "arg-927",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿En qué club debutó Rodrigo Palacio?",
+    "options": [
+      "Banfield",
+      "Boca",
+      "Huracán de Tres Arroyos"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-928",
+    "category": "estadios",
+    "difficulty": "medium",
+    "prompt": "¿Qué nombre tenía el estadio Mario Alberto Kempes durante el Mundial 78?",
+    "options": [
+      "Chateau Carreras",
+      "Gigante de Alberdi",
+      "Estadio Olímpico"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-929",
+    "category": "estadios",
+    "difficulty": "medium",
+    "prompt": "¿Qué estadio mendocino se construyó para el Mundial 78?",
+    "options": [
+      "Feliciano Gambarte",
+      "Malvinas Argentinas",
+      "Bautista Gargantini"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-930",
+    "category": "estadios",
+    "difficulty": "medium",
+    "prompt": "¿Qué estadio de Mar del Plata fue sede del Mundial 78?",
+    "options": [
+      "Estadio Ciudad de Mar del Plata",
+      "Estadio Rumencó",
+      "José María Minella"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-931",
+    "category": "estadios",
+    "difficulty": "medium",
+    "prompt": "¿Cuántos estadios tuvo el Mundial 1978?",
+    "options": [
+      "Seis",
+      "Ocho",
+      "Cuatro"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-932",
+    "category": "estadios",
+    "difficulty": "medium",
+    "prompt": "¿Qué estadio rosarino fue sede del Mundial 78?",
+    "options": [
+      "Coloso del Parque",
+      "Gigante de Arroyito",
+      "Estadio Olímpico de Rosario"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-933",
+    "category": "estadios",
+    "difficulty": "medium",
+    "prompt": "¿Qué club juega en el estadio Brigadier López?",
+    "options": [
+      "Unión",
+      "Patronato",
+      "Colón"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-934",
+    "category": "estadios",
+    "difficulty": "medium",
+    "prompt": "¿Qué club juega de local en el estadio Feliciano Gambarte, su cancha histórica?",
+    "options": [
+      "Godoy Cruz",
+      "Independiente Rivadavia",
+      "Gimnasia de Mendoza"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-935",
+    "category": "estadios",
+    "difficulty": "medium",
+    "prompt": "¿Qué estadio se conoce como «el Palacio»?",
+    "options": [
+      "El de Vélez",
+      "El de Huracán",
+      "El de Lanús"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-936",
+    "category": "estadios",
+    "difficulty": "medium",
+    "prompt": "¿Qué estadio de Avellaneda se reinauguró en 2009 tras ser demolido?",
+    "options": [
+      "El de Racing",
+      "El de Arsenal",
+      "El de Independiente"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-938",
+    "category": "historia",
+    "difficulty": "medium",
+    "prompt": "¿Qué dirigente presidió la AFA desde 1979 hasta su muerte en 2014?",
+    "options": [
+      "Claudio Tapia",
+      "Julio Grondona",
+      "Luis Segura"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-939",
+    "category": "historia",
+    "difficulty": "medium",
+    "prompt": "¿Cuál es el club más antiguo de la Primera actual, fundado en 1887?",
+    "options": [
+      "Rosario Central",
+      "Banfield",
+      "Gimnasia y Esgrima La Plata"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-940",
+    "category": "historia",
+    "difficulty": "medium",
+    "prompt": "¿Qué club fue fundado en 1905 por socios que se fueron de Gimnasia y Esgrima La Plata?",
+    "options": [
+      "Estudiantes",
+      "Cambaceres",
+      "Villa San Carlos"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-941",
+    "category": "historia",
+    "difficulty": "medium",
+    "prompt": "¿Qué club ganó el Nacional 1978 ante River?",
+    "options": [
+      "Boca",
+      "Independiente",
+      "Talleres"
+    ],
+    "answer": 1,
+    "topic": "arg-1007"
+  },
+  {
+    "key": "arg-942",
+    "category": "historia",
+    "difficulty": "medium",
+    "prompt": "¿Qué club ganó el Metropolitano 1977?",
+    "options": [
+      "Boca",
+      "Independiente",
+      "River"
+    ],
+    "answer": 2,
+    "topic": "arg-1007"
+  },
+  {
+    "key": "arg-943",
+    "category": "historia",
+    "difficulty": "medium",
+    "prompt": "¿Qué club ganó el Metropolitano 1976?",
+    "options": [
+      "Boca",
+      "Huracán",
+      "River"
+    ],
+    "answer": 0,
+    "topic": "arg-673"
+  },
+  {
+    "key": "arg-944",
+    "category": "historia",
+    "difficulty": "medium",
+    "prompt": "¿Qué selección ganó la Copa América 1987 jugada en Argentina?",
+    "options": [
+      "Chile",
+      "Uruguay",
+      "Argentina"
+    ],
+    "answer": 1,
+    "topic": "arg-817"
+  },
+  {
+    "key": "arg-945",
+    "category": "historia",
+    "difficulty": "medium",
+    "prompt": "¿Qué hizo la AFA en 1934 para unificar el fútbol argentino?",
+    "options": [
+      "Creó la Copa Argentina",
+      "Creó el ascenso",
+      "Fusionó las ligas amateur y profesional"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-946",
+    "category": "historia",
+    "difficulty": "medium",
+    "prompt": "¿En qué año se creó la Copa de la Liga Profesional?",
+    "options": [
+      "2020",
+      "2018",
+      "2022"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-947",
+    "category": "historia",
+    "difficulty": "medium",
+    "prompt": "¿En qué año se jugó la primera edición de la Copa Libertadores?",
+    "options": [
+      "1955",
+      "1960",
+      "1964"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-948",
+    "category": "historia",
+    "difficulty": "medium",
+    "prompt": "¿Qué club ganó la Copa Libertadores 1960, la primera edición?",
+    "options": [
+      "Independiente",
+      "Olimpia",
+      "Peñarol"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-949",
+    "category": "historia",
+    "difficulty": "medium",
+    "prompt": "¿En qué año ganó un club argentino la Libertadores por primera vez?",
+    "options": [
+      "1964",
+      "1960",
+      "1967"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-950",
+    "category": "clasicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué club ganó la semifinal Boca-River de la Libertadores 2004?",
+    "options": [
+      "River",
+      "Boca",
+      "Ninguno: fue suspendida"
+    ],
+    "answer": 1,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-951",
+    "category": "clasicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué club eliminó a River en los cuartos de la Libertadores 2000 con el regreso de Palermo?",
+    "options": [
+      "Racing",
+      "Independiente",
+      "Boca"
+    ],
+    "answer": 2,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-952",
+    "category": "clasicos",
+    "difficulty": "medium",
+    "prompt": "¿En qué instancia se cruzaron Boca y River en la Sudamericana 2014?",
+    "options": [
+      "Semifinales",
+      "Final",
+      "Octavos"
+    ],
+    "answer": 0,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-953",
+    "category": "clasicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué arquero de River le atajó un penal a Gigliotti en la semi de la Sudamericana 2014?",
+    "options": [
+      "Franco Armani",
+      "Marcelo Barovero",
+      "Juan Pablo Carrizo"
+    ],
+    "answer": 1,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-954",
+    "category": "goleadores",
+    "difficulty": "medium",
+    "prompt": "¿Quién fue el goleador de Argentina en la Copa América 2021, compartido con Luis Díaz?",
+    "options": [
+      "Lautaro Martínez",
+      "Ángel Di María",
+      "Lionel Messi"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-955",
+    "category": "goleadores",
+    "difficulty": "medium",
+    "prompt": "¿Quién fue el goleador de la Copa América 2024?",
+    "options": [
+      "Lautaro Martínez",
+      "Lionel Messi",
+      "Julián Álvarez"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-956",
+    "category": "goleadores",
+    "difficulty": "medium",
+    "prompt": "¿Quién fue el goleador del Mundial 1978 con Argentina?",
+    "options": [
+      "Leopoldo Luque",
+      "Mario Kempes",
+      "Daniel Bertoni"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-957",
+    "category": "goleadores",
+    "difficulty": "hard",
+    "prompt": "¿Qué argentino es el máximo goleador histórico de la Copa América, con 17 goles?",
+    "options": [
+      "Lionel Messi",
+      "Gabriel Batistuta",
+      "Norberto Méndez"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-958",
+    "category": "titulos",
+    "difficulty": "hard",
+    "prompt": "¿Quién pateó el penal decisivo de Independiente Rivadavia en la final de la Copa Argentina 2025?",
+    "options": [
+      "Sebastián Villa",
+      "Leonard Costa",
+      "Alex Arce"
+    ],
+    "answer": 0,
+    "topic": "arg-005"
+  },
+  {
+    "key": "arg-959",
+    "category": "titulos",
+    "difficulty": "hard",
+    "prompt": "¿Qué arquero fue figura de Independiente Rivadavia en la tanda de la Copa Argentina 2025?",
+    "options": [
+      "Ezequiel Centurión",
+      "Gonzalo Marinelli",
+      "Nelson Insfrán"
+    ],
+    "answer": 1,
+    "topic": "arg-005"
+  },
+  {
+    "key": "arg-960",
+    "category": "titulos",
+    "difficulty": "hard",
+    "prompt": "¿Qué arquero de Lanús atajó el último penal de la final de la Sudamericana 2025?",
+    "options": [
+      "Lucas Acosta",
+      "Fernando Monetti",
+      "Nahuel Losada"
+    ],
+    "answer": 2,
+    "topic": "arg-020"
+  },
+  {
+    "key": "arg-961",
+    "category": "titulos",
+    "difficulty": "hard",
+    "prompt": "¿Quién convirtió el penal del título de Lanús en la Sudamericana 2025?",
+    "options": [
+      "Lautaro Acosta",
+      "Walter Bou",
+      "Marcelino Moreno"
+    ],
+    "answer": 0,
+    "topic": "arg-020"
+  },
+  {
+    "key": "arg-962",
+    "category": "titulos",
+    "difficulty": "hard",
+    "prompt": "¿Qué club ganó la Copa Suruga Bank 2018?",
+    "options": [
+      "Lanús",
+      "Independiente",
+      "River"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-963",
+    "category": "titulos",
+    "difficulty": "hard",
+    "prompt": "¿Qué club ganó la Copa Argentina 1969?",
+    "options": [
+      "Atlanta",
+      "Kimberley",
+      "Boca"
+    ],
+    "answer": 2,
+    "topic": "arg-032"
+  },
+  {
+    "key": "arg-964",
+    "category": "titulos",
+    "difficulty": "hard",
+    "prompt": "¿Contra quién ganó Lanús la final de la Copa Conmebol 1996?",
+    "options": [
+      "Independiente Santa Fe",
+      "Atlético Mineiro",
+      "Rosario Central"
+    ],
+    "answer": 0,
+    "topic": "arg-020"
+  },
+  {
+    "key": "arg-965",
+    "category": "internacionales",
+    "difficulty": "hard",
+    "prompt": "¿Qué uruguayo de River convirtió de penal en la final de la Libertadores 2015?",
+    "options": [
+      "Rodrigo Mora",
+      "Carlos Sánchez",
+      "Tabaré Viudez"
+    ],
+    "answer": 1,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-966",
+    "category": "internacionales",
+    "difficulty": "hard",
+    "prompt": "¿Qué club venció a Estudiantes en la final de la Recopa Sudamericana 2010?",
+    "options": [
+      "Internacional",
+      "São Paulo",
+      "LDU Quito"
+    ],
+    "answer": 2,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-967",
+    "category": "tecnicos",
+    "difficulty": "hard",
+    "prompt": "¿Qué DT llevó a Arsenal a ganar la Sudamericana 2007?",
+    "options": [
+      "Gustavo Alfaro",
+      "Jorge Burruchaga",
+      "Daniel Garnero"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-968",
+    "category": "tecnicos",
+    "difficulty": "hard",
+    "prompt": "¿Qué DT llevó a Boca a ganar la Sudamericana 2004?",
+    "options": [
+      "Miguel Brindisi",
+      "Jorge Benítez",
+      "Alfio Basile"
+    ],
+    "answer": 1,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-969",
+    "category": "tecnicos",
+    "difficulty": "hard",
+    "prompt": "¿Qué DT llevó a Defensa y Justicia a ganar la Recopa 2021?",
+    "options": [
+      "Hernán Crespo",
+      "Ariel Holan",
+      "Sebastián Beccacece"
+    ],
+    "answer": 2,
+    "topic": "arg-868"
+  },
+  {
+    "key": "arg-970",
+    "category": "tecnicos",
+    "difficulty": "hard",
+    "prompt": "¿Qué DT dirigió a Argentina campeona del Mundial Sub-20 2007?",
+    "options": [
+      "Hugo Tocalli",
+      "Francisco Ferraro",
+      "José Pékerman"
+    ],
+    "answer": 0,
+    "topic": "arg-897"
+  },
+  {
+    "key": "arg-971",
+    "category": "seleccion",
+    "difficulty": "hard",
+    "prompt": "¿En qué estadio quedó eliminada Argentina en la Copa América 2011?",
+    "options": [
+      "Monumental",
+      "Brigadier López",
+      "Mario Alberto Kempes"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-972",
+    "category": "titulos",
+    "difficulty": "hard",
+    "prompt": "¿Cuántos partidos invicto estuvo el Racing de José en 1966?",
+    "options": [
+      "30",
+      "44",
+      "39"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-973",
+    "category": "seleccion",
+    "difficulty": "very_hard",
+    "prompt": "¿Contra qué selección ganó Argentina la Copa Confederaciones 1992 en la final?",
+    "options": [
+      "Arabia Saudita",
+      "Estados Unidos",
+      "Costa de Marfil"
+    ],
+    "answer": 0,
+    "topic": "arg-908"
+  },
+  {
+    "key": "arg-974",
+    "category": "historia",
+    "difficulty": "very_hard",
+    "prompt": "¿Qué club ganó el Metropolitano 1980?",
+    "options": [
+      "Argentinos Juniors",
+      "River",
+      "Rosario Central"
+    ],
+    "answer": 1,
+    "topic": "arg-1007"
+  },
+  {
+    "key": "arg-975",
+    "category": "historia",
+    "difficulty": "very_hard",
+    "prompt": "¿Qué club ganó el Nacional 1973?",
+    "options": [
+      "San Lorenzo",
+      "Huracán",
+      "Rosario Central"
+    ],
+    "answer": 2,
+    "topic": "arg-676"
+  },
+  {
+    "key": "arg-976",
+    "category": "historia",
+    "difficulty": "very_hard",
+    "prompt": "¿Qué club ganó el Nacional 1974?",
+    "options": [
+      "San Lorenzo",
+      "Rosario Central",
+      "Newell's"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-977",
+    "category": "internacionales",
+    "difficulty": "easy",
+    "prompt": "¿Contra qué club ganó Flamengo la final de la Libertadores 2025?",
+    "options": [
+      "Palmeiras",
+      "Racing",
+      "Botafogo"
+    ],
+    "answer": 0,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-978",
+    "category": "seleccion",
+    "difficulty": "easy",
+    "prompt": "¿En qué estadio de Miami se jugó la final de la Copa América 2024?",
+    "options": [
+      "MetLife Stadium",
+      "Hard Rock Stadium",
+      "SoFi Stadium"
+    ],
+    "answer": 1,
+    "topic": "arg-904"
+  },
+  {
+    "key": "arg-979",
+    "category": "internacionales",
+    "difficulty": "medium",
+    "prompt": "¿Quién hizo el gol de Flamengo en la final de la Libertadores 2025?",
+    "options": [
+      "Pedro",
+      "Giorgian De Arrascaeta",
+      "Danilo"
+    ],
+    "answer": 2,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-980",
+    "category": "internacionales",
+    "difficulty": "medium",
+    "prompt": "¿Qué club ganó la Libertadores 2024 ante Atlético Mineiro en el Monumental?",
+    "options": [
+      "Botafogo",
+      "Flamengo",
+      "Palmeiras"
+    ],
+    "answer": 0,
+    "topic": "arg-876"
+  },
+  {
+    "key": "arg-981",
+    "category": "internacionales",
+    "difficulty": "medium",
+    "prompt": "¿En qué estadio se jugó la final de la Libertadores 2024?",
+    "options": [
+      "La Bombonera",
+      "Monumental de River",
+      "Mario Alberto Kempes"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-982",
+    "category": "internacionales",
+    "difficulty": "medium",
+    "prompt": "¿Qué club ganó las Libertadores 2020 y 2021?",
+    "options": [
+      "Flamengo",
+      "Santos",
+      "Palmeiras"
+    ],
+    "answer": 2,
+    "topic": "arg-868"
+  },
+  {
+    "key": "arg-983",
+    "category": "internacionales",
+    "difficulty": "medium",
+    "prompt": "¿Qué club brasileño eliminó a Boca en los octavos de la Libertadores 2021 por penales?",
+    "options": [
+      "Atlético Mineiro",
+      "Corinthians",
+      "Santos"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-984",
+    "category": "internacionales",
+    "difficulty": "medium",
+    "prompt": "¿A qué club brasileño eliminó Racing en la semifinal de la Sudamericana 2024?",
+    "options": [
+      "Cruzeiro",
+      "Corinthians",
+      "Fluminense"
+    ],
+    "answer": 1,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-985",
+    "category": "historia",
+    "difficulty": "medium",
+    "prompt": "¿En qué año se jugó por última vez el formato de Superliga?",
+    "options": [
+      "2018",
+      "2022",
+      "2020"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-986",
+    "category": "historia",
+    "difficulty": "medium",
+    "prompt": "¿Qué formato de campeonato se jugó en 2025 en la Liga Profesional?",
+    "options": [
+      "Apertura y Clausura",
+      "Torneo largo",
+      "Copa de la Liga y Liga"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-987",
+    "category": "historia",
+    "difficulty": "medium",
+    "prompt": "¿Cuántas zonas tuvieron el Apertura y el Clausura 2025?",
+    "options": [
+      "Cuatro de 7",
+      "Dos de 15",
+      "Una de 30"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-988",
+    "category": "historia",
+    "difficulty": "medium",
+    "prompt": "¿Cuántos títulos de liga tiene Newell's?",
+    "options": [
+      "Tres",
+      "Nueve",
+      "Seis"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-989",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿En qué club argentino se formó Giovani Lo Celso?",
+    "options": [
+      "Rosario Central",
+      "Newell's",
+      "Talleres"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-990",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿En qué club argentino se formó Lautaro Martínez antes de debutar en Racing?",
+    "options": [
+      "Olimpo",
+      "Liniers de Bahía Blanca",
+      "Villa Mitre"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-991",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿En qué club argentino debutó Nicolás González, de la Selección?",
+    "options": [
+      "Vélez",
+      "Talleres",
+      "Argentinos Juniors"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-992",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿En qué club debutó Leonardo Balerdi?",
+    "options": [
+      "Boca",
+      "River",
+      "Estudiantes"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-993",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿A qué club italiano fue Lautaro Martínez desde Racing?",
+    "options": [
+      "Milan",
+      "Inter",
+      "Juventus"
+    ],
+    "answer": 1,
+    "topic": "arg-069"
+  },
+  {
+    "key": "arg-994",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿A qué club inglés fue Alexis Mac Allister desde el Brighton en 2023?",
+    "options": [
+      "Chelsea",
+      "Arsenal",
+      "Liverpool"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-995",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿A qué club español pasó Rodrigo De Paul desde el Udinese?",
+    "options": [
+      "Atlético de Madrid",
+      "Valencia",
+      "Sevilla"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-996",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿A qué club de la MLS se fue Rodrigo De Paul en 2025?",
+    "options": [
+      "LA Galaxy",
+      "Inter Miami",
+      "Atlanta United"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-997",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT llevó a Talleres al subcampeonato de la Liga 2024?",
+    "options": [
+      "Alexander Medina",
+      "Javier Gandolfi",
+      "Walter Ribonetto"
+    ],
+    "answer": 2,
+    "topic": "arg-009"
+  },
+  {
+    "key": "arg-998",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT dirigió a Boca en el Torneo Apertura 2025, antes de volver Russo?",
+    "options": [
+      "Fernando Gago",
+      "Diego Martínez",
+      "Mariano Herrón"
+    ],
+    "answer": 0,
+    "topic": "arg-795"
+  },
+  {
+    "key": "arg-999",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT llevó a Vélez a la final de la Copa Argentina 2024?",
+    "options": [
+      "Sebastián Domínguez",
+      "Gustavo Quinteros",
+      "Alexander Medina"
+    ],
+    "answer": 1,
+    "topic": "arg-009"
+  },
+  {
+    "key": "arg-1000",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT dirigió a River en la final de la Libertadores 2019 en Lima?",
+    "options": [
+      "Martín Demichelis",
+      "Ramón Díaz",
+      "Marcelo Gallardo"
+    ],
+    "answer": 2,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-1001",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT dirigió a Boca en la final de la Libertadores 2018?",
+    "options": [
+      "Guillermo Barros Schelotto",
+      "Gustavo Alfaro",
+      "Rodolfo Arruabarrena"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-1002",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT dirigió a Boca en la final de la Libertadores 2012?",
+    "options": [
+      "Carlos Bianchi",
+      "Julio César Falcioni",
+      "Alfio Basile"
+    ],
+    "answer": 1,
+    "topic": "arg-1002"
+  },
+  {
+    "key": "arg-1003",
+    "category": "tecnicos",
+    "difficulty": "medium",
+    "prompt": "¿Qué DT dirigía a Racing al ganar la Recopa 2025?",
+    "options": [
+      "Fernando Gago",
+      "Sebastián Beccacece",
+      "Gustavo Costas"
+    ],
+    "answer": 2,
+    "topic": "arg-007"
+  },
+  {
+    "key": "arg-1004",
+    "category": "estadios",
+    "difficulty": "medium",
+    "prompt": "¿Qué estadio fue sede de la final de la Copa América 2011?",
+    "options": [
+      "Monumental",
+      "Bombonera",
+      "Cilindro"
+    ],
+    "answer": 0
+  },
+  {
+    "key": "arg-1005",
+    "category": "estadios",
+    "difficulty": "medium",
+    "prompt": "¿Qué club juega de local en el estadio Alfredo Terrera, su cancha histórica?",
+    "options": [
+      "Atlético Tucumán",
+      "Central Córdoba",
+      "San Martín de Tucumán"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-1006",
+    "category": "estadios",
+    "difficulty": "medium",
+    "prompt": "¿Qué club juega en el estadio Hilario Sánchez, en San Juan?",
+    "options": [
+      "Sportivo Desamparados",
+      "Atlético Tucumán",
+      "San Martín de San Juan"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-1007",
+    "category": "historia",
+    "difficulty": "very_hard",
+    "prompt": "¿Qué club ganó el Nacional 1975?",
+    "options": [
+      "River",
+      "Estudiantes",
+      "Huracán"
+    ],
+    "answer": 0,
+    "topic": "arg-1007"
+  },
+  {
+    "key": "arg-1008",
+    "category": "historia",
+    "difficulty": "very_hard",
+    "prompt": "¿Qué club ganó el Metropolitano 1971?",
+    "options": [
+      "Vélez",
+      "Independiente",
+      "Rosario Central"
+    ],
+    "answer": 1,
+    "topic": "arg-1008"
+  },
+  {
+    "key": "arg-1009",
+    "category": "historia",
+    "difficulty": "very_hard",
+    "prompt": "¿Qué club ganó el Nacional 1968?",
+    "options": [
+      "River",
+      "Racing",
+      "Vélez"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-1010",
+    "category": "historia",
+    "difficulty": "very_hard",
+    "prompt": "¿Qué club ganó el Nacional 1969?",
+    "options": [
+      "Boca",
+      "River",
+      "Chacarita"
+    ],
+    "answer": 0,
+    "topic": "arg-032"
+  },
+  {
+    "key": "arg-1011",
+    "category": "internacionales",
+    "difficulty": "medium",
+    "prompt": "¿Qué arquero atajó para Vélez en la final de la Libertadores 1994?",
+    "options": [
+      "Héctor Zelada",
+      "José Luis Chilavert",
+      "Fabián Cancelarich"
+    ],
+    "answer": 1,
+    "topic": "arg-009"
+  },
+  {
+    "key": "arg-1012",
+    "category": "internacionales",
+    "difficulty": "medium",
+    "prompt": "¿En qué estadio ganó Vélez la final de la Libertadores 1994 por penales?",
+    "options": [
+      "Maracaná",
+      "José Amalfitani",
+      "Morumbí"
+    ],
+    "answer": 2,
+    "topic": "arg-009"
+  },
+  {
+    "key": "arg-1013",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿Qué número de camiseta hizo famoso Juan Román Riquelme en Boca?",
+    "options": [
+      "10",
+      "8",
+      "5"
+    ],
+    "answer": 0,
+    "topic": "arg-059"
+  },
+  {
+    "key": "arg-1014",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿En qué club se retiró Ariel Ortega, en 2012?",
+    "options": [
+      "River",
+      "Defensores de Belgrano",
+      "Newell's"
+    ],
+    "answer": 1
+  },
+  {
+    "key": "arg-1015",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿A qué club argentino volvió Juan Sebastián Verón en 2006, tras su paso por Europa?",
+    "options": [
+      "Boca",
+      "River",
+      "Estudiantes"
+    ],
+    "answer": 2
+  },
+  {
+    "key": "arg-1016",
+    "category": "idolos",
+    "difficulty": "medium",
+    "prompt": "¿A qué club volvió Diego Milito en 2014 para ser campeón?",
+    "options": [
+      "Racing",
+      "Independiente",
+      "Genoa"
+    ],
+    "answer": 0,
+    "topic": "arg-021"
   }
 ]
