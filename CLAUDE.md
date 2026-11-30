@@ -9,6 +9,7 @@ contratos en `SPEC.md`, estado actual en `TODO.md`.
 - Al terminar un cambio: verificar con **output real** (typecheck/lint/build/tests),
   actualizar `TODO.md` si cambió el estado, y commit descriptivo.
 - Antes de cualquier cambio de arquitectura grande: **parar y consultar a Gino**.
+- Worktrees (tandas): **rebase sobre `origin/main` + tests completos antes de mergear** (Gino 15/11).
 
 ## Stack
 Next.js (App Router) + TypeScript estricto · Supabase (Postgres/Auth/Realtime/RLS/pg_cron;
