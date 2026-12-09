@@ -104,6 +104,23 @@ experiencia (tutorial, reportar pregunta, peso de `/partido`) quedan fuera. Orde
   cambios (todas dentro del presupuesto). Flake corregido: `help.spec` corría axe a mitad de la animación de la hoja.
   No se borraron tests: los "chicos" (`cn`, `Button`, `palette`, `modes_help`…) cubren regresiones reales.
 
+## Prompt de lanzamiento (25/11 → 9/12, EN PROD)
+Pedido del Gladiador: últimos imprevistos + mejor primer día. Decisiones: barrera por penal se queda como está;
+skins "apodos de potrero"; banco ranked de fútbol del mundo (sin Asia/África/Oceanía); preguntas escritas sin subagentes.
+- **Código:** skins renombradas, fuera la bajada de la home, una sola partida por jugador (el último modo que tocás
+  gana; `leave_room` con lock; `abandon_active()` = "Salir del partido" en Home/Jugar/cola ranked), layout del penal en
+  celu (2ª chance sin scroll, sin franja del fondo abajo). knip limpio.
+- **Preguntas:** Arg 1001 · Mundial 998 (revisadas, bajas → `retired`, nunca se borran) · Ranked 1000 (`rk-`, solo lo
+  sortea la ranked, mezclado con los bancos activos).
+- **DB (9/12):** `20261128000000` y `…01` por MCP (la `…01` SIN el reemplazo del índice del sorteo: el MCP cancela solo
+  las confirmaciones de sentencias destructivas en este modo). El seed `…02` (570 KB, excede el MCP) se cargó por
+  PostgREST desde `data/` con la secret key y se registró a mano en `schema_migrations`. Verificado en prod: salir/entrar
+  de modos en una transacción revertida, sorteo ranked mezcla los 3 bancos sin retiradas, advisors = lo esperado.
+  Revisión de DB: 28 MB, sin tablas de backup (ya borradas el 24/11), `tick()` ocioso 0,3 ms y `ranked_tick` 0,15 ms,
+  `cron.job_run_details` podado a 2 h. Sin cambios necesarios.
+- **Verificado:** typecheck, lint, unit 333/333, questions:check, build; smoke/axe de prod 46/46 y `prod-guest` (invitado
+  juega un penal). `pnpm test:db` NO corrió (la PC Windows no tiene Docker): correrlo en la Linux al volver.
+
 ## Pendiente de revisión con Gino
 - **Barrera por penal con muchas personas (Plan 5 L, 22/11):** con 20 humanos en una sala (10 partidos), el penal
   `k+1` espera a que TODOS cierren el `k`; casi siempre algún partido va a segunda chance (+5 s), así que el hueco
