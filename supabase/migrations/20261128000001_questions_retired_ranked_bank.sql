@@ -3,15 +3,11 @@
 --    referencian, FK sin cascade): quedan retiradas y el sorteo las ignora. Las marca el seed generado.
 --  · Banco `ranked` (fútbol del mundo: Champions, Copa América, Eurocopa, ligas de Europa…): lo sortea
 --    SOLO la ranked, mezclado con los bancos de los modos activos.
---  · El índice del sorteo pasa a ser parcial sobre las vigentes.
+--  · El índice del sorteo (mode_id, difficulty) queda como está: con pocas retiradas sirve igual.
 
 alter table public.questions add column if not exists retired boolean not null default false;
 comment on column public.questions.retired is
   'true = salió del banco (data/questions). No se sortea; se conserva por los penales que la referencian.';
-
-drop index if exists public.questions_mode_difficulty_idx;
-create index if not exists questions_live_mode_difficulty_idx
-  on public.questions (mode_id, difficulty) where not retired;
 
 create or replace function public.take_tournament_question(p_tournament uuid, p_difficulty public.difficulty, p_seed bigint)
 returns uuid
