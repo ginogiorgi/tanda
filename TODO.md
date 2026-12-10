@@ -60,9 +60,9 @@ experiencia (tutorial, reportar pregunta, peso de `/partido`) quedan fuera. Orde
   `/mnt/hestia/Backup/tanda-db`, timer de systemd en cronos); (O3) Realtime lleno (200 conexiones del free): el canal
   que no puede suscribirse avisa claro en vez de quedar mudo.
   **O hecho (22/11):** O1 `app/api/cron/keepalive` + cron diario en `vercel.json` (sin `CRON_SECRET`: el modo auto
-  no me deja crear envs en Vercel; la ruta solo lee, es opcional). O2 `pnpm db:backup` (`scripts/db/backup.mts`:
-  tablas por PostgREST + `auth.users`, gz + md5, rota los últimos 8 `*-auto`) en `/mnt/hera/Backups/tanda-db` (no
-  tengo acceso a hestia); timer `systemctl --user tanda-backup.timer`, domingos 11:00. O3 ya cubierto por la Fase F
+  no me deja crear envs en Vercel; la ruta solo lee, es opcional). O2 **retirado (10/12, Gino: "que solo esté en Supabase")**: se borraron
+  `pnpm db:backup`, `scripts/db/backup.mts`, el timer `tanda-backup` de cronos y los backups locales. Sin backup propio:
+  el free de Supabase no tiene backups automáticos (aceptado por Gino; con Pro vuelven los diarios). O3 ya cubierto por la Fase F
   (poll del padre + watchdog sin Realtime; e2e `chaos`): sin código nuevo.
 - **W — Vercel Web Analytics** (Hobby, gratis): `@vercel/analytics`, sin PII, dentro del presupuesto de JS.
   **W hecho (22/11):** script oficial `defer` + `beforeSend` inline (`lib/analytics/web.ts`, sin query, salas como
