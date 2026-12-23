@@ -2,8 +2,8 @@
 Real-time multiplayer World Cup trivia; each question = a penalty. "Multinational app" quality, own identity "B · Programa de partido". Product/rules `docs/BRIEF.md`, architecture+contracts `SPEC.md`, current state `TODO.md`.
 
 ## Work protocol (resumable)
-- Session start: read `TODO.md` (state, how to run/deploy).
-- After a change: verify w/ real output (typecheck/lint/build/tests), update `TODO.md` if state changed, descriptive commit.
+- Session start shows `TODO.md` › `## Now`; how to run/deploy: same file.
+- After a change: `~/.claude/bin/check` green (only failures are printed) + build, rewrite `## Now` if state changed, descriptive commit.
 - Before any big architecture change: stop, ask Gino.
 - Worktrees (tandas): rebase on `origin/main` + full tests before merge (Gino 15/11).
 

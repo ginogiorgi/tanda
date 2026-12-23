@@ -1,5 +1,11 @@
 # TODO — TANDA ⚽
 
+## Now (2026-12-23)
+- Live: Tanda 2.0 + launch prompt (9/12) at https://tanda2026.com.ar. `main` clean, nothing half-done.
+- Next concrete step: `pnpm db:start && pnpm db:reset && pnpm test:db` on Linux, never run since the 9/12 migrations (needs Docker).
+- Waiting on Gino: per-penalty barrier w/ many people ("Pendiente de revisión con Gino").
+- Verify: `~/.claude/bin/check`, then "Run / test / deploy".
+
 ## Feedback 4 — DONE (22/11)
 Plan: full audit + 20 fixes (F0 → A1 → A2–A5 → B → C → D → E → F → G).
 - **F0 (prod):** frozen tournament `2d39f332` → race at round close (two concurrent `resolve_penalty`, neither set `round_deadline`). Round advisory lock in `resolve_penalty`/`resolve_round` + watchdog in `tick()` that unsticks and logs in `ops_events` (`round_stall_healed`, `tick_error`). Test `supabase/tests/round_race.test.ts` (2 real connections, pauses local cron). Prod unstuck on apply.
