@@ -19,6 +19,13 @@ describe("cn con las utilidades propias (feedback 4 #11)", () => {
     expect(cn("font-display font-mono")).toBe("font-display font-mono");
   });
 
+  it("el interlineado sobrevive a un tamaño de letra posterior (logo de la home)", () => {
+    expect(cn("leading-[0.8] text-fg", "text-[6.5rem] sm:text-[10rem]")).toBe(
+      "leading-[0.8] text-fg text-[6.5rem] sm:text-[10rem]",
+    );
+    expect(cn("leading-tight", "leading-none")).toBe("leading-none");
+  });
+
   it("toda utilidad .bg-* propia de globals.css está declarada", () => {
     const css = readFileSync("app/globals.css", "utf8");
     const declared = [...css.matchAll(/^\.(bg-[a-z-]+)\s*\{/gm)].map((m) => m[1]);
