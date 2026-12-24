@@ -17,6 +17,9 @@ export const CUSTOM_UTILITIES = {
 } as const;
 
 const merge = extendTailwindMerge<"tanda-figures">({
+  // En Tailwind 4 `leading-*` manda sobre el interlineado que trae `text-*`, en cualquier orden. Desde 3.7.3
+  // tailwind-merge lo borraba si después venía un tamaño: el logo de la home crecía 86 px y aparecía scroll.
+  override: { conflictingClassGroups: { "font-size": [] } },
   extend: {
     classGroups: {
       "bg-image": [...CUSTOM_UTILITIES.bgImage],
