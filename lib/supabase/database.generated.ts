@@ -139,14 +139,14 @@ isOneToOne: true
                   ]
                 },"matches": {
                   Row: {
-                    "away_participant_id": string | null,"away_score": number,"bracket_slot": number | null,"created_at": string,"group_letter": string | null,"home_participant_id": string | null,"home_score": number,"id": string,"is_bot_only": boolean,"phase": Database["public"]['Enums']["match_phase"],"status": Database["public"]['Enums']["match_status"],"tournament_id": string,"winner_participant_id": string | null
+                    "away_participant_id": string | null,"away_score": number,"bracket_slot": number | null,"created_at": string,"group_letter": string | null,"home_participant_id": string | null,"home_score": number,"id": string,"is_bot_only": boolean,"next_penal_at": string | null,"phase": Database["public"]['Enums']["match_phase"],"status": Database["public"]['Enums']["match_status"],"tournament_id": string,"winner_participant_id": string | null
                   }
                   ComputedFields: never
                   Insert: {
-                    "away_participant_id"?: string | null,"away_score"?: number,"bracket_slot"?: number | null,"created_at"?: string,"group_letter"?: string | null,"home_participant_id"?: string | null,"home_score"?: number,"id"?: string,"is_bot_only"?: boolean,"phase": Database["public"]['Enums']["match_phase"],"status"?: Database["public"]['Enums']["match_status"],"tournament_id": string,"winner_participant_id"?: string | null
+                    "away_participant_id"?: string | null,"away_score"?: number,"bracket_slot"?: number | null,"created_at"?: string,"group_letter"?: string | null,"home_participant_id"?: string | null,"home_score"?: number,"id"?: string,"is_bot_only"?: boolean,"next_penal_at"?: string | null,"phase": Database["public"]['Enums']["match_phase"],"status"?: Database["public"]['Enums']["match_status"],"tournament_id": string,"winner_participant_id"?: string | null
                   }
                   Update: {
-                    "away_participant_id"?: string | null,"away_score"?: number,"bracket_slot"?: number | null,"created_at"?: string,"group_letter"?: string | null,"home_participant_id"?: string | null,"home_score"?: number,"id"?: string,"is_bot_only"?: boolean,"phase"?: Database["public"]['Enums']["match_phase"],"status"?: Database["public"]['Enums']["match_status"],"tournament_id"?: string,"winner_participant_id"?: string | null
+                    "away_participant_id"?: string | null,"away_score"?: number,"bracket_slot"?: number | null,"created_at"?: string,"group_letter"?: string | null,"home_participant_id"?: string | null,"home_score"?: number,"id"?: string,"is_bot_only"?: boolean,"next_penal_at"?: string | null,"phase"?: Database["public"]['Enums']["match_phase"],"status"?: Database["public"]['Enums']["match_status"],"tournament_id"?: string,"winner_participant_id"?: string | null
                   }
                   Relationships: [
                     {

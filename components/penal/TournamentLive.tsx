@@ -197,7 +197,7 @@ export function TournamentLive({
   });
 
   if (view === "penal" && currentMatchId) {
-    return <PenalLive key={currentMatchId} matchId={currentMatchId} onResult={onResult} serverPenal={serverPenal} />;
+    return <PenalLive key={currentMatchId} matchId={currentMatchId} tournamentId={tournamentId} onResult={onResult} serverPenal={serverPenal} />;
   }
 
   if (view === "error") {

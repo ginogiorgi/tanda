@@ -99,7 +99,7 @@ describe("cierre de ronda con penales simultáneos (#20)", () => {
   });
 
   it(
-    "dos resolve_penalty concurrentes dejan round_deadline fijado",
+    "dos resolve_penalty concurrentes dejan agendado el próximo penal de cada partido",
     async () => {
       const t = await committedTournament();
       try {
@@ -136,15 +136,16 @@ describe("cierre de ronda con penales simultáneos (#20)", () => {
           cb.release();
         }
 
-        const { rows } = await pool.query<{ rd: Date | null; open: string }>(
-          `select t.round_deadline rd,
+        const { rows } = await pool.query<{ dead: string; open: string }>(
+          `select (select count(*) from public.matches m where m.tournament_id = t.id and not m.is_bot_only
+                    and m.status in ('in_progress','sudden_death') and m.next_penal_at is null) dead,
                   (select count(*) from public.penalties pe join public.matches m on m.id = pe.match_id
                     where m.tournament_id = t.id and pe.status in ('open','second_chance')) open
              from public.tournaments t where t.id = $1`,
           [t.tournamentId],
         );
         expect(Number(rows[0]!.open)).toBe(0);
-        expect(rows[0]!.rd).not.toBeNull();
+        expect(Number(rows[0]!.dead)).toBe(0);
       } finally {
         await cleanup(t);
       }
@@ -173,6 +174,7 @@ describe("cierre de ronda con penales simultáneos (#20)", () => {
           `update public.tournaments set round_deadline = null where id = $1`,
           [t.tournamentId],
         );
+        await pool.query("update public.matches set next_penal_at = null where tournament_id = $1", [t.tournamentId]);
         // Envejecer el último penal más allá de la gracia del watchdog.
         await pool.query(
           `update public.penalties pe set deadline = now() - interval '1 minute'

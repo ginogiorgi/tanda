@@ -1,6 +1,6 @@
 // 9.0(b) — Reloj de ronda compartido (4.6). N humanos en grupos distintos: al abrir la jornada 1,
-// los penales de la misma ronda de TODOS los matches con humanos se abren juntos en una transacción
-// → comparten UN solo `deadline`. Es la garantía de sincronización entre humanos.
+// el primer penal de TODOS los matches con humanos abre junto en una transacción → comparten UN solo
+// `deadline`. Después cada partido va a su ritmo (`match_clock.test.ts`).
 import { randomUUID } from "node:crypto";
 import { afterAll, describe, expect, it } from "vitest";
 import { asRole, closePool, createUser, resetRole, withRollback } from "./_db";
@@ -8,7 +8,7 @@ import { startRealTournament } from "./_fixtures";
 
 afterAll(closePool);
 
-describe("reloj de ronda compartido", () => {
+describe("arranque de fecha compartido", () => {
   it("los penales de la ronda 1 de matches con humanos comparten un solo deadline", async () => {
     await withRollback(async (c) => {
       const { tournamentId } = await startRealTournament(c, 3);
@@ -153,6 +153,11 @@ describe("pausa de grupos finales antes del KO (T11)", () => {
         await c.query(
           `update public.tournaments set round_deadline = now() - interval '1 second'
             where id = $1 and round_deadline is not null`,
+          [tournamentId],
+        );
+        await c.query(
+          `update public.matches set next_penal_at = now() - interval '1 second'
+            where tournament_id = $1 and next_penal_at is not null`,
           [tournamentId],
         );
         await c.query("select public.tick()");

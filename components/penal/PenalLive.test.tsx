@@ -159,7 +159,7 @@ afterEach(() => vi.useRealTimers());
 
 describe("PenalLive: la escena no se remonta entre fases (feedback 4 #12/#14)", () => {
   it("pregunta → jugada → cartel → próximo penal: un solo montaje y la jugada no se reinicia", async () => {
-    render(<PenalLive matchId="m1" />);
+    render(<PenalLive matchId="m1" tournamentId="t" />);
     await screen.findByText("Pregunta 1");
     expect(screen.queryByText(/Penal Nº/)).toBeNull(); // #13
     expect(screen.getByTestId("mute-balloon")).toBeVisible(); // #15
@@ -182,7 +182,7 @@ describe("PenalLive: la escena no se remonta entre fases (feedback 4 #12/#14)", 
   });
 
   it("rehidratar con un penal NUEVO descarta el cartel viejo (punto 20: no quedar colgado)", async () => {
-    render(<PenalLive matchId="m1" />);
+    render(<PenalLive matchId="m1" tournamentId="t" />);
     await screen.findByText("Pregunta 1");
     act(() => handlers.get("penal:result")!({ payload: result("pen1", 1) }));
     await act(async () => {
@@ -201,19 +201,19 @@ describe("PenalLive: la escena no se remonta entre fases (feedback 4 #12/#14)", 
 
 describe("PenalLive: robustez (feedback 4 F)", () => {
   it("el penal del poll del padre se adopta si es más nuevo; uno viejo no pisa el cartel", async () => {
-    const { rerender } = render(<PenalLive matchId="m1" />);
+    const { rerender } = render(<PenalLive matchId="m1" tournamentId="t" />);
     await screen.findByText("Pregunta 1");
     act(() => handlers.get("penal:result")!({ payload: result("pen1", 1) }));
     // Poll que salió antes del resultado: trae el penal 1 todavía abierto → se ignora.
-    rerender(<PenalLive matchId="m1" serverPenal={start("pen1", 1)} />);
+    rerender(<PenalLive matchId="m1" tournamentId="t" serverPenal={start("pen1", 1)} />);
     expect(screen.getByTestId("penal-playing")).toBeInTheDocument();
     // Se perdió el `penal:start` del 2: lo trae el poll.
-    rerender(<PenalLive matchId="m1" serverPenal={start("pen2", 2)} />);
+    rerender(<PenalLive matchId="m1" tournamentId="t" serverPenal={start("pen2", 2)} />);
     await screen.findByText("Pregunta 2");
   });
 
   it("canal caído → se vuelve a suscribir con backoff y rehidrata", async () => {
-    render(<PenalLive matchId="m1" />);
+    render(<PenalLive matchId="m1" tournamentId="t" />);
     await screen.findByText("Pregunta 1");
     expect(channelsCreated).toBe(1);
     active = { penal: start("pen2", 2) };
@@ -227,8 +227,30 @@ describe("PenalLive: robustez (feedback 4 F)", () => {
     await screen.findByText("Pregunta 2");
   });
 
+  it("penal:next: le pide el próximo penal al server justo cuando toca", async () => {
+    render(<PenalLive matchId="m1" tournamentId="t" />);
+    await screen.findByText("Pregunta 1");
+    act(() => handlers.get("penal:result")!({ payload: result("pen1", 1) }));
+    active = { penal: null };
+    rpcCalls.length = 0;
+    const now = Date.now();
+    act(() =>
+      handlers.get("penal:next")!({
+        payload: { match_id: "m1", open_at: new Date(now + 4100).toISOString(), server_now: new Date(now).toISOString() },
+      }),
+    );
+    await act(async () => {
+      await vi.advanceTimersByTimeAsync(4000);
+    });
+    expect(rpcCalls).not.toContain("open_next_round");
+    await act(async () => {
+      await vi.advanceTimersByTimeAsync(200);
+    });
+    expect(rpcCalls.filter((n) => n === "open_next_round")).toHaveLength(1);
+  });
+
   it("watchdog: sin penal:start pasado el hueco + 3 s, rehidrata y pokea open_next_round", async () => {
-    render(<PenalLive matchId="m1" />);
+    render(<PenalLive matchId="m1" tournamentId="t" />);
     await screen.findByText("Pregunta 1");
     act(() => handlers.get("penal:result")!({ payload: result("pen1", 1) }));
     active = { penal: null }; // el server todavía no abrió el 2
@@ -246,7 +268,7 @@ describe("PenalLive: robustez (feedback 4 F)", () => {
   });
 
   it("watchdog: vencido el deadline sin resultado, resuelve y trae el resultado por RPC", async () => {
-    render(<PenalLive matchId="m1" />);
+    render(<PenalLive matchId="m1" tournamentId="t" />);
     await screen.findByText("Pregunta 1");
     pendingResult = null;
     await act(async () => {
@@ -264,7 +286,7 @@ describe("PenalLive: robustez (feedback 4 F)", () => {
   it("trabado sin arreglo (el server dice partido vivo y nada avanza) → pantalla de error", async () => {
     const fetchMock = vi.fn(() => Promise.resolve(new Response("{}")));
     vi.stubGlobal("fetch", fetchMock);
-    render(<PenalLive matchId="m1" />);
+    render(<PenalLive matchId="m1" tournamentId="t" />);
     await screen.findByText("Pregunta 1");
     act(() => handlers.get("penal:result")!({ payload: result("pen1", 1) }));
     active = { penal: null };
@@ -277,7 +299,7 @@ describe("PenalLive: robustez (feedback 4 F)", () => {
   });
 
   it("si el partido terminó (get_active_match null), el watchdog no muestra error", async () => {
-    render(<PenalLive matchId="m1" />);
+    render(<PenalLive matchId="m1" tournamentId="t" />);
     await screen.findByText("Pregunta 1");
     act(() => handlers.get("penal:result")!({ payload: result("pen1", 1) }));
     active = { penal: null, gone: true };
