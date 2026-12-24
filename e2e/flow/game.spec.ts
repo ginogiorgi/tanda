@@ -136,20 +136,21 @@ test("invitado → sala → partido → penal resuelto", async ({ page }) => {
   });
 
   await test.step("revelado y huecos con reloj real: jugada sin cartel → cartel ≥2,4 s → próximo penal", async () => {
-    // Se espera al fin del partido de grupos: un cartel que se va y ninguna pregunta en los 3 s siguientes.
-    await expect
-      .poll(
-        async () =>
-          page.evaluate(() => {
-            const evs = window.__penalEvents ?? [];
-            const last = evs.at(-1);
-            const cards = evs.filter((e) => e.kind === "card").length;
-            return cards >= 2 && last?.kind === "card-end" && Date.now() - last.at > 3000;
-          }),
-        { timeout: 200_000, intervals: [1000] },
-      )
-      .toBe(true);
-    const evs = await page.evaluate(() => window.__penalEvents ?? []);
+    // Se espera al fin del primer partido de grupos: un cartel que se va y nada en los 3 s siguientes. Se busca en la
+    // historia y no en el último evento: el partido que sigue arranca a los ~4 s y un poll lento se perdía ese hueco.
+    // Lo que venga después de ese corte es de otro partido y no se mide.
+    const firstMatch = () =>
+      page.evaluate(() => {
+        const all = window.__penalEvents ?? [];
+        const end = all.findIndex((e, i) => {
+          if (e.kind !== "card-end") return false;
+          const nextAt = all[i + 1]?.at ?? performance.timeOrigin + performance.now();
+          return nextAt - e.at > 3000 && all.slice(0, i).filter((x) => x.kind === "card").length >= 2;
+        });
+        return end === -1 ? null : all.slice(0, end + 1);
+      });
+    await expect.poll(async () => (await firstMatch()) !== null, { timeout: 200_000, intervals: [1000] }).toBe(true);
+    const evs = (await firstMatch()) ?? [];
     const cards: number[] = [];
     const reveals: number[] = [];
     const gaps: number[] = [];
