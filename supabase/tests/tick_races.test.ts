@@ -60,8 +60,11 @@ async function cleanup(t: Fixture): Promise<void> {
 
 const pause = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-/** Corre `tick()` en su propia transacción y devuelve los `tick_error` que dejó, sin commitear nada. */
-async function startTick(): Promise<{ done: Promise<{ errors: unknown[] }> }> {
+/** Corre `tick()` en su propia transacción y devuelve los `tick_error` que dejó y los penales con un bot
+ * dado por respondido sin respuesta guardada. No commitea nada. */
+async function startTick(): Promise<{
+  done: Promise<{ errors: unknown[]; lost: string[] }>;
+}> {
   const c = await getPool().connect();
   await c.query("begin");
   // ops_log junta los repetidos de un minuto: sin esto, un error viejo taparía el de este test.
@@ -72,7 +75,13 @@ async function startTick(): Promise<{ done: Promise<{ errors: unknown[] }> }> {
       const { rows } = await c.query<{ detail: unknown }>(
         "select detail from public.ops_events where kind = 'tick_error'",
       );
-      return { errors: rows.map((r) => r.detail) };
+      const lost = await c.query<{ penalty_id: string }>(
+        `select bi.penalty_id from public.bot_intents bi
+          where bi.materialized and not exists (
+            select 1 from public.penalty_answers a
+             where a.penalty_id = bi.penalty_id and a.participant_id = bi.participant_id and a.phase = bi.phase)`,
+      );
+      return { errors: rows.map((r) => r.detail), lost: lost.rows.map((r) => r.penalty_id) };
     } finally {
       await c.query("rollback").catch(() => {});
       c.release();
@@ -143,6 +152,42 @@ describe("tick() contra el poke de un cliente", () => {
     } finally {
       await c.query("rollback").catch(() => {});
       c.release();
+      await cleanup(t);
+    }
+  });
+
+  it("no pierde la respuesta que aparece mientras guarda las demás", async () => {
+    const t = await committedPenalty();
+    const client = await getPool().connect();
+    const intent = (role: "keeper" | "kicker") =>
+      getPool().query(
+        `insert into public.bot_intents (penalty_id, participant_id, phase, scheduled_answer_at, will_be_correct, chosen_option)
+         select id, ${role}_participant_id, 'first', now() - interval '1 second', false, 0
+           from public.penalties where id = $1`,
+        [t.penalty],
+      );
+    try {
+      await intent("keeper");
+      // Una respuesta sin commitear con la misma clave deja a tick() esperando en su insert…
+      await client.query("begin");
+      await client.query(
+        `insert into public.penalty_answers
+           (penalty_id, participant_id, option_index, selected_at, is_correct, is_random, phase)
+         select id, keeper_participant_id, 0, now(), false, false, 'first' from public.penalties where id = $1`,
+        [t.penalty],
+      );
+      const { done } = await startTick();
+      await pause(300);
+      // …y ahí alguien abandona: su reemplazo entra con la respuesta ya vencida.
+      await intent("kicker");
+      await client.query("rollback");
+
+      const { errors, lost } = await done;
+      expect(errors).toEqual([]);
+      expect(lost).not.toContain(t.penalty);
+    } finally {
+      await client.query("rollback").catch(() => {});
+      client.release();
       await cleanup(t);
     }
   });

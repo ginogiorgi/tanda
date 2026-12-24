@@ -6,6 +6,9 @@
 --  2) `too_early` (paso resolve_penalty): el penal pasaba a segunda chance mientras `tick()` esperaba el
 --     lock del torneo. Es una llegada tarde sin consecuencias → ya no se registra como error.
 --
+-- De paso, una vieja que no avisaba: un intent que aparecía entre el insert y el update (alguien abandonó)
+-- quedaba como respondido sin respuesta, y `resolve_penalty` le ponía una al azar.
+--
 -- No cambia tiempos ni reglas de juego. Pruebas: `supabase/tests/tick_races.test.ts`.
 
 create or replace function public.tick()
@@ -45,10 +48,15 @@ begin
         and not bi.materialized and bi.scheduled_answer_at <= now()
       on conflict (penalty_id, participant_id, phase) do nothing;
 
-      update public.bot_intents
+      -- Solo las que quedaron guardadas: una que apareció recién (alguien abandonó) va en la próxima vuelta.
+      update public.bot_intents bi
         set materialized = true
-        where penalty_id = any (v_pens)
-          and not materialized and scheduled_answer_at <= now();
+        where bi.penalty_id = any (v_pens)
+          and not bi.materialized and bi.scheduled_answer_at <= now()
+          and exists (
+            select 1 from public.penalty_answers a
+            where a.penalty_id = bi.penalty_id and a.participant_id = bi.participant_id and a.phase = bi.phase
+          );
     end if;
   exception when others then
     raise warning 'tick bot_intents failed: %', sqlerrm;
