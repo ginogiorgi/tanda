@@ -45,7 +45,7 @@ describe("prune_inactive_guests", () => {
       expect(await exists(c, queued)).toBe(true);
       expect(await exists(c, registered)).toBe(true);
 
-      const ev = await c.query("select 1 from public.ops_events where kind = 'guests_pruned'");
+      const ev = await c.query("select 1 from public.ops_events where kind = 'guests_pruned' and created_at = now()");
       expect(ev.rows.length).toBe(1);
     });
   });
