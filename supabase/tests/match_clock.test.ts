@@ -116,6 +116,31 @@ describe("reloj por partido", () => {
     });
   });
 
+  it("dos penales seguidos de un partido no repiten categoría aunque otro partido saque preguntas en el medio", async () => {
+    await withRollback(async (c) => {
+      const { t, ms } = await opened(c);
+      const pair = ms.slice(0, 2).map((m) => m.id);
+      for (let i = 0; i < 8; i++) {
+        const id = pair[i % 2]!;
+        const m = (await matches(c, t)).find((x) => x.id === id)!;
+        if (m.status === "finished") continue;
+        await close(c, m.penalty!, true);
+        await c.query("update public.penalties set started_at = started_at - interval '3 seconds' where status = 'open'");
+        await due(c, id);
+        await c.query("select public.open_next_round($1)", [t]);
+      }
+      const { rows } = await c.query<{ match_id: string; category: string }>(
+        `select pe.match_id, q.category from public.penalties pe join public.questions q on q.id = pe.question_id
+          where pe.match_id = any($1) order by pe.match_id, pe.idx`,
+        [pair],
+      );
+      expect(rows.length).toBeGreaterThan(6);
+      for (let i = 1; i < rows.length; i++) {
+        if (rows[i]!.match_id === rows[i - 1]!.match_id) expect(rows[i]!.category).not.toBe(rows[i - 1]!.category);
+      }
+    });
+  });
+
   it("la fecha termina recién cuando terminaron todos sus partidos", async () => {
     await withRollback(async (c) => {
       const { t, ms } = await opened(c);

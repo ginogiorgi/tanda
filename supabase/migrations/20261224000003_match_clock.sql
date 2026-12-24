@@ -8,6 +8,109 @@ comment on column public.matches.next_penal_at is
   'Cuándo abre el próximo penal de este partido. Null con un penal abierto, sin empezar o terminado.';
 create index matches_next_penal_idx on public.matches (next_penal_at) where next_penal_at is not null;
 
+-- Con `p_match`, la categoría que no se repite es la del penal anterior de ESE partido (la última del torneo
+-- ahora suele ser de otro partido).
+drop function public.take_tournament_question(uuid, public.difficulty, bigint);
+create function public.take_tournament_question(
+  p_tournament uuid, p_difficulty public.difficulty, p_seed bigint, p_match uuid default null)
+returns uuid
+language plpgsql security definer set search_path to ''
+as $$
+declare
+  v_question uuid; v_order public.difficulty[]; v_diff public.difficulty; v_mode text; v_pool text[];
+  v_blocked text[]; v_seen_blocked text[]; v_last_cat text; v_humans uuid[];
+begin
+  select mode_id into v_mode from public.tournaments where id = p_tournament;
+  -- Ranked: bancos de todos los modos jugables + el banco propio de fútbol del mundo.
+  v_pool := case when v_mode = 'ranked'
+    then array(select gm.id from public.game_modes gm where gm.active) || array['ranked']
+    else array[v_mode] end;
+
+  -- Humanos del torneo (invitados incluidos: son usuarios anónimos reales).
+  select coalesce(array_agg(distinct p.user_id), '{}') into v_humans
+    from public.participants p where p.tournament_id = p_tournament and p.user_id is not null;
+
+  -- Parientes de lo que ya salió en el torneo + de lo que ya vieron sus humanos + categoría de la última.
+  select coalesce(array_agg(distinct r.key), '{}') into v_blocked
+    from public.tournament_questions tq
+    join public.questions q on q.id = tq.question_id
+    cross join lateral unnest(q.related) as r(key)
+    where tq.tournament_id = p_tournament;
+  select coalesce(array_agg(distinct r.key), '{}') into v_seen_blocked
+    from public.user_seen_questions s
+    join public.questions q on q.id = s.question_id
+    cross join lateral unnest(q.related) as r(key)
+    where s.user_id = any(v_humans);
+  if p_match is null then
+    select q.category into v_last_cat
+      from public.tournament_questions tq join public.questions q on q.id = tq.question_id
+      where tq.tournament_id = p_tournament
+      order by tq.taken_at desc limit 1;
+  else
+    select q.category into v_last_cat
+      from public.penalties pe join public.questions q on q.id = pe.question_id
+      where pe.match_id = p_match
+      order by pe.idx desc limit 1;
+  end if;
+
+  v_order := case p_difficulty
+    when 'easy'      then array['easy','medium','hard','very_hard']::public.difficulty[]
+    when 'medium'    then array['medium','easy','hard','very_hard']::public.difficulty[]
+    when 'hard'      then array['hard','very_hard','medium','easy']::public.difficulty[]
+    when 'very_hard' then array['very_hard','hard','medium','easy']::public.difficulty[]
+  end;
+
+  -- 1) Nunca vista por nadie de la sala ni tomada en el torneo.
+  foreach v_diff in array v_order loop
+    select q.id into v_question
+    from public.questions q
+    where not q.retired and q.mode_id = any(v_pool) and q.difficulty = v_diff
+      and not exists (select 1 from public.tournament_questions tq
+                      where tq.tournament_id = p_tournament and tq.question_id = q.id)
+      and not exists (select 1 from public.user_seen_questions s
+                      where s.user_id = any(v_humans) and s.question_id = q.id)
+    order by coalesce(q.source_key = any(v_blocked), false),
+             coalesce(q.source_key = any(v_seen_blocked), false),
+             (q.category is not distinct from v_last_cat),
+             md5(p_seed::text || ':' || q.id::text)
+    limit 1;
+    exit when v_question is not null;
+  end loop;
+
+  -- 2) Banco agotado para esta sala: la que vieron hace más tiempo (sin repetir en el torneo).
+  if v_question is null then
+    select q.id into v_question
+    from public.questions q
+    left join lateral (
+      select max(s.seen_at) as last_seen from public.user_seen_questions s
+       where s.user_id = any(v_humans) and s.question_id = q.id
+    ) seen on true
+    where not q.retired and q.mode_id = any(v_pool) and q.difficulty = any(v_order)
+      and not exists (select 1 from public.tournament_questions tq
+                      where tq.tournament_id = p_tournament and tq.question_id = q.id)
+    order by seen.last_seen nulls first, array_position(v_order, q.difficulty), md5(p_seed::text || ':' || q.id::text)
+    limit 1;
+  end if;
+
+  -- 3) Torneo que agotó todo el banco: cualquiera de la dificultad.
+  if v_question is null then
+    select q.id into v_question from public.questions q
+    where not q.retired and q.mode_id = any(v_pool) and q.difficulty = p_difficulty
+    order by md5(p_seed::text || ':' || q.id::text)
+    limit 1;
+  end if;
+
+  if v_question is null then
+    raise exception 'no_questions_available' using detail = v_mode || ':' || p_difficulty::text;
+  end if;
+
+  insert into public.tournament_questions (tournament_id, question_id) values (p_tournament, v_question)
+    on conflict do nothing;
+  return v_question;
+end;
+$$;
+revoke all on function public.take_tournament_question(uuid, public.difficulty, bigint, uuid) from public, anon, authenticated;
+
 CREATE OR REPLACE FUNCTION public.assign_round_question(p_match uuid, p_idx integer)
  RETURNS uuid
  LANGUAGE plpgsql
@@ -36,7 +139,8 @@ begin
   v_diff := public.match_penalty_difficulty(p_match, p_idx);  -- ranked: por nivel
   v_q := public.take_tournament_question(
     v_tournament, v_diff,
-    (coalesce(v_seed, 0) # public.engine_hash32(v_phase::text || ':' || coalesce(v_slot, 0) || ':' || p_idx)) & 4294967295
+    (coalesce(v_seed, 0) # public.engine_hash32(v_phase::text || ':' || coalesce(v_slot, 0) || ':' || p_idx)) & 4294967295,
+    p_match
   );
   return v_q;
 end;
@@ -295,9 +399,15 @@ begin
     limit 100
   loop
     begin
-      update public.matches set next_penal_at = now()
-        where id = any (r.match_ids) and status in ('in_progress', 'sudden_death') and next_penal_at is null;
-      perform public.ops_log('round_stall_healed', r.id, jsonb_build_object('healed_at', now()), 0);
+      -- Primero el lock de ronda y después los partidos: mismo orden que resolve_penalty, sin abrazo mortal.
+      perform pg_advisory_xact_lock(public.engine_hash32('tanda_round:' || r.id::text));
+      update public.matches m set next_penal_at = now()
+        where m.id = any (r.match_ids) and m.status in ('in_progress', 'sudden_death') and m.next_penal_at is null
+          and not exists (select 1 from public.penalties pe
+                          where pe.match_id = m.id and pe.status in ('open', 'second_chance'));
+      if found then
+        perform public.ops_log('round_stall_healed', r.id, jsonb_build_object('healed_at', now()), 0);
+      end if;
     exception when others then
       raise warning 'tick watchdog(%) failed: %', r.id, sqlerrm;
     end;
@@ -349,3 +459,34 @@ begin
   end loop;
 end;
 $function$;
+
+-- Abandonar en ranked: igual que antes, y limpia el próximo penal agendado.
+create or replace function public.ranked_forfeit(p_match uuid, p_part uuid)
+returns void
+language plpgsql security definer set search_path to ''
+as $$
+declare v_t uuid; v_status public.match_status; v_home uuid; v_away uuid;
+begin
+  perform 1 from public.penalties where match_id = p_match and status <> 'resolved' for update;
+  select tournament_id, status, home_participant_id, away_participant_id
+    into v_t, v_status, v_home, v_away
+    from public.matches where id = p_match for update;
+
+  update public.participants set abandoned = true where id = p_part;
+  if v_status = 'finished' then return; end if;
+
+  update public.penalties
+    set status = 'resolved',
+        resolution = jsonb_build_object('winner', 'keeper', 'scored', false, 'reason', 'forfeit',
+                                        'variant', 0, 'phase', 'first', 'won_by_speed', false)
+    where match_id = p_match and status <> 'resolved';
+
+  update public.matches
+    set status = 'finished', next_penal_at = null,
+        winner_participant_id = case when v_home = p_part then v_away else v_home end
+    where id = p_match;
+
+  perform public.emit_score_live(p_match);
+  perform public.advance_ko_round(v_t);  -- corona → tournaments.finished → trigger → settle
+end;
+$$;

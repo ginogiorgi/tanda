@@ -930,7 +930,7 @@ isOneToOne: false
 { Args: { "p_ip_hash": string,"p_kind": string,"p_message": string,"p_meta": Json,"p_route": string,"p_user": string,"p_username": string }; Returns: string
                            },
 "take_tournament_question":
-{ Args: { "p_difficulty": Database["public"]['Enums']["difficulty"],"p_seed": number,"p_tournament": string }; Returns: string
+{ Args: { "p_difficulty": Database["public"]['Enums']["difficulty"],"p_match"?: string,"p_seed": number,"p_tournament": string }; Returns: string
                            },
 "tanda_penalty_difficulty":
 { Args: { "p_idx": number,"p_phase": Database["public"]['Enums']["match_phase"] }; Returns: Database["public"]['Enums']["difficulty"]
