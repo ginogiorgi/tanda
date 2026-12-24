@@ -64,6 +64,8 @@ const DEADLINE_STALL_MS = 3000;
 const WAITING_STALL_MS = 8000;
 const RECOVER_EVERY_MS = 3000;
 const STALL_FATAL_MS = 45_000;
+/** El otro jugador resolvió primero y el penal ya está en segunda chance: no es un error. */
+const ALREADY_MOVED_ON = ["too_early"];
 
 /**
  * Suscripción al canal privado `match:{id}` y render del penal en vivo. Es la base de la
@@ -426,7 +428,7 @@ function PenalView({ matchId, tournamentId, ranked = false, onResult, serverPena
           // `adoptPhase` ya dejó este penal como el actual: su offset es el estimado al recibirlo.
           const deadlineLocal = new Date(am.penal.deadline).getTime() - offsetRef.current;
           if (Date.now() >= deadlineLocal) {
-            fire(supabase.rpc("resolve_penalty", { p_penalty: am.penal.penalty_id }), "resolve_penalty");
+            fire(supabase.rpc("resolve_penalty", { p_penalty: am.penal.penalty_id }), "resolve_penalty", ALREADY_MOVED_ON);
             const { data } = await supabase.rpc("get_penalty_result", { p_penalty: am.penal.penalty_id });
             if (data && aliveRef.current) applyResult(data);
           }
@@ -460,7 +462,7 @@ function PenalView({ matchId, tournamentId, ranked = false, onResult, serverPena
       pokedRef.current = phaseKey;
       setRemaining(0);
       remainingRef.current = 0;
-      fire(supabase.rpc("resolve_penalty", { p_penalty: penal.penalty_id }), "resolve_penalty");
+      fire(supabase.rpc("resolve_penalty", { p_penalty: penal.penalty_id }), "resolve_penalty", ALREADY_MOVED_ON);
       // Tarea 5: respaldo si se pierde el broadcast `penal:result` (reconexión) → buscamos el
       // resultado por RPC y lo aplicamos igual, así no quedamos colgados en la animación. Reintenta
       // mientras el server todavía está resolviendo (devuelve null hasta que el penal está `resolved`).

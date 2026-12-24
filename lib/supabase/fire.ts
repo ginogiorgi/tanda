@@ -8,13 +8,14 @@ import { logClientEvent } from "@/lib/telemetry/client";
  *
  * Un poke que falla no rompe nada (el cron es el respaldo), pero ya no se traga en silencio (feedback 4
  * F): con `label`, el error de PostgREST (`{ error }`, que NO rechaza la promesa) o el rechazo de red se
- * registra en la telemetría (`rpc_error:<label>`, con muestreo).
+ * registra en la telemetría (`rpc_error:<label>`, con muestreo). `expected`: respuestas del server que
+ * son parte del juego y no se registran.
  */
-export function fire(request: PromiseLike<unknown>, label?: string): void {
+export function fire(request: PromiseLike<unknown>, label?: string, expected: readonly string[] = []): void {
   Promise.resolve(request).then(
     (res) => {
       const err = rpcError(res);
-      if (err && label) logClientEvent(`rpc_error:${label}`, err);
+      if (err && label && !expected.includes(err.message)) logClientEvent(`rpc_error:${label}`, err);
     },
     (e: unknown) => {
       if (label) logClientEvent(`rpc_error:${label}`, { code: "network", message: String(e).slice(0, 200) });
