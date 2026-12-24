@@ -24,7 +24,7 @@ test("registro → preset → pelo y botines con cámara por pestaña → guarda
 
   await expectNoSeriousA11y(page);
 
-  await page.getByRole("button", { name: /la 10/i }).click();
+  await page.getByRole("button", { name: "La Zurda" }).click();
 
   await page.getByRole("tab", { name: "Pelo" }).click();
   await expect(stage).toHaveAttribute("data-focus", "head");
