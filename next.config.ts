@@ -66,11 +66,12 @@ const withBundleAnalyzer = bundleAnalyzer({ enabled: process.env.ANALYZE === "tr
 const config = withBundleAnalyzer(nextConfig);
 
 // Sentry (feedback 4 F) SOLO en los builds de Vercel: sube los source maps (stacks legibles en Sentry) y
-// los borra del output, así no se publican. En local y en CI el config queda intacto.
+// los borra del output, así no se publican. En local y en CI el config queda intacto. Organización y
+// proyecto van fijos: `SENTRY_ORG` y `SENTRY_PROJECT` de Vercel quedaron con los nombres de antes.
 export default process.env.VERCEL === "1"
   ? withSentryConfig(config, {
-      org: process.env.SENTRY_ORG,
-      project: process.env.SENTRY_PROJECT,
+      org: "pyrux",
+      project: "tanda",
       authToken: process.env.SENTRY_AUTH_TOKEN,
       silent: true,
       telemetry: false,
