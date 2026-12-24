@@ -165,7 +165,7 @@ describe("ranked: cola", () => {
     });
   });
 
-  it("ranked no entra por quick_play/create_room, y estando en un torneo no se encola", async () => {
+  it("ranked no entra por quick_play/create_room; en espera sale de la sala y se encola, en un torneo no", async () => {
     await withRollback(async (c) => {
       const a = await user(c, "rk_q");
       await asRole(c, "authenticated", a);
@@ -177,6 +177,27 @@ describe("ranked: cola", () => {
       await asRole(c, "authenticated", a);
       await c.query("select * from public.quick_play('worldcup')");
       await resetRole(c);
+      const inRooms = async () =>
+        (
+          await c.query<{ n: number }>("select count(*)::int as n from public.participants where user_id = $1", [a])
+        ).rows[0]!.n;
+      expect(await inRooms()).toBe(1);
+      // Sala en espera: el último modo que tocás gana (migración one_match_per_player) → sale de la sala y se encola.
+      expect((await enqueue(c, a)).status).toBe("queued");
+      expect(await inRooms()).toBe(0);
+    });
+    await withRollback(async (c) => {
+      const a = await user(c, "rk_q3");
+      await asRole(c, "authenticated", a);
+      await c.query("select * from public.quick_play('worldcup')");
+      await resetRole(c);
+      // Torneo ya arrancando: ahí sí está ocupado.
+      await c.query(
+        `update public.rooms r set status = 'starting'
+           from public.tournaments t join public.participants p on p.tournament_id = t.id
+          where t.room_id = r.id and p.user_id = $1`,
+        [a],
+      );
       expect((await enqueue(c, a)).status).toBe("busy");
     });
   });
