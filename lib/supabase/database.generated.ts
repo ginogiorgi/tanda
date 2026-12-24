@@ -307,14 +307,14 @@ isOneToOne: false
                   ]
                 },"questions": {
                   Row: {
-                    "category": string,"correct_index": number,"created_at": string,"difficulty": Database["public"]['Enums']["difficulty"],"id": string,"mode_id": string,"options": NonNullable<Json>,"prompt": string,"retired": boolean,"source_key": string | null,"topic": string | null
+                    "category": string,"correct_index": number,"created_at": string,"difficulty": Database["public"]['Enums']["difficulty"],"id": string,"mode_id": string,"options": NonNullable<Json>,"prompt": string,"related": (string)[],"retired": boolean,"source_key": string | null
                   }
                   ComputedFields: never
                   Insert: {
-                    "category": string,"correct_index": number,"created_at"?: string,"difficulty": Database["public"]['Enums']["difficulty"],"id"?: string,"mode_id": string,"options": NonNullable<Json>,"prompt": string,"retired"?: boolean,"source_key"?: string | null,"topic"?: string | null
+                    "category": string,"correct_index": number,"created_at"?: string,"difficulty": Database["public"]['Enums']["difficulty"],"id"?: string,"mode_id": string,"options": NonNullable<Json>,"prompt": string,"related"?: (string)[],"retired"?: boolean,"source_key"?: string | null
                   }
                   Update: {
-                    "category"?: string,"correct_index"?: number,"created_at"?: string,"difficulty"?: Database["public"]['Enums']["difficulty"],"id"?: string,"mode_id"?: string,"options"?: NonNullable<Json>,"prompt"?: string,"retired"?: boolean,"source_key"?: string | null,"topic"?: string | null
+                    "category"?: string,"correct_index"?: number,"created_at"?: string,"difficulty"?: Database["public"]['Enums']["difficulty"],"id"?: string,"mode_id"?: string,"options"?: NonNullable<Json>,"prompt"?: string,"related"?: (string)[],"retired"?: boolean,"source_key"?: string | null
                   }
                   Relationships: [
                     {
