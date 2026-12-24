@@ -14,6 +14,7 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { z } from "zod";
 import { BANK_PREFIX, MODES, QUESTION_BANKS, questionSchema, teamSchema } from "../../lib/catalog/schema";
+import { nearDuplicates, relatedOf } from "../questions/pairs";
 
 type Question = z.infer<typeof questionSchema>;
 
@@ -87,6 +88,10 @@ if (!target) {
   process.exit(0);
 }
 
+/** Relaciones entre TODOS los bancos (la ranked los mezcla); solo hace falta al generar el seed. */
+const related = relatedOf(nearDuplicates([...catalog, ...extraBanks].flatMap((c) => c.questions)));
+const textArray = (xs: string[]): string => lit(`{${xs.join(",")}}`);
+
 const selected = onlyMode ? catalog.filter((c) => c.mode === onlyMode) : catalog;
 
 /** Upsert del banco + retiro de lo que salió de `data/` (los penales jugados siguen referenciándolas). */
@@ -94,16 +99,16 @@ function questionsSql(mode: string, questions: Question[]): string {
   const qRows = questions
     .map(
       (q) =>
-        `  (${lit(mode)}, ${lit(q.key)}, ${lit(q.category)}, ${lit(q.difficulty)}, ${lit(q.prompt)}, ${lit(JSON.stringify(q.options))}::jsonb, ${q.answer}, ${lit(q.topic ?? null)})`,
+        `  (${lit(mode)}, ${lit(q.key)}, ${lit(q.category)}, ${lit(q.difficulty)}, ${lit(q.prompt)}, ${lit(JSON.stringify(q.options))}::jsonb, ${q.answer}, ${textArray(related.get(q.key) ?? [])})`,
     )
     .join(",\n");
-  return `insert into public.questions (mode_id, source_key, category, difficulty, prompt, options, correct_index, topic)
+  return `insert into public.questions (mode_id, source_key, category, difficulty, prompt, options, correct_index, related)
 values
 ${qRows}
 on conflict (source_key) do update set
   mode_id = excluded.mode_id, category = excluded.category, difficulty = excluded.difficulty,
   prompt = excluded.prompt, options = excluded.options, correct_index = excluded.correct_index,
-  topic = excluded.topic, retired = false;
+  related = excluded.related, retired = false;
 
 update public.questions set retired = true
   where mode_id = ${lit(mode)} and not retired

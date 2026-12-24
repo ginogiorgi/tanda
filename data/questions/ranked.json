@@ -21,8 +21,7 @@
       "5-0",
       "3-1"
     ],
-    "answer": 1,
-    "topic": "rk-002"
+    "answer": 1
   },
   {
     "key": "rk-003",
@@ -34,8 +33,7 @@
       "Puskás Aréna",
       "Allianz Arena"
     ],
-    "answer": 2,
-    "topic": "rk-003"
+    "answer": 2
   },
   {
     "key": "rk-004",
@@ -88,15 +86,14 @@
   {
     "key": "rk-008",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Con qué dos clubes ganó Luis Enrique la Champions como DT?",
     "options": [
       "Roma y PSG",
       "Barcelona y PSG",
       "Barcelona y Celta"
     ],
-    "answer": 1,
-    "topic": "rk-008"
+    "answer": 1
   },
   {
     "key": "rk-009",
@@ -108,8 +105,7 @@
       "Bayern Múnich",
       "Real Madrid"
     ],
-    "answer": 2,
-    "topic": "rk-009"
+    "answer": 2
   },
   {
     "key": "rk-010",
@@ -121,8 +117,7 @@
       "Bayern Múnich",
       "Manchester City"
     ],
-    "answer": 0,
-    "topic": "rk-009"
+    "answer": 0
   },
   {
     "key": "rk-011",
@@ -134,8 +129,7 @@
       "Wembley",
       "Allianz Arena"
     ],
-    "answer": 1,
-    "topic": "rk-009"
+    "answer": 1
   },
   {
     "key": "rk-012",
@@ -159,8 +153,7 @@
       "Arsenal",
       "Chelsea"
     ],
-    "answer": 0,
-    "topic": "rk-002"
+    "answer": 0
   },
   {
     "key": "rk-014",
@@ -172,8 +165,7 @@
       "Inter",
       "Milan"
     ],
-    "answer": 1,
-    "topic": "rk-002"
+    "answer": 1
   },
   {
     "key": "rk-015",
@@ -185,8 +177,7 @@
       "Erling Haaland",
       "Rodri"
     ],
-    "answer": 2,
-    "topic": "rk-002"
+    "answer": 2
   },
   {
     "key": "rk-016",
@@ -210,8 +201,7 @@
       "Real Madrid",
       "Manchester City"
     ],
-    "answer": 1,
-    "topic": "rk-009"
+    "answer": 1
   },
   {
     "key": "rk-018",
@@ -223,8 +213,7 @@
       "Rodrygo",
       "Vinícius Júnior"
     ],
-    "answer": 2,
-    "topic": "rk-009"
+    "answer": 2
   },
   {
     "key": "rk-019",
@@ -248,8 +237,7 @@
       "Chelsea",
       "PSG"
     ],
-    "answer": 1,
-    "topic": "rk-002"
+    "answer": 1
   },
   {
     "key": "rk-021",
@@ -261,8 +249,7 @@
       "Timo Werner",
       "Kai Havertz"
     ],
-    "answer": 2,
-    "topic": "rk-002"
+    "answer": 2
   },
   {
     "key": "rk-022",
@@ -322,8 +309,7 @@
       "Liverpool",
       "Ajax"
     ],
-    "answer": 1,
-    "topic": "rk-026"
+    "answer": 1
   },
   {
     "key": "rk-027",
@@ -335,8 +321,7 @@
       "Ajax",
       "Tottenham"
     ],
-    "answer": 2,
-    "topic": "rk-026"
+    "answer": 2
   },
   {
     "key": "rk-028",
@@ -360,8 +345,7 @@
       "Real Madrid",
       "Bayern Múnich"
     ],
-    "answer": 1,
-    "topic": "rk-029"
+    "answer": 1
   },
   {
     "key": "rk-030",
@@ -373,26 +357,24 @@
       "José Mourinho",
       "Zinedine Zidane"
     ],
-    "answer": 2,
-    "topic": "rk-029"
+    "answer": 2
   },
   {
     "key": "rk-031",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién hizo una chilena en la final de la Champions 2018 ante el Liverpool?",
     "options": [
       "Gareth Bale",
       "Cristiano Ronaldo",
       "Karim Benzema"
     ],
-    "answer": 0,
-    "topic": "rk-031"
+    "answer": 0
   },
   {
     "key": "rk-032",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué arquero del Liverpool cometió dos errores en la final de la Champions 2018?",
     "options": [
       "Simon Mignolet",
@@ -447,8 +429,7 @@
       "Bayern Múnich",
       "Atlético de Madrid"
     ],
-    "answer": 2,
-    "topic": "rk-029"
+    "answer": 2
   },
   {
     "key": "rk-037",
@@ -460,8 +441,7 @@
       "Sergio Ramos",
       "Gareth Bale"
     ],
-    "answer": 0,
-    "topic": "rk-029"
+    "answer": 0
   },
   {
     "key": "rk-038",
@@ -473,27 +453,25 @@
       "Barcelona",
       "Real Madrid"
     ],
-    "answer": 1,
-    "topic": "rk-038"
+    "answer": 1
   },
   {
     "key": "rk-039",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué tridente ofensivo ganó la Champions 2015 con el Barcelona?",
     "options": [
       "Messi, Villa y Pedro",
       "Messi, Eto'o y Henry",
       "Messi, Suárez y Neymar"
     ],
-    "answer": 2,
-    "topic": "rk-038"
+    "answer": 2
   },
   {
     "key": "rk-040",
     "category": "champions",
     "difficulty": "easy",
-    "prompt": "¿Cómo se conoce la Champions 2014 del Real Madrid, la número diez del club?",
+    "prompt": "¿Cómo le dicen a la Champions que ganó el Real Madrid en 2014?",
     "options": [
       "La Décima",
       "La Novena",
@@ -504,7 +482,7 @@
   {
     "key": "rk-041",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién empató en el minuto 93 la final de la Champions 2014 ante el Atlético?",
     "options": [
       "Gareth Bale",
@@ -535,8 +513,7 @@
       "Borussia Dortmund",
       "Bayer Leverkusen"
     ],
-    "answer": 0,
-    "topic": "rk-009"
+    "answer": 0
   },
   {
     "key": "rk-044",
@@ -560,8 +537,7 @@
       "Barcelona",
       "Chelsea"
     ],
-    "answer": 2,
-    "topic": "rk-002"
+    "answer": 2
   },
   {
     "key": "rk-046",
@@ -573,8 +549,7 @@
       "Frank Lampard",
       "Fernando Torres"
     ],
-    "answer": 0,
-    "topic": "rk-002"
+    "answer": 0
   },
   {
     "key": "rk-047",
@@ -586,8 +561,7 @@
       "Roberto Di Matteo",
       "Avram Grant"
     ],
-    "answer": 1,
-    "topic": "rk-002"
+    "answer": 1
   },
   {
     "key": "rk-048",
@@ -599,8 +573,7 @@
       "Arsenal",
       "Manchester United"
     ],
-    "answer": 2,
-    "topic": "rk-048"
+    "answer": 2
   },
   {
     "key": "rk-049",
@@ -624,8 +597,7 @@
       "Inter",
       "Porto"
     ],
-    "answer": 1,
-    "topic": "rk-050"
+    "answer": 1
   },
   {
     "key": "rk-051",
@@ -637,8 +609,7 @@
       "Wesley Sneijder",
       "Diego Milito"
     ],
-    "answer": 2,
-    "topic": "rk-050"
+    "answer": 2
   },
   {
     "key": "rk-052",
@@ -650,8 +621,7 @@
       "Chelsea",
       "Liverpool"
     ],
-    "answer": 0,
-    "topic": "rk-052"
+    "answer": 0
   },
   {
     "key": "rk-053",
@@ -687,8 +657,7 @@
       "Milan",
       "Juventus"
     ],
-    "answer": 0,
-    "topic": "rk-026"
+    "answer": 0
   },
   {
     "key": "rk-056",
@@ -700,8 +669,7 @@
       "Jerzy Dudek",
       "Chris Kirkland"
     ],
-    "answer": 1,
-    "topic": "rk-026"
+    "answer": 1
   },
   {
     "key": "rk-057",
@@ -737,8 +705,7 @@
       "Barcelona",
       "Milan"
     ],
-    "answer": 1,
-    "topic": "rk-059"
+    "answer": 1
   },
   {
     "key": "rk-060",
@@ -762,8 +729,7 @@
       "André Villas-Boas",
       "Jesualdo Ferreira"
     ],
-    "answer": 0,
-    "topic": "rk-061"
+    "answer": 0
   },
   {
     "key": "rk-062",
@@ -775,8 +741,7 @@
       "Mónaco",
       "Chelsea"
     ],
-    "answer": 1,
-    "topic": "rk-061"
+    "answer": 1
   },
   {
     "key": "rk-063",
@@ -818,14 +783,13 @@
     "key": "rk-066",
     "category": "champions",
     "difficulty": "medium",
-    "prompt": "¿Qué club ganó la final de 1999 con dos goles en el descuento?",
+    "prompt": "¿Qué club ganó la final de la Champions 1999 con dos goles en el descuento?",
     "options": [
       "Bayern Múnich",
       "Juventus",
       "Manchester United"
     ],
-    "answer": 2,
-    "topic": "rk-066"
+    "answer": 2
   },
   {
     "key": "rk-067",
@@ -885,8 +849,7 @@
       "Borussia Dortmund",
       "Schalke 04"
     ],
-    "answer": 1,
-    "topic": "rk-071"
+    "answer": 1
   },
   {
     "key": "rk-072",
@@ -910,8 +873,7 @@
       "Clarence Seedorf",
       "Edgar Davids"
     ],
-    "answer": 0,
-    "topic": "rk-073"
+    "answer": 0
   },
   {
     "key": "rk-074",
@@ -947,8 +909,7 @@
       "Benfica",
       "Milan"
     ],
-    "answer": 0,
-    "topic": "rk-076"
+    "answer": 0
   },
   {
     "key": "rk-077",
@@ -960,26 +921,24 @@
       "Real Madrid",
       "Bayern Múnich"
     ],
-    "answer": 1,
-    "topic": "rk-077"
+    "answer": 1
   },
   {
     "key": "rk-078",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Cuántas Copas de Europa tiene el Real Madrid tras 2024?",
     "options": [
       "13",
       "14",
       "15"
     ],
-    "answer": 2,
-    "topic": "rk-077"
+    "answer": 2
   },
   {
     "key": "rk-079",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club italiano tiene siete Copas de Europa?",
     "options": [
       "Milan",
@@ -998,8 +957,7 @@
       "Seis",
       "Siete"
     ],
-    "answer": 1,
-    "topic": "rk-080"
+    "answer": 1
   },
   {
     "key": "rk-081",
@@ -1011,8 +969,7 @@
       "Cuatro",
       "Seis"
     ],
-    "answer": 2,
-    "topic": "rk-080"
+    "answer": 2
   },
   {
     "key": "rk-082",
@@ -1060,8 +1017,7 @@
       "Aston Villa",
       "Leeds United"
     ],
-    "answer": 0,
-    "topic": "rk-085"
+    "answer": 0
   },
   {
     "key": "rk-086",
@@ -1085,8 +1041,7 @@
       "Hajduk Split",
       "Estrella Roja"
     ],
-    "answer": 2,
-    "topic": "rk-087"
+    "answer": 2
   },
   {
     "key": "rk-088",
@@ -1134,8 +1089,7 @@
       "Nottingham Forest",
       "Liverpool"
     ],
-    "answer": 0,
-    "topic": "rk-091"
+    "answer": 0
   },
   {
     "key": "rk-092",
@@ -1147,25 +1101,12 @@
       "Hamburgo",
       "Colonia"
     ],
-    "answer": 1,
-    "topic": "rk-092"
-  },
-  {
-    "key": "rk-093",
-    "category": "champions",
-    "difficulty": "very_hard",
-    "prompt": "¿Qué club neerlandés fue el primero de su país en ganar la Copa de Europa, en 1970?",
-    "options": [
-      "Ajax",
-      "PSV",
-      "Feyenoord"
-    ],
-    "answer": 2
+    "answer": 1
   },
   {
     "key": "rk-094",
     "category": "champions",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué club ganó la final de la Copa de Europa 1985, marcada por la tragedia de Heysel?",
     "options": [
       "Juventus",
@@ -1177,7 +1118,7 @@
   {
     "key": "rk-095",
     "category": "champions",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué club ganó la Copa de Europa 1968 en Wembley?",
     "options": [
       "Benfica",
@@ -1208,8 +1149,7 @@
       "Stade de Reims",
       "Barcelona"
     ],
-    "answer": 0,
-    "topic": "rk-076"
+    "answer": 0
   },
   {
     "key": "rk-098",
@@ -1221,21 +1161,19 @@
       "Cristiano Ronaldo",
       "Robert Lewandowski"
     ],
-    "answer": 1,
-    "topic": "rk-098"
+    "answer": 1
   },
   {
     "key": "rk-099",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Cuántas Champions ganó Cristiano Ronaldo como jugador?",
     "options": [
       "Cuatro",
       "Seis",
       "Cinco"
     ],
-    "answer": 2,
-    "topic": "rk-099"
+    "answer": 2
   },
   {
     "key": "rk-100",
@@ -1247,8 +1185,7 @@
       "Tres",
       "Cinco"
     ],
-    "answer": 0,
-    "topic": "rk-100"
+    "answer": 0
   },
   {
     "key": "rk-101",
@@ -1284,8 +1221,7 @@
       "Juventus y Real Madrid",
       "Milan y Chelsea"
     ],
-    "answer": 0,
-    "topic": "rk-008"
+    "answer": 0
   },
   {
     "key": "rk-104",
@@ -1302,7 +1238,7 @@
   {
     "key": "rk-105",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿Con qué dos clubes ganó Jupp Heynckes la Champions?",
     "options": [
       "Bayern y Dortmund",
@@ -1350,15 +1286,14 @@
   {
     "key": "rk-109",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué DT llevó al Liverpool a ganar la Champions 2019?",
     "options": [
       "Jürgen Klopp",
       "Rafa Benítez",
       "Brendan Rodgers"
     ],
-    "answer": 0,
-    "topic": "rk-026"
+    "answer": 0
   },
   {
     "key": "rk-110",
@@ -1370,8 +1305,7 @@
       "Rafa Benítez",
       "Kenny Dalglish"
     ],
-    "answer": 1,
-    "topic": "rk-026"
+    "answer": 1
   },
   {
     "key": "rk-111",
@@ -1383,21 +1317,19 @@
       "Louis van Gaal",
       "Frank Rijkaard"
     ],
-    "answer": 2,
-    "topic": "rk-059"
+    "answer": 2
   },
   {
     "key": "rk-112",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué DT ganó la Champions 2021 con el Chelsea?",
     "options": [
       "Thomas Tuchel",
       "Frank Lampard",
       "Antonio Conte"
     ],
-    "answer": 0,
-    "topic": "rk-002"
+    "answer": 0
   },
   {
     "key": "rk-113",
@@ -1409,8 +1341,7 @@
       "Hansi Flick",
       "Julian Nagelsmann"
     ],
-    "answer": 1,
-    "topic": "rk-113"
+    "answer": 1
   },
   {
     "key": "rk-114",
@@ -1446,8 +1377,7 @@
       "Marcello Lippi",
       "Fabio Capello"
     ],
-    "answer": 1,
-    "topic": "rk-071"
+    "answer": 1
   },
   {
     "key": "rk-117",
@@ -1464,7 +1394,7 @@
   {
     "key": "rk-118",
     "category": "champions",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué DT llevó al Atlético a las finales de Champions de 2014 y 2016?",
     "options": [
       "Diego Simeone",
@@ -1476,46 +1406,43 @@
   {
     "key": "rk-119",
     "category": "champions",
-    "difficulty": "medium",
-    "prompt": "¿Qué club ganó 4-0 al Barcelona en Anfield en la semifinal de 2019, tras perder 3-0?",
+    "difficulty": "easy",
+    "prompt": "¿Qué club dio vuelta un 3-0 ante el Barcelona en la semifinal de la Champions 2019?",
     "options": [
       "Tottenham",
       "Liverpool",
       "Ajax"
     ],
-    "answer": 1,
-    "topic": "rk-026"
+    "answer": 1
   },
   {
     "key": "rk-120",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club le ganó 6-1 al PSG en la «remontada» de 2017?",
     "options": [
       "Real Madrid",
       "Bayern Múnich",
       "Barcelona"
     ],
-    "answer": 2,
-    "topic": "rk-120"
+    "answer": 2
   },
   {
     "key": "rk-121",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club le ganó 3-0 al Barcelona en la vuelta de cuartos de 2018 y lo eliminó?",
     "options": [
       "Roma",
       "Juventus",
       "Liverpool"
     ],
-    "answer": 0,
-    "topic": "rk-121"
+    "answer": 0
   },
   {
     "key": "rk-122",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Por cuánto le ganó el Bayern al Barcelona en los cuartos de 2020 en Lisboa?",
     "options": [
       "7-1",
@@ -1597,30 +1524,16 @@
     "answer": 1
   },
   {
-    "key": "rk-129",
-    "category": "champions",
-    "difficulty": "hard",
-    "prompt": "¿Qué club francés perdió la final de la Champions 2004 ante el Porto?",
-    "options": [
-      "Lyon",
-      "Marsella",
-      "Mónaco"
-    ],
-    "answer": 2,
-    "topic": "rk-061"
-  },
-  {
     "key": "rk-130",
     "category": "champions",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué club perdió la final de la Champions 2003 por penales ante el Milan?",
     "options": [
       "Juventus",
       "Inter",
       "Real Madrid"
     ],
-    "answer": 0,
-    "topic": "rk-130"
+    "answer": 0
   },
   {
     "key": "rk-131",
@@ -1632,8 +1545,7 @@
       "Liverpool",
       "Chelsea"
     ],
-    "answer": 1,
-    "topic": "rk-031"
+    "answer": 1
   },
   {
     "key": "rk-132",
@@ -1645,13 +1557,12 @@
       "Manchester United",
       "Bayern Múnich"
     ],
-    "answer": 2,
-    "topic": "rk-050"
+    "answer": 2
   },
   {
     "key": "rk-133",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club perdió la final de la Champions 2013 ante el Bayern?",
     "options": [
       "Borussia Dortmund",
@@ -1694,8 +1605,7 @@
       "Milan",
       "Borussia Dortmund"
     ],
-    "answer": 0,
-    "topic": "rk-002"
+    "answer": 0
   },
   {
     "key": "rk-137",
@@ -1719,8 +1629,7 @@
       "Roma",
       "Tottenham"
     ],
-    "answer": 2,
-    "topic": "rk-138"
+    "answer": 2
   },
   {
     "key": "rk-139",
@@ -1744,8 +1653,7 @@
       "Brennan Johnson",
       "Dominic Solanke"
     ],
-    "answer": 1,
-    "topic": "rk-138"
+    "answer": 1
   },
   {
     "key": "rk-141",
@@ -1757,8 +1665,7 @@
       "West Ham",
       "Atalanta"
     ],
-    "answer": 2,
-    "topic": "rk-141"
+    "answer": 2
   },
   {
     "key": "rk-142",
@@ -1770,8 +1677,7 @@
       "Charles De Ketelaere",
       "Gianluca Scamacca"
     ],
-    "answer": 0,
-    "topic": "rk-141"
+    "answer": 0
   },
   {
     "key": "rk-143",
@@ -1807,8 +1713,7 @@
       "Sevilla",
       "Roma"
     ],
-    "answer": 0,
-    "topic": "rk-138"
+    "answer": 0
   },
   {
     "key": "rk-146",
@@ -1844,8 +1749,7 @@
       "Chelsea",
       "Arsenal"
     ],
-    "answer": 0,
-    "topic": "rk-138"
+    "answer": 0
   },
   {
     "key": "rk-149",
@@ -1874,7 +1778,7 @@
   {
     "key": "rk-151",
     "category": "europa",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué colombiano hizo dos goles para el Atlético en la final de la Europa League 2012?",
     "options": [
       "Radamel Falcao",
@@ -1893,21 +1797,19 @@
       "Porto",
       "Benfica"
     ],
-    "answer": 1,
-    "topic": "rk-152"
+    "answer": 1
   },
   {
     "key": "rk-153",
     "category": "europa",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué uruguayo hizo los dos goles del Atlético en la final de la Europa League 2010?",
     "options": [
       "Luis Suárez",
       "Edinson Cavani",
       "Diego Forlán"
     ],
-    "answer": 2,
-    "topic": "rk-153"
+    "answer": 2
   },
   {
     "key": "rk-154",
@@ -1925,14 +1827,13 @@
     "key": "rk-155",
     "category": "europa",
     "difficulty": "easy",
-    "prompt": "¿Qué club ganó la primera Conference League, en 2022, con Mourinho?",
+    "prompt": "¿Qué club ganó la primera Conference League, en 2022?",
     "options": [
       "Feyenoord",
       "Roma",
       "West Ham"
     ],
-    "answer": 1,
-    "topic": "rk-155"
+    "answer": 1
   },
   {
     "key": "rk-156",
@@ -1944,8 +1845,7 @@
       "Tottenham",
       "West Ham"
     ],
-    "answer": 2,
-    "topic": "rk-002"
+    "answer": 2
   },
   {
     "key": "rk-157",
@@ -1969,8 +1869,7 @@
       "Chelsea",
       "Aston Villa"
     ],
-    "answer": 1,
-    "topic": "rk-158"
+    "answer": 1
   },
   {
     "key": "rk-159",
@@ -1982,13 +1881,12 @@
       "Betis",
       "Fiorentina"
     ],
-    "answer": 2,
-    "topic": "rk-002"
+    "answer": 2
   },
   {
     "key": "rk-160",
     "category": "europa",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué club ganó la Copa UEFA 2004 ante el Marsella?",
     "options": [
       "Valencia",
@@ -1998,21 +1896,9 @@
     "answer": 0
   },
   {
-    "key": "rk-161",
-    "category": "europa",
-    "difficulty": "very_hard",
-    "prompt": "¿Qué club ganó la Copa UEFA 2009, el último título antes del cambio de nombre?",
-    "options": [
-      "Werder Bremen",
-      "Shakhtar Donetsk",
-      "Zenit"
-    ],
-    "answer": 1
-  },
-  {
     "key": "rk-162",
     "category": "europa",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué club ruso ganó la Copa UEFA 2008?",
     "options": [
       "CSKA Moscú",
@@ -2118,18 +2004,6 @@
     "answer": 1
   },
   {
-    "key": "rk-171",
-    "category": "balon_oro",
-    "difficulty": "easy",
-    "prompt": "¿Qué croata ganó el Balón de Oro 2018 y cortó la racha de Messi y Cristiano?",
-    "options": [
-      "Ivan Rakitić",
-      "Mario Mandžukić",
-      "Luka Modrić"
-    ],
-    "answer": 2
-  },
-  {
     "key": "rk-172",
     "category": "balon_oro",
     "difficulty": "easy",
@@ -2139,8 +2013,7 @@
       "Cuatro",
       "Seis"
     ],
-    "answer": 0,
-    "topic": "rk-099"
+    "answer": 0
   },
   {
     "key": "rk-173",
@@ -2157,7 +2030,7 @@
   {
     "key": "rk-174",
     "category": "balon_oro",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué brasileño ganó el Balón de Oro 2007?",
     "options": [
       "Ronaldinho",
@@ -2169,7 +2042,7 @@
   {
     "key": "rk-175",
     "category": "balon_oro",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué brasileño ganó el Balón de Oro 2005?",
     "options": [
       "Ronaldinho",
@@ -2181,7 +2054,7 @@
   {
     "key": "rk-176",
     "category": "balon_oro",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué defensor italiano ganó el Balón de Oro 2006?",
     "options": [
       "Paolo Maldini",
@@ -2193,7 +2066,7 @@
   {
     "key": "rk-177",
     "category": "balon_oro",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué ucraniano ganó el Balón de Oro 2004?",
     "options": [
       "Serhiy Rebrov",
@@ -2212,8 +2085,7 @@
       "Tomáš Rosický",
       "Jan Koller"
     ],
-    "answer": 0,
-    "topic": "rk-130"
+    "answer": 0
   },
   {
     "key": "rk-179",
@@ -2254,7 +2126,7 @@
   {
     "key": "rk-182",
     "category": "balon_oro",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué liberiano ganó el Balón de Oro 1995?",
     "options": [
       "Samuel Eto'o",
@@ -2314,7 +2186,7 @@
   {
     "key": "rk-187",
     "category": "balon_oro",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué francés ganó tres Balones de Oro seguidos (1983-1985)?",
     "options": [
       "Michel Platini",
@@ -2386,7 +2258,7 @@
   {
     "key": "rk-193",
     "category": "balon_oro",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué argentino ganó el Trofeo Yashin al mejor arquero en 2023 y 2024?",
     "options": [
       "Emiliano Martínez",
@@ -2422,7 +2294,7 @@
   {
     "key": "rk-196",
     "category": "balon_oro",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién ganó el Balón de Oro 2016 y 2017?",
     "options": [
       "Cristiano Ronaldo",
@@ -2434,7 +2306,7 @@
   {
     "key": "rk-197",
     "category": "balon_oro",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién ganó los Balones de Oro 2009, 2010, 2011 y 2012?",
     "options": [
       "Cristiano Ronaldo",
@@ -2446,7 +2318,7 @@
   {
     "key": "rk-198",
     "category": "balon_oro",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué alemán ganó el Balón de Oro 1990?",
     "options": [
       "Andreas Brehme",
@@ -2454,18 +2326,6 @@
       "Lothar Matthäus"
     ],
     "answer": 2
-  },
-  {
-    "key": "rk-199",
-    "category": "balon_oro",
-    "difficulty": "very_hard",
-    "prompt": "¿Qué búlgaro ganó el Balón de Oro 1994?",
-    "options": [
-      "Hristo Stoichkov",
-      "Krasimir Balakov",
-      "Emil Kostadinov"
-    ],
-    "answer": 0
   },
   {
     "key": "rk-200",
@@ -2482,7 +2342,7 @@
   {
     "key": "rk-201",
     "category": "balon_oro",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué inglés ganó el Balón de Oro 1978 y 1979?",
     "options": [
       "Bobby Charlton",
@@ -2494,7 +2354,7 @@
   {
     "key": "rk-202",
     "category": "balon_oro",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué alemán ganó el Balón de Oro 1980 y 1981?",
     "options": [
       "Karl-Heinz Rummenigge",
@@ -2506,7 +2366,7 @@
   {
     "key": "rk-203",
     "category": "balon_oro",
-    "difficulty": "very_hard",
+    "difficulty": "medium",
     "prompt": "¿Qué portugués ganó el Balón de Oro 1965?",
     "options": [
       "Mário Coluna",
@@ -2518,7 +2378,7 @@
   {
     "key": "rk-204",
     "category": "balon_oro",
-    "difficulty": "very_hard",
+    "difficulty": "medium",
     "prompt": "¿Qué norirlandés ganó el Balón de Oro 1968?",
     "options": [
       "Pat Jennings",
@@ -2537,8 +2397,7 @@
       "Perú",
       "Chile"
     ],
-    "answer": 0,
-    "topic": "rk-205"
+    "answer": 0
   },
   {
     "key": "rk-206",
@@ -2550,8 +2409,7 @@
       "Perú",
       "Chile"
     ],
-    "answer": 1,
-    "topic": "rk-205"
+    "answer": 1
   },
   {
     "key": "rk-207",
@@ -2563,8 +2421,7 @@
       "Perú",
       "Chile"
     ],
-    "answer": 2,
-    "topic": "rk-207"
+    "answer": 2
   },
   {
     "key": "rk-208",
@@ -2588,8 +2445,7 @@
       "Jorge Sampaoli",
       "Juan Antonio Pizzi"
     ],
-    "answer": 1,
-    "topic": "rk-207"
+    "answer": 1
   },
   {
     "key": "rk-210",
@@ -2601,8 +2457,7 @@
       "Claudio Borghi",
       "Juan Antonio Pizzi"
     ],
-    "answer": 2,
-    "topic": "rk-207"
+    "answer": 2
   },
   {
     "key": "rk-211",
@@ -2614,34 +2469,19 @@
       "Chile",
       "México"
     ],
-    "answer": 0,
-    "topic": "rk-211"
+    "answer": 0
   },
   {
     "key": "rk-212",
     "category": "copa_america",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿Quién fue el goleador de la Copa América Centenario 2016?",
     "options": [
       "Lionel Messi",
       "Eduardo Vargas",
       "Alexis Sánchez"
     ],
-    "answer": 1,
-    "topic": "rk-207"
-  },
-  {
-    "key": "rk-213",
-    "category": "copa_america",
-    "difficulty": "easy",
-    "prompt": "¿Qué selección ganó la Copa América 2011 jugada en Argentina?",
-    "options": [
-      "Paraguay",
-      "Perú",
-      "Uruguay"
-    ],
-    "answer": 2,
-    "topic": "rk-213"
+    "answer": 1
   },
   {
     "key": "rk-214",
@@ -2653,8 +2493,7 @@
       "Perú",
       "Venezuela"
     ],
-    "answer": 0,
-    "topic": "rk-213"
+    "answer": 0
   },
   {
     "key": "rk-215",
@@ -2666,8 +2505,7 @@
       "Diego Forlán",
       "Edinson Cavani"
     ],
-    "answer": 1,
-    "topic": "rk-153"
+    "answer": 1
   },
   {
     "key": "rk-216",
@@ -2684,7 +2522,7 @@
   {
     "key": "rk-217",
     "category": "copa_america",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿Qué uruguayo fue el mejor jugador de la Copa América 2011?",
     "options": [
       "Luis Suárez",
@@ -2692,19 +2530,6 @@
       "Diego Lugano"
     ],
     "answer": 0
-  },
-  {
-    "key": "rk-218",
-    "category": "copa_america",
-    "difficulty": "easy",
-    "prompt": "¿Qué selección ganó la Copa América 2007 con un 3-0 en la final?",
-    "options": [
-      "Argentina",
-      "Brasil",
-      "México"
-    ],
-    "answer": 1,
-    "topic": "rk-205"
   },
   {
     "key": "rk-219",
@@ -2721,15 +2546,14 @@
   {
     "key": "rk-220",
     "category": "copa_america",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿Quién fue el goleador de la Copa América 2007 con Brasil?",
     "options": [
       "Robinho",
       "Júlio Baptista",
       "Vágner Love"
     ],
-    "answer": 0,
-    "topic": "rk-205"
+    "answer": 0
   },
   {
     "key": "rk-221",
@@ -2765,8 +2589,7 @@
       "Ecuador",
       "Venezuela"
     ],
-    "answer": 0,
-    "topic": "rk-223"
+    "answer": 0
   },
   {
     "key": "rk-224",
@@ -2778,8 +2601,7 @@
       "México",
       "Brasil"
     ],
-    "answer": 1,
-    "topic": "rk-223"
+    "answer": 1
   },
   {
     "key": "rk-225",
@@ -2820,7 +2642,7 @@
   {
     "key": "rk-228",
     "category": "copa_america",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué argentino erró tres penales en un mismo partido de la Copa América 1999?",
     "options": [
       "Gabriel Batistuta",
@@ -2839,8 +2661,7 @@
       "Uruguay",
       "Paraguay"
     ],
-    "answer": 0,
-    "topic": "rk-205"
+    "answer": 0
   },
   {
     "key": "rk-230",
@@ -2864,8 +2685,7 @@
       "Colombia",
       "Uruguay"
     ],
-    "answer": 2,
-    "topic": "rk-205"
+    "answer": 2
   },
   {
     "key": "rk-232",
@@ -2877,8 +2697,7 @@
       "Uruguay",
       "Brasil"
     ],
-    "answer": 0,
-    "topic": "rk-232"
+    "answer": 0
   },
   {
     "key": "rk-233",
@@ -2890,8 +2709,7 @@
       "15",
       "16"
     ],
-    "answer": 1,
-    "topic": "rk-232"
+    "answer": 1
   },
   {
     "key": "rk-234",
@@ -2903,8 +2721,7 @@
       "7",
       "9"
     ],
-    "answer": 2,
-    "topic": "rk-232"
+    "answer": 2
   },
   {
     "key": "rk-235",
@@ -2933,15 +2750,14 @@
   {
     "key": "rk-237",
     "category": "copa_america",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Qué selección ganó la Copa América 1979?",
     "options": [
       "Chile",
       "Perú",
       "Paraguay"
     ],
-    "answer": 2,
-    "topic": "rk-205"
+    "answer": 2
   },
   {
     "key": "rk-238",
@@ -2953,8 +2769,7 @@
       "Lautaro Martínez",
       "Lionel Messi"
     ],
-    "answer": 0,
-    "topic": "rk-238"
+    "answer": 0
   },
   {
     "key": "rk-239",
@@ -2966,8 +2781,7 @@
       "Colombia",
       "Canadá"
     ],
-    "answer": 1,
-    "topic": "rk-213"
+    "answer": 1
   },
   {
     "key": "rk-240",
@@ -2991,26 +2805,24 @@
       "Canadá",
       "Colombia"
     ],
-    "answer": 0,
-    "topic": "rk-213"
+    "answer": 0
   },
   {
     "key": "rk-242",
     "category": "copa_america",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué DT argentino dirigió a Uruguay en la Copa América 2024?",
     "options": [
       "Diego Alonso",
       "Marcelo Bielsa",
       "Jorge Sampaoli"
     ],
-    "answer": 1,
-    "topic": "rk-213"
+    "answer": 1
   },
   {
     "key": "rk-243",
     "category": "copa_america",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿Qué brasileño fue elegido mejor jugador de la Copa América 2019?",
     "options": [
       "Neymar",
@@ -3053,8 +2865,7 @@
       "Francia",
       "España"
     ],
-    "answer": 2,
-    "topic": "rk-246"
+    "answer": 2
   },
   {
     "key": "rk-247",
@@ -3066,8 +2877,7 @@
       "Francia",
       "Alemania"
     ],
-    "answer": 0,
-    "topic": "rk-246"
+    "answer": 0
   },
   {
     "key": "rk-248",
@@ -3079,8 +2889,7 @@
       "Alemania",
       "Inglaterra"
     ],
-    "answer": 1,
-    "topic": "rk-211"
+    "answer": 1
   },
   {
     "key": "rk-249",
@@ -3092,8 +2901,7 @@
       "Álvaro Morata",
       "Mikel Oyarzabal"
     ],
-    "answer": 2,
-    "topic": "rk-246"
+    "answer": 2
   },
   {
     "key": "rk-250",
@@ -3117,21 +2925,19 @@
       "Rodri",
       "Jude Bellingham"
     ],
-    "answer": 1,
-    "topic": "rk-238"
+    "answer": 1
   },
   {
     "key": "rk-252",
     "category": "eurocopa",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién fue elegido mejor joven de la Eurocopa 2024?",
     "options": [
       "Jamal Musiala",
       "Kobbie Mainoo",
       "Lamine Yamal"
     ],
-    "answer": 2,
-    "topic": "rk-238"
+    "answer": 2
   },
   {
     "key": "rk-253",
@@ -3143,21 +2949,19 @@
       "Francia",
       "Portugal"
     ],
-    "answer": 0,
-    "topic": "rk-246"
+    "answer": 0
   },
   {
     "key": "rk-254",
     "category": "eurocopa",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿A qué selección le ganó España la semifinal de la Eurocopa 2024 con un golazo de Yamal?",
     "options": [
       "Países Bajos",
       "Francia",
       "Inglaterra"
     ],
-    "answer": 1,
-    "topic": "rk-246"
+    "answer": 1
   },
   {
     "key": "rk-255",
@@ -3169,8 +2973,7 @@
       "Albania",
       "Georgia"
     ],
-    "answer": 2,
-    "topic": "rk-246"
+    "answer": 2
   },
   {
     "key": "rk-256",
@@ -3182,8 +2985,7 @@
       "Inglaterra",
       "España"
     ],
-    "answer": 0,
-    "topic": "rk-256"
+    "answer": 0
   },
   {
     "key": "rk-257",
@@ -3195,21 +2997,19 @@
       "Inglaterra",
       "Dinamarca"
     ],
-    "answer": 1,
-    "topic": "rk-256"
+    "answer": 1
   },
   {
     "key": "rk-258",
     "category": "eurocopa",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué arquero fue figura de Italia y mejor jugador de la Eurocopa 2020?",
     "options": [
       "Gianluigi Buffon",
       "Salvatore Sirigu",
       "Gianluigi Donnarumma"
     ],
-    "answer": 2,
-    "topic": "rk-256"
+    "answer": 2
   },
   {
     "key": "rk-259",
@@ -3221,8 +3021,7 @@
       "Antonio Conte",
       "Luciano Spalletti"
     ],
-    "answer": 0,
-    "topic": "rk-256"
+    "answer": 0
   },
   {
     "key": "rk-260",
@@ -3239,7 +3038,7 @@
   {
     "key": "rk-261",
     "category": "eurocopa",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué danés sufrió un paro cardíaco en plena Eurocopa 2020 y se recuperó?",
     "options": [
       "Kasper Schmeichel",
@@ -3258,26 +3057,24 @@
       "Francia",
       "Alemania"
     ],
-    "answer": 0,
-    "topic": "rk-1029"
+    "answer": 0
   },
   {
     "key": "rk-263",
     "category": "eurocopa",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién hizo el gol del título de Portugal en la final de la Eurocopa 2016?",
     "options": [
       "Cristiano Ronaldo",
       "Éder",
       "Nani"
     ],
-    "answer": 1,
-    "topic": "rk-1029"
+    "answer": 1
   },
   {
     "key": "rk-264",
     "category": "eurocopa",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección debutante eliminó a Inglaterra en la Eurocopa 2016?",
     "options": [
       "Gales",
@@ -3308,8 +3105,7 @@
       "España",
       "Italia"
     ],
-    "answer": 1,
-    "topic": "rk-1029"
+    "answer": 1
   },
   {
     "key": "rk-267",
@@ -3321,21 +3117,19 @@
       "3-1",
       "4-0"
     ],
-    "answer": 2,
-    "topic": "rk-1029"
+    "answer": 2
   },
   {
     "key": "rk-268",
     "category": "eurocopa",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién hizo el gol de España en la final de la Eurocopa 2008 ante Alemania?",
     "options": [
       "Fernando Torres",
       "David Villa",
       "Xavi Hernández"
     ],
-    "answer": 0,
-    "topic": "rk-1029"
+    "answer": 0
   },
   {
     "key": "rk-269",
@@ -3347,8 +3141,7 @@
       "Luis Aragonés",
       "José Antonio Camacho"
     ],
-    "answer": 1,
-    "topic": "rk-1029"
+    "answer": 1
   },
   {
     "key": "rk-270",
@@ -3360,8 +3153,7 @@
       "República Checa",
       "Grecia"
     ],
-    "answer": 2,
-    "topic": "rk-270"
+    "answer": 2
   },
   {
     "key": "rk-271",
@@ -3373,8 +3165,7 @@
       "Francia",
       "República Checa"
     ],
-    "answer": 0,
-    "topic": "rk-270"
+    "answer": 0
   },
   {
     "key": "rk-272",
@@ -3386,8 +3177,7 @@
       "Otto Rehhagel",
       "Jupp Heynckes"
     ],
-    "answer": 1,
-    "topic": "rk-270"
+    "answer": 1
   },
   {
     "key": "rk-273",
@@ -3399,8 +3189,7 @@
       "Giorgos Karagounis",
       "Angelos Charisteas"
     ],
-    "answer": 2,
-    "topic": "rk-270"
+    "answer": 2
   },
   {
     "key": "rk-274",
@@ -3412,8 +3201,7 @@
       "Italia",
       "Países Bajos"
     ],
-    "answer": 0,
-    "topic": "rk-1029"
+    "answer": 0
   },
   {
     "key": "rk-275",
@@ -3425,8 +3213,7 @@
       "Alemania",
       "Inglaterra"
     ],
-    "answer": 1,
-    "topic": "rk-1029"
+    "answer": 1
   },
   {
     "key": "rk-276",
@@ -3438,8 +3225,7 @@
       "Escocia",
       "Dinamarca"
     ],
-    "answer": 2,
-    "topic": "rk-1029"
+    "answer": 2
   },
   {
     "key": "rk-277",
@@ -3456,7 +3242,7 @@
   {
     "key": "rk-278",
     "category": "eurocopa",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué francés hizo nueve goles en la Eurocopa 1984, récord de una edición?",
     "options": [
       "Jean Tigana",
@@ -3475,8 +3261,7 @@
       "Países Bajos",
       "Checoslovaquia"
     ],
-    "answer": 2,
-    "topic": "rk-279"
+    "answer": 2
   },
   {
     "key": "rk-280",
@@ -3488,8 +3273,7 @@
       "Yugoslavia",
       "España"
     ],
-    "answer": 0,
-    "topic": "rk-076"
+    "answer": 0
   },
   {
     "key": "rk-281",
@@ -3501,8 +3285,7 @@
       "España",
       "Unión Soviética"
     ],
-    "answer": 1,
-    "topic": "rk-246"
+    "answer": 1
   },
   {
     "key": "rk-282",
@@ -3550,8 +3333,7 @@
       "Antoine Griezmann",
       "Cristiano Ronaldo"
     ],
-    "answer": 2,
-    "topic": "rk-098"
+    "answer": 2
   },
   {
     "key": "rk-286",
@@ -3568,7 +3350,7 @@
   {
     "key": "rk-287",
     "category": "eurocopa",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿Qué países organizarán la Eurocopa 2032?",
     "options": [
       "Reino Unido e Irlanda",
@@ -3581,7 +3363,7 @@
     "key": "rk-288",
     "category": "eurocopa",
     "difficulty": "hard",
-    "prompt": "¿Cuántas selecciones jugaron la Eurocopa por primera vez en 2016?",
+    "prompt": "¿Cuántas selecciones jugaron la Eurocopa 2016, la primera ampliada?",
     "options": [
       "16",
       "32",
@@ -3605,7 +3387,7 @@
     "key": "rk-290",
     "category": "eurocopa",
     "difficulty": "hard",
-    "prompt": "¿Qué inglés hizo el gol del 2-1 en el minuto 90 de la semifinal 2024 ante Países Bajos?",
+    "prompt": "¿Qué inglés hizo el 2-1 en el minuto 90 de la semifinal de la Eurocopa 2024 ante Países Bajos?",
     "options": [
       "Harry Kane",
       "Ollie Watkins",
@@ -3616,28 +3398,26 @@
   {
     "key": "rk-291",
     "category": "eurocopa",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué selección perdió la final de la Eurocopa 1996 ante Alemania?",
     "options": [
       "Inglaterra",
       "Francia",
       "República Checa"
     ],
-    "answer": 2,
-    "topic": "rk-1029"
+    "answer": 2
   },
   {
     "key": "rk-292",
     "category": "eurocopa",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué selección perdió la final de la Eurocopa 2000 ante Francia?",
     "options": [
       "Italia",
       "Portugal",
       "Países Bajos"
     ],
-    "answer": 0,
-    "topic": "rk-1029"
+    "answer": 0
   },
   {
     "key": "rk-293",
@@ -3649,21 +3429,19 @@
       "Unión Soviética",
       "Italia"
     ],
-    "answer": 1,
-    "topic": "rk-293"
+    "answer": 1
   },
   {
     "key": "rk-294",
     "category": "eurocopa",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué selección perdió la final de la Eurocopa 1992 ante Dinamarca?",
     "options": [
       "Suecia",
       "Países Bajos",
       "Alemania"
     ],
-    "answer": 2,
-    "topic": "rk-1029"
+    "answer": 2
   },
   {
     "key": "rk-295",
@@ -3675,73 +3453,43 @@
       "Portugal",
       "Dinamarca"
     ],
-    "answer": 0,
-    "topic": "rk-1029"
+    "answer": 0
   },
   {
     "key": "rk-296",
     "category": "eurocopa",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué selección perdió la final de la Eurocopa 1976 ante Checoslovaquia?",
     "options": [
       "Países Bajos",
       "Alemania Federal",
       "Yugoslavia"
     ],
-    "answer": 1,
-    "topic": "rk-279"
+    "answer": 1
   },
   {
     "key": "rk-297",
     "category": "eurocopa",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué selección perdió la final de la Eurocopa 2008 ante España?",
     "options": [
       "Rusia",
       "Italia",
       "Alemania"
     ],
-    "answer": 2,
-    "topic": "rk-1029"
+    "answer": 2
   },
   {
     "key": "rk-298",
     "category": "eurocopa",
-    "difficulty": "very_hard",
+    "difficulty": "medium",
     "prompt": "¿Qué selección perdió la final de la Eurocopa 2016 ante Portugal?",
     "options": [
       "Francia",
       "Gales",
       "Alemania"
     ],
-    "answer": 0,
-    "topic": "rk-1029"
-  },
-  {
-    "key": "rk-299",
-    "category": "sudamerica",
-    "difficulty": "easy",
-    "prompt": "¿Qué club brasileño ganó la Libertadores 2024?",
-    "options": [
-      "Atlético Mineiro",
-      "Botafogo",
-      "Flamengo"
-    ],
-    "answer": 1,
-    "topic": "rk-299"
-  },
-  {
-    "key": "rk-300",
-    "category": "sudamerica",
-    "difficulty": "medium",
-    "prompt": "¿A qué club le ganó el Botafogo la final de la Libertadores 2024?",
-    "options": [
-      "Flamengo",
-      "Palmeiras",
-      "Atlético Mineiro"
-    ],
-    "answer": 2,
-    "topic": "rk-299"
+    "answer": 0
   },
   {
     "key": "rk-301",
@@ -3753,21 +3501,7 @@
       "Once",
       "Nueve"
     ],
-    "answer": 0,
-    "topic": "rk-299"
-  },
-  {
-    "key": "rk-302",
-    "category": "sudamerica",
-    "difficulty": "easy",
-    "prompt": "¿Qué club ganó la Libertadores 2023 ante Boca en el Maracaná?",
-    "options": [
-      "Flamengo",
-      "Fluminense",
-      "Palmeiras"
-    ],
-    "answer": 1,
-    "topic": "rk-002"
+    "answer": 0
   },
   {
     "key": "rk-303",
@@ -3779,8 +3513,7 @@
       "Marcelo",
       "John Kennedy"
     ],
-    "answer": 2,
-    "topic": "rk-002"
+    "answer": 2
   },
   {
     "key": "rk-304",
@@ -3792,8 +3525,7 @@
       "Abel Ferreira",
       "Dorival Júnior"
     ],
-    "answer": 0,
-    "topic": "rk-002"
+    "answer": 0
   },
   {
     "key": "rk-305",
@@ -3805,8 +3537,7 @@
       "Flamengo",
       "Palmeiras"
     ],
-    "answer": 1,
-    "topic": "rk-305"
+    "answer": 1
   },
   {
     "key": "rk-306",
@@ -3818,21 +3549,7 @@
       "Corinthians",
       "Athletico Paranaense"
     ],
-    "answer": 2,
-    "topic": "rk-305"
-  },
-  {
-    "key": "rk-307",
-    "category": "sudamerica",
-    "difficulty": "easy",
-    "prompt": "¿Qué club ganó las Libertadores 2020 y 2021?",
-    "options": [
-      "Palmeiras",
-      "Flamengo",
-      "Santos"
-    ],
-    "answer": 0,
-    "topic": "rk-002"
+    "answer": 2
   },
   {
     "key": "rk-308",
@@ -3856,8 +3573,7 @@
       "Paulo Sousa",
       "Jorge Jesus"
     ],
-    "answer": 2,
-    "topic": "rk-026"
+    "answer": 2
   },
   {
     "key": "rk-310",
@@ -3869,38 +3585,24 @@
       "Bruno Henrique",
       "Giorgian De Arrascaeta"
     ],
-    "answer": 0,
-    "topic": "rk-026"
-  },
-  {
-    "key": "rk-311",
-    "category": "sudamerica",
-    "difficulty": "easy",
-    "prompt": "¿Qué club ganó la Libertadores 2025, su cuarta?",
-    "options": [
-      "Palmeiras",
-      "Flamengo",
-      "Botafogo"
-    ],
-    "answer": 1
+    "answer": 0
   },
   {
     "key": "rk-312",
     "category": "sudamerica",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club colombiano ganó la Libertadores 2016?",
     "options": [
       "Millonarios",
       "Independiente Santa Fe",
       "Atlético Nacional"
     ],
-    "answer": 2,
-    "topic": "rk-312"
+    "answer": 2
   },
   {
     "key": "rk-313",
     "category": "sudamerica",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club ecuatoriano fue el primero de su país en ganar la Libertadores, en 2008?",
     "options": [
       "LDU Quito",
@@ -3912,15 +3614,14 @@
   {
     "key": "rk-314",
     "category": "sudamerica",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club brasileño ganó la Libertadores 2011 con Neymar?",
     "options": [
       "Corinthians",
       "Santos",
       "Internacional"
     ],
-    "answer": 1,
-    "topic": "rk-048"
+    "answer": 1
   },
   {
     "key": "rk-315",
@@ -3949,7 +3650,7 @@
   {
     "key": "rk-317",
     "category": "sudamerica",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club chileno es el único de su país campeón de la Libertadores, en 1991?",
     "options": [
       "Universidad de Chile",
@@ -3985,7 +3686,7 @@
   {
     "key": "rk-320",
     "category": "sudamerica",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué club paraguayo tiene tres Copas Libertadores?",
     "options": [
       "Cerro Porteño",
@@ -3995,21 +3696,9 @@
     "answer": 1
   },
   {
-    "key": "rk-321",
-    "category": "sudamerica",
-    "difficulty": "hard",
-    "prompt": "¿Qué club colombiano ganó la Libertadores 2004 ante Boca?",
-    "options": [
-      "Atlético Nacional",
-      "Deportivo Cali",
-      "Once Caldas"
-    ],
-    "answer": 2
-  },
-  {
     "key": "rk-322",
     "category": "sudamerica",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué club colombiano fue el primero de su país en ganar la Libertadores, en 1989?",
     "options": [
       "Atlético Nacional",
@@ -4033,28 +3722,14 @@
   {
     "key": "rk-324",
     "category": "sudamerica",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué club brasileño ganó la Libertadores 1981 con Zico?",
     "options": [
       "Grêmio",
       "Internacional",
       "Flamengo"
     ],
-    "answer": 2,
-    "topic": "rk-324"
-  },
-  {
-    "key": "rk-325",
-    "category": "sudamerica",
-    "difficulty": "hard",
-    "prompt": "¿Qué club brasileño ganó la Libertadores 2017?",
-    "options": [
-      "Grêmio",
-      "Palmeiras",
-      "Santos"
-    ],
-    "answer": 0,
-    "topic": "rk-325"
+    "answer": 2
   },
   {
     "key": "rk-326",
@@ -4066,8 +3741,7 @@
       "Internacional",
       "Grêmio"
     ],
-    "answer": 1,
-    "topic": "rk-059"
+    "answer": 1
   },
   {
     "key": "rk-327",
@@ -4079,8 +3753,7 @@
       "Santos",
       "São Paulo"
     ],
-    "answer": 2,
-    "topic": "rk-026"
+    "answer": 2
   },
   {
     "key": "rk-328",
@@ -4109,7 +3782,7 @@
   {
     "key": "rk-330",
     "category": "sudamerica",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué club ganó las Libertadores 1962 y 1963 con Pelé?",
     "options": [
       "Botafogo",
@@ -4121,15 +3794,14 @@
   {
     "key": "rk-331",
     "category": "sudamerica",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué club paraguayo ganó la Libertadores 2002 por penales?",
     "options": [
       "Olimpia",
       "Cerro Porteño",
       "Libertad"
     ],
-    "answer": 0,
-    "topic": "rk-331"
+    "answer": 0
   },
   {
     "key": "rk-332",
@@ -4141,26 +3813,24 @@
       "Cruzeiro",
       "São Paulo"
     ],
-    "answer": 1,
-    "topic": "rk-071"
+    "answer": 1
   },
   {
     "key": "rk-333",
     "category": "sudamerica",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué club ganó la Libertadores 1995 ante el Atlético Nacional?",
     "options": [
       "São Paulo",
       "Cruzeiro",
       "Grêmio"
     ],
-    "answer": 2,
-    "topic": "rk-073"
+    "answer": 2
   },
   {
     "key": "rk-334",
     "category": "sudamerica",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué club uruguayo ganó la Libertadores 1987?",
     "options": [
       "Peñarol",
@@ -4184,27 +3854,14 @@
   {
     "key": "rk-336",
     "category": "sudamerica",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué club paraguayo ganó su primera Libertadores en 1979?",
     "options": [
       "Cerro Porteño",
       "Guaraní",
       "Olimpia"
     ],
-    "answer": 2,
-    "topic": "rk-331"
-  },
-  {
-    "key": "rk-337",
-    "category": "sudamerica",
-    "difficulty": "very_hard",
-    "prompt": "¿Qué club brasileño ganó la Libertadores 1976?",
-    "options": [
-      "Cruzeiro",
-      "Internacional",
-      "Palmeiras"
-    ],
-    "answer": 0
+    "answer": 2
   },
   {
     "key": "rk-338",
@@ -4228,8 +3885,7 @@
       "Real Madrid",
       "Chelsea"
     ],
-    "answer": 2,
-    "topic": "rk-158"
+    "answer": 2
   },
   {
     "key": "rk-340",
@@ -4241,8 +3897,7 @@
       "Real Madrid",
       "Fluminense"
     ],
-    "answer": 0,
-    "topic": "rk-158"
+    "answer": 0
   },
   {
     "key": "rk-341",
@@ -4254,8 +3909,7 @@
       "3-0",
       "1-0"
     ],
-    "answer": 1,
-    "topic": "rk-158"
+    "answer": 1
   },
   {
     "key": "rk-342",
@@ -4270,18 +3924,6 @@
     "answer": 2
   },
   {
-    "key": "rk-343",
-    "category": "mundial_clubes",
-    "difficulty": "medium",
-    "prompt": "¿En qué país se jugó el Mundial de Clubes 2025?",
-    "options": [
-      "Estados Unidos",
-      "Arabia Saudita",
-      "Catar"
-    ],
-    "answer": 0
-  },
-  {
     "key": "rk-344",
     "category": "mundial_clubes",
     "difficulty": "medium",
@@ -4291,8 +3933,7 @@
       "MetLife Stadium",
       "Hard Rock Stadium"
     ],
-    "answer": 1,
-    "topic": "rk-003"
+    "answer": 1
   },
   {
     "key": "rk-345",
@@ -4304,8 +3945,7 @@
       "Chelsea",
       "Real Madrid"
     ],
-    "answer": 2,
-    "topic": "rk-009"
+    "answer": 2
   },
   {
     "key": "rk-346",
@@ -4317,8 +3957,7 @@
       "Real Madrid",
       "Chelsea"
     ],
-    "answer": 0,
-    "topic": "rk-002"
+    "answer": 0
   },
   {
     "key": "rk-347",
@@ -4330,8 +3969,7 @@
       "Real Madrid",
       "Flamengo"
     ],
-    "answer": 1,
-    "topic": "rk-009"
+    "answer": 1
   },
   {
     "key": "rk-348",
@@ -4343,8 +3981,7 @@
       "Liverpool",
       "Chelsea"
     ],
-    "answer": 2,
-    "topic": "rk-002"
+    "answer": 2
   },
   {
     "key": "rk-349",
@@ -4356,8 +3993,7 @@
       "Real Madrid",
       "Bayern Múnich"
     ],
-    "answer": 0,
-    "topic": "rk-026"
+    "answer": 0
   },
   {
     "key": "rk-350",
@@ -4369,8 +4005,7 @@
       "Roberto Firmino",
       "Fabinho"
     ],
-    "answer": 1,
-    "topic": "rk-026"
+    "answer": 1
   },
   {
     "key": "rk-351",
@@ -4394,8 +4029,7 @@
       "Santos",
       "Internacional"
     ],
-    "answer": 0,
-    "topic": "rk-002"
+    "answer": 0
   },
   {
     "key": "rk-353",
@@ -4407,8 +4041,7 @@
       "Paolo Guerrero",
       "Claudio Pizarro"
     ],
-    "answer": 1,
-    "topic": "rk-002"
+    "answer": 1
   },
   {
     "key": "rk-354",
@@ -4432,8 +4065,7 @@
       "Chelsea",
       "Manchester United"
     ],
-    "answer": 0,
-    "topic": "rk-026"
+    "answer": 0
   },
   {
     "key": "rk-356",
@@ -4445,21 +4077,19 @@
       "Barcelona",
       "Liverpool"
     ],
-    "answer": 1,
-    "topic": "rk-059"
+    "answer": 1
   },
   {
     "key": "rk-357",
     "category": "mundial_clubes",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué club ganó el Mundial de Clubes 2011 con un 4-0 al Santos de Neymar?",
     "options": [
       "Real Madrid",
       "Manchester United",
       "Barcelona"
     ],
-    "answer": 2,
-    "topic": "rk-048"
+    "answer": 2
   },
   {
     "key": "rk-358",
@@ -4471,8 +4101,7 @@
       "Al Ahly",
       "Espérance"
     ],
-    "answer": 0,
-    "topic": "rk-050"
+    "answer": 0
   },
   {
     "key": "rk-359",
@@ -4484,8 +4113,7 @@
       "LDU Quito",
       "Gamba Osaka"
     ],
-    "answer": 1,
-    "topic": "rk-052"
+    "answer": 1
   },
   {
     "key": "rk-360",
@@ -4509,8 +4137,7 @@
       "Grêmio",
       "São Paulo"
     ],
-    "answer": 0,
-    "topic": "rk-324"
+    "answer": 0
   },
   {
     "key": "rk-362",
@@ -4522,8 +4149,7 @@
       "Grêmio",
       "Internacional"
     ],
-    "answer": 1,
-    "topic": "rk-092"
+    "answer": 1
   },
   {
     "key": "rk-363",
@@ -4547,8 +4173,7 @@
       "Peñarol",
       "Benfica"
     ],
-    "answer": 0,
-    "topic": "rk-076"
+    "answer": 0
   },
   {
     "key": "rk-365",
@@ -4572,13 +4197,12 @@
       "Grêmio",
       "Palmeiras"
     ],
-    "answer": 2,
-    "topic": "rk-066"
+    "answer": 2
   },
   {
     "key": "rk-367",
     "category": "mundial_clubes",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿A qué club colombiano le ganó el Porto la Intercontinental 2004?",
     "options": [
       "Once Caldas",
@@ -4597,34 +4221,31 @@
       "Borussia Dortmund",
       "Schalke 04"
     ],
-    "answer": 1,
-    "topic": "rk-071"
+    "answer": 1
   },
   {
     "key": "rk-369",
     "category": "mundial_clubes",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué club neerlandés le ganó la Intercontinental 1995 al Grêmio?",
     "options": [
       "PSV",
       "Feyenoord",
       "Ajax"
     ],
-    "answer": 2,
-    "topic": "rk-073"
+    "answer": 2
   },
   {
     "key": "rk-370",
     "category": "mundial_clubes",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué club uruguayo le ganó la Intercontinental 1982 al Aston Villa?",
     "options": [
       "Peñarol",
       "Nacional",
       "Defensor Sporting"
     ],
-    "answer": 0,
-    "topic": "rk-091"
+    "answer": 0
   },
   {
     "key": "rk-371",
@@ -4636,8 +4257,7 @@
       "Nacional",
       "Danubio"
     ],
-    "answer": 1,
-    "topic": "rk-085"
+    "answer": 1
   },
   {
     "key": "rk-372",
@@ -4673,8 +4293,7 @@
       "Chelsea",
       "Manchester City"
     ],
-    "answer": 2,
-    "topic": "rk-002"
+    "answer": 2
   },
   {
     "key": "rk-375",
@@ -4854,8 +4473,7 @@
       "Raheem Sterling",
       "Sergio Agüero"
     ],
-    "answer": 2,
-    "topic": "rk-389"
+    "answer": 2
   },
   {
     "key": "rk-390",
@@ -4867,8 +4485,7 @@
       "Wayne Rooney",
       "Thierry Henry"
     ],
-    "answer": 0,
-    "topic": "rk-098"
+    "answer": 0
   },
   {
     "key": "rk-391",
@@ -4892,8 +4509,7 @@
       "Chelsea",
       "Manchester United"
     ],
-    "answer": 2,
-    "topic": "rk-392"
+    "answer": 2
   },
   {
     "key": "rk-393",
@@ -4932,18 +4548,6 @@
     "answer": 2
   },
   {
-    "key": "rk-396",
-    "category": "premier",
-    "difficulty": "easy",
-    "prompt": "¿A qué club pasó Alexis Mac Allister desde el Brighton en 2023?",
-    "options": [
-      "Liverpool",
-      "Chelsea",
-      "Arsenal"
-    ],
-    "answer": 0
-  },
-  {
     "key": "rk-397",
     "category": "premier",
     "difficulty": "easy",
@@ -4965,8 +4569,7 @@
       "Leicester City",
       "Liverpool"
     ],
-    "answer": 2,
-    "topic": "rk-026"
+    "answer": 2
   },
   {
     "key": "rk-399",
@@ -5062,8 +4665,7 @@
       "Frank Lampard",
       "John Terry"
     ],
-    "answer": 1,
-    "topic": "rk-098"
+    "answer": 1
   },
   {
     "key": "rk-407",
@@ -5075,34 +4677,31 @@
       "Cristiano Ronaldo",
       "Wayne Rooney"
     ],
-    "answer": 2,
-    "topic": "rk-389"
+    "answer": 2
   },
   {
     "key": "rk-408",
     "category": "premier",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién es el máximo goleador histórico del Arsenal?",
     "options": [
       "Thierry Henry",
       "Ian Wright",
       "Robin van Persie"
     ],
-    "answer": 0,
-    "topic": "rk-098"
+    "answer": 0
   },
   {
     "key": "rk-409",
     "category": "premier",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién es el máximo goleador histórico del Tottenham?",
     "options": [
       "Son Heung-min",
       "Harry Kane",
       "Jimmy Greaves"
     ],
-    "answer": 1,
-    "topic": "rk-098"
+    "answer": 1
   },
   {
     "key": "rk-410",
@@ -5126,8 +4725,7 @@
       "Arsenal",
       "Blackburn Rovers"
     ],
-    "answer": 0,
-    "topic": "rk-392"
+    "answer": 0
   },
   {
     "key": "rk-412",
@@ -5168,7 +4766,7 @@
   {
     "key": "rk-415",
     "category": "premier",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué uruguayo mordió a Ivanović jugando para el Liverpool en 2013?",
     "options": [
       "Edinson Cavani",
@@ -5187,8 +4785,7 @@
       "Liverpool",
       "Manchester United"
     ],
-    "answer": 2,
-    "topic": "rk-002"
+    "answer": 2
   },
   {
     "key": "rk-417",
@@ -5206,7 +4803,7 @@
     "key": "rk-418",
     "category": "premier",
     "difficulty": "medium",
-    "prompt": "¿Qué club cortó 70 años sin títulos nacionales al ganar la Copa de la Liga 2025?",
+    "prompt": "¿Qué club cortó 70 años sin títulos nacionales al ganar la Copa de la Liga inglesa 2025?",
     "options": [
       "Aston Villa",
       "Newcastle",
@@ -5236,8 +4833,7 @@
       "Fulham",
       "Aston Villa"
     ],
-    "answer": 0,
-    "topic": "rk-420"
+    "answer": 0
   },
   {
     "key": "rk-421",
@@ -5261,8 +4857,7 @@
       "Fulham",
       "West Ham"
     ],
-    "answer": 2,
-    "topic": "rk-420"
+    "answer": 2
   },
   {
     "key": "rk-423",
@@ -5291,7 +4886,7 @@
   {
     "key": "rk-425",
     "category": "premier",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué DT llevó al Leeds de vuelta a la Premier en 2020 tras 16 años afuera?",
     "options": [
       "Mauricio Pochettino",
@@ -5339,7 +4934,7 @@
   {
     "key": "rk-430",
     "category": "premier",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué capitán del Liverpool resbaló en 2014 en un partido clave ante el Chelsea?",
     "options": [
       "Jordan Henderson",
@@ -5375,7 +4970,7 @@
   {
     "key": "rk-433",
     "category": "premier",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué DT chileno ganó la Premier con el Manchester City en 2014?",
     "options": [
       "Marcelo Bielsa",
@@ -5430,8 +5025,7 @@
       "Gary Neville",
       "Ryan Giggs"
     ],
-    "answer": 2,
-    "topic": "rk-437"
+    "answer": 2
   },
   {
     "key": "rk-438",
@@ -5467,13 +5061,12 @@
       "Cesc Fàbregas",
       "Ryan Giggs"
     ],
-    "answer": 2,
-    "topic": "rk-437"
+    "answer": 2
   },
   {
     "key": "rk-441",
     "category": "premier",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué club ganó la Premier 2009/10 dirigido por Carlo Ancelotti?",
     "options": [
       "Chelsea",
@@ -5552,8 +5145,7 @@
       "Real Madrid",
       "Atlético de Madrid"
     ],
-    "answer": 0,
-    "topic": "rk-447"
+    "answer": 0
   },
   {
     "key": "rk-448",
@@ -5565,8 +5157,7 @@
       "Hansi Flick",
       "Jürgen Klopp"
     ],
-    "answer": 1,
-    "topic": "rk-447"
+    "answer": 1
   },
   {
     "key": "rk-449",
@@ -5662,8 +5253,7 @@
       "Cristiano Ronaldo",
       "Telmo Zarra"
     ],
-    "answer": 0,
-    "topic": "rk-098"
+    "answer": 0
   },
   {
     "key": "rk-457",
@@ -5675,8 +5265,7 @@
       "Cristiano Ronaldo",
       "Karim Benzema"
     ],
-    "answer": 1,
-    "topic": "rk-098"
+    "answer": 1
   },
   {
     "key": "rk-458",
@@ -5700,8 +5289,7 @@
       "Barcelona",
       "Girona"
     ],
-    "answer": 0,
-    "topic": "rk-459"
+    "answer": 0
   },
   {
     "key": "rk-460",
@@ -5725,8 +5313,7 @@
       "Endrick",
       "Vinícius Júnior"
     ],
-    "answer": 2,
-    "topic": "rk-009"
+    "answer": 2
   },
   {
     "key": "rk-462",
@@ -5774,8 +5361,7 @@
       "Barcelona",
       "Atlético de Madrid"
     ],
-    "answer": 0,
-    "topic": "rk-465"
+    "answer": 0
   },
   {
     "key": "rk-466",
@@ -5811,8 +5397,7 @@
       "Rayo Vallecano",
       "Getafe"
     ],
-    "answer": 0,
-    "topic": "rk-468"
+    "answer": 0
   },
   {
     "key": "rk-469",
@@ -5841,7 +5426,7 @@
   {
     "key": "rk-471",
     "category": "laliga",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué DT holandés armó el «Dream Team» del Barcelona campeón de Europa 1992?",
     "options": [
       "Johan Cruyff",
@@ -5865,7 +5450,7 @@
   {
     "key": "rk-473",
     "category": "laliga",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quiénes formaban el tridente «MSN» del Barcelona?",
     "options": [
       "Messi, Sánchez y Neymar",
@@ -5889,7 +5474,7 @@
   {
     "key": "rk-475",
     "category": "laliga",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club español ganó más veces la Europa League?",
     "options": [
       "Atlético de Madrid",
@@ -5901,7 +5486,7 @@
   {
     "key": "rk-476",
     "category": "laliga",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué argentino campeón del mundo en 1978 era goleador del Valencia?",
     "options": [
       "Leopoldo Luque",
@@ -5949,33 +5534,31 @@
   {
     "key": "rk-480",
     "category": "laliga",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿En qué ciudad juega el Real Betis?",
     "options": [
       "Sevilla",
       "Málaga",
       "Valencia"
     ],
-    "answer": 0,
-    "topic": "rk-480"
+    "answer": 0
   },
   {
     "key": "rk-481",
     "category": "laliga",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club juega de local en el estadio Mestalla?",
     "options": [
       "Levante",
       "Valencia",
       "Villarreal"
     ],
-    "answer": 1,
-    "topic": "rk-468"
+    "answer": 1
   },
   {
     "key": "rk-482",
     "category": "laliga",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué argentino fue goleador del Real Madrid de las cinco Copas de Europa seguidas?",
     "options": [
       "Omar Sívori",
@@ -5994,8 +5577,7 @@
       "Atlético de Madrid",
       "Athletic Bilbao"
     ],
-    "answer": 0,
-    "topic": "rk-483"
+    "answer": 0
   },
   {
     "key": "rk-484",
@@ -6031,8 +5613,7 @@
       "Athletic Bilbao",
       "Real Madrid"
     ],
-    "answer": 0,
-    "topic": "rk-246"
+    "answer": 0
   },
   {
     "key": "rk-487",
@@ -6061,7 +5642,7 @@
   {
     "key": "rk-489",
     "category": "laliga",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Por cuánto ganó el Barcelona el Clásico de noviembre de 2010, «la manita»?",
     "options": [
       "5-0",
@@ -6092,13 +5673,12 @@
       "Fernando Torres",
       "Antoine Griezmann"
     ],
-    "answer": 2,
-    "topic": "rk-098"
+    "answer": 2
   },
   {
     "key": "rk-492",
     "category": "laliga",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué mexicano fue cinco veces goleador de LaLiga en los años 80 y 90?",
     "options": [
       "Hugo Sánchez",
@@ -6110,7 +5690,7 @@
   {
     "key": "rk-493",
     "category": "laliga",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Cómo se llama el premio al arquero menos goleado de LaLiga?",
     "options": [
       "Trofeo Ricardo",
@@ -6134,7 +5714,7 @@
   {
     "key": "rk-495",
     "category": "laliga",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué uruguayo fue goleador de LaLiga con 40 goles en 2015/16?",
     "options": [
       "Luis Suárez",
@@ -6170,7 +5750,7 @@
   {
     "key": "rk-498",
     "category": "laliga",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué DT argentino dirigió al Sevilla en 2016/17 antes de tomar la Selección?",
     "options": [
       "Jorge Sampaoli",
@@ -6182,7 +5762,7 @@
   {
     "key": "rk-499",
     "category": "laliga",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué club ganó la primera edición de LaLiga, en 1929?",
     "options": [
       "Real Madrid",
@@ -6206,7 +5786,7 @@
   {
     "key": "rk-501",
     "category": "laliga",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué delantero del Athletic fue seis veces goleador de LaLiga en los 40 y 50?",
     "options": [
       "Telmo Zarra",
@@ -6218,7 +5798,7 @@
   {
     "key": "rk-502",
     "category": "laliga",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Cuántos goles hizo Messi en LaLiga 2011/12, récord del torneo?",
     "options": [
       "46",
@@ -6237,8 +5817,7 @@
       "Inter",
       "Atalanta"
     ],
-    "answer": 0,
-    "topic": "rk-447"
+    "answer": 0
   },
   {
     "key": "rk-504",
@@ -6250,8 +5829,7 @@
       "Carlo Ancelotti",
       "Antonio Conte"
     ],
-    "answer": 2,
-    "topic": "rk-447"
+    "answer": 2
   },
   {
     "key": "rk-505",
@@ -6383,8 +5961,7 @@
       "Milan",
       "Juventus"
     ],
-    "answer": 0,
-    "topic": "rk-002"
+    "answer": 0
   },
   {
     "key": "rk-516",
@@ -6408,8 +5985,7 @@
       "Lazio",
       "Napoli"
     ],
-    "answer": 2,
-    "topic": "rk-517"
+    "answer": 2
   },
   {
     "key": "rk-518",
@@ -6457,8 +6033,7 @@
       "Walter Samuel",
       "Esteban Cambiasso"
     ],
-    "answer": 0,
-    "topic": "rk-050"
+    "answer": 0
   },
   {
     "key": "rk-522",
@@ -6475,20 +6050,19 @@
   {
     "key": "rk-523",
     "category": "serie_a",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué DT portugués ganó la Conference League 2022 con la Roma?",
     "options": [
       "Paulo Fonseca",
       "Fernando Santos",
       "José Mourinho"
     ],
-    "answer": 2,
-    "topic": "rk-155"
+    "answer": 2
   },
   {
     "key": "rk-524",
     "category": "serie_a",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué delantero argentino fue goleador de la Serie A 2015/16 con 36 goles en el Napoli?",
     "options": [
       "Gonzalo Higuaín",
@@ -6507,8 +6081,7 @@
       "Dries Mertens",
       "Diego Maradona"
     ],
-    "answer": 1,
-    "topic": "rk-098"
+    "answer": 1
   },
   {
     "key": "rk-526",
@@ -6520,21 +6093,19 @@
       "Roberto Baggio",
       "Alessandro Del Piero"
     ],
-    "answer": 2,
-    "topic": "rk-098"
+    "answer": 2
   },
   {
     "key": "rk-527",
     "category": "serie_a",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién es el máximo goleador histórico de la Roma?",
     "options": [
       "Francesco Totti",
       "Gabriel Batistuta",
       "Daniele De Rossi"
     ],
-    "answer": 0,
-    "topic": "rk-098"
+    "answer": 0
   },
   {
     "key": "rk-528",
@@ -6599,33 +6170,31 @@
   {
     "key": "rk-534",
     "category": "serie_a",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué nigeriano fue el goleador del Napoli campeón 2022/23?",
     "options": [
       "Ademola Lookman",
       "Victor Osimhen",
       "Kelechi Iheanacho"
     ],
-    "answer": 1,
-    "topic": "rk-517"
+    "answer": 1
   },
   {
     "key": "rk-535",
     "category": "serie_a",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué argentino del Inter fue goleador de la Serie A 2023/24?",
     "options": [
       "Julián Álvarez",
       "Ángel Correa",
       "Lautaro Martínez"
     ],
-    "answer": 2,
-    "topic": "rk-002"
+    "answer": 2
   },
   {
     "key": "rk-536",
     "category": "serie_a",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club italiano bajó a la Serie B en 2006 por el escándalo «Calciopoli»?",
     "options": [
       "Juventus",
@@ -6637,28 +6206,26 @@
   {
     "key": "rk-537",
     "category": "serie_a",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club italiano tiene una loba en el escudo?",
     "options": [
       "Lazio",
       "Roma",
       "Torino"
     ],
-    "answer": 1,
-    "topic": "rk-537"
+    "answer": 1
   },
   {
     "key": "rk-538",
     "category": "serie_a",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club italiano tiene un toro en el escudo?",
     "options": [
       "Juventus",
       "Genoa",
       "Torino"
     ],
-    "answer": 2,
-    "topic": "rk-537"
+    "answer": 2
   },
   {
     "key": "rk-539",
@@ -6694,13 +6261,12 @@
       "Gunnar Nordahl",
       "Silvio Piola"
     ],
-    "answer": 2,
-    "topic": "rk-098"
+    "answer": 2
   },
   {
     "key": "rk-543",
     "category": "serie_a",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué argentino fue dos veces goleador de la Serie A con el Inter (2015 y 2018)?",
     "options": [
       "Diego Milito",
@@ -6736,7 +6302,7 @@
   {
     "key": "rk-547",
     "category": "serie_a",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué trío holandés brilló en el Milan de Sacchi?",
     "options": [
       "Cruyff, Neeskens y Krol",
@@ -6755,13 +6321,12 @@
       "Andriy Shevchenko",
       "Filippo Inzaghi"
     ],
-    "answer": 0,
-    "topic": "rk-098"
+    "answer": 0
   },
   {
     "key": "rk-549",
     "category": "serie_a",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué club ganó la Serie A 1984/85, su único título?",
     "options": [
       "Cagliari",
@@ -6773,7 +6338,7 @@
   {
     "key": "rk-550",
     "category": "serie_a",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué club ganó la Serie A 1969/70 con Gigi Riva como goleador?",
     "options": [
       "Fiorentina",
@@ -6781,18 +6346,6 @@
       "Cagliari"
     ],
     "answer": 2
-  },
-  {
-    "key": "rk-551",
-    "category": "serie_a",
-    "difficulty": "very_hard",
-    "prompt": "¿Qué ítalo-argentino ganó el Balón de Oro 1961 jugando en la Juventus?",
-    "options": [
-      "Omar Sívori",
-      "Alfredo Di Stéfano",
-      "Humberto Maschio"
-    ],
-    "answer": 0
   },
   {
     "key": "rk-552",
@@ -6816,8 +6369,7 @@
       "Borussia Dortmund",
       "Bayern Múnich"
     ],
-    "answer": 2,
-    "topic": "rk-447"
+    "answer": 2
   },
   {
     "key": "rk-554",
@@ -6895,7 +6447,7 @@
     "key": "rk-560",
     "category": "bundesliga",
     "difficulty": "easy",
-    "prompt": "¿Qué arquero alemán es ídolo y capitán del Bayern?",
+    "prompt": "¿Qué arquero campeón del mundo en 2014 fue capitán del Bayern?",
     "options": [
       "Manuel Neuer",
       "Oliver Kahn",
@@ -7033,13 +6585,12 @@
       "Klaus Fischer",
       "Gerd Müller"
     ],
-    "answer": 2,
-    "topic": "rk-098"
+    "answer": 2
   },
   {
     "key": "rk-572",
     "category": "bundesliga",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué empresa es dueña del Wolfsburgo?",
     "options": [
       "Volkswagen",
@@ -7051,7 +6602,7 @@
   {
     "key": "rk-573",
     "category": "bundesliga",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué empresa farmacéutica fundó el club de Leverkusen?",
     "options": [
       "Volkswagen",
@@ -7082,8 +6633,7 @@
       "Jupp Heynckes",
       "Julian Nagelsmann"
     ],
-    "answer": 0,
-    "topic": "rk-113"
+    "answer": 0
   },
   {
     "key": "rk-576",
@@ -7160,7 +6710,7 @@
   {
     "key": "rk-582",
     "category": "bundesliga",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué japonés fue figura del Dortmund campeón 2011/12?",
     "options": [
       "Makoto Hasebe",
@@ -7220,7 +6770,7 @@
   {
     "key": "rk-587",
     "category": "bundesliga",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué club alemán ganó cinco ligas en los 70 con Heynckes y Vogts?",
     "options": [
       "Borussia Mönchengladbach",
@@ -7239,8 +6789,7 @@
       "Paris Saint-Germain",
       "Mónaco"
     ],
-    "answer": 1,
-    "topic": "rk-447"
+    "answer": 1
   },
   {
     "key": "rk-589",
@@ -7348,8 +6897,7 @@
       "Kylian Mbappé",
       "Zlatan Ibrahimović"
     ],
-    "answer": 1,
-    "topic": "rk-098"
+    "answer": 1
   },
   {
     "key": "rk-598",
@@ -7385,8 +6933,7 @@
       "Paris Saint-Germain",
       "Olympique de Marsella"
     ],
-    "answer": 1,
-    "topic": "rk-465"
+    "answer": 1
   },
   {
     "key": "rk-601",
@@ -7547,7 +7094,7 @@
   {
     "key": "rk-614",
     "category": "europa_ligas",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club holandés juega en Eindhoven?",
     "options": [
       "PSV",
@@ -7583,15 +7130,14 @@
   {
     "key": "rk-618",
     "category": "europa_ligas",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué colombiano fue el goleador del Porto campeón de la Europa League 2011?",
     "options": [
       "James Rodríguez",
       "Radamel Falcao",
       "Jackson Martínez"
     ],
-    "answer": 1,
-    "topic": "rk-152"
+    "answer": 1
   },
   {
     "key": "rk-620",
@@ -7651,8 +7197,7 @@
       "André Villas-Boas",
       "Paulo Fonseca"
     ],
-    "answer": 1,
-    "topic": "rk-152"
+    "answer": 1
   },
   {
     "key": "rk-625",
@@ -7760,8 +7305,7 @@
       "LA Galaxy",
       "Al-Hilal"
     ],
-    "answer": 0,
-    "topic": "rk-002"
+    "answer": 0
   },
   {
     "key": "rk-638",
@@ -8090,7 +7634,7 @@
   {
     "key": "rk-665",
     "category": "figuras",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué delantero sueco compró el Liverpool al Newcastle en 2025, récord británico?",
     "options": [
       "Viktor Gyökeres",
@@ -8102,7 +7646,7 @@
   {
     "key": "rk-666",
     "category": "figuras",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué figura alemana compró el Liverpool al Leverkusen en 2025?",
     "options": [
       "Jamal Musiala",
@@ -8126,7 +7670,7 @@
   {
     "key": "rk-668",
     "category": "figuras",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué delantero sueco fichó el Arsenal al Sporting Lisboa en 2025?",
     "options": [
       "Alexander Isak",
@@ -8157,8 +7701,7 @@
       "Dinamo Zagreb",
       "Inter Miami"
     ],
-    "answer": 0,
-    "topic": "rk-670"
+    "answer": 0
   },
   {
     "key": "rk-671",
@@ -8218,8 +7761,7 @@
       "Cristian Chivu",
       "Simone Inzaghi"
     ],
-    "answer": 2,
-    "topic": "rk-002"
+    "answer": 2
   },
   {
     "key": "rk-676",
@@ -8234,58 +7776,6 @@
     "answer": 0
   },
   {
-    "key": "rk-677",
-    "category": "figuras",
-    "difficulty": "medium",
-    "prompt": "¿Qué argentino dirigió a Colombia en la Copa América 2024?",
-    "options": [
-      "José Pékerman",
-      "Néstor Lorenzo",
-      "Reinaldo Rueda"
-    ],
-    "answer": 1,
-    "topic": "rk-213"
-  },
-  {
-    "key": "rk-678",
-    "category": "olimpicos",
-    "difficulty": "easy",
-    "prompt": "¿Qué selección ganó el oro olímpico de fútbol en Pekín 2008?",
-    "options": [
-      "Nigeria",
-      "Brasil",
-      "Argentina"
-    ],
-    "answer": 2,
-    "topic": "rk-1026"
-  },
-  {
-    "key": "rk-679",
-    "category": "olimpicos",
-    "difficulty": "easy",
-    "prompt": "¿Qué selección ganó el oro olímpico de fútbol en Atenas 2004?",
-    "options": [
-      "Argentina",
-      "Paraguay",
-      "Italia"
-    ],
-    "answer": 0,
-    "topic": "rk-1026"
-  },
-  {
-    "key": "rk-680",
-    "category": "olimpicos",
-    "difficulty": "easy",
-    "prompt": "¿Quién hizo el gol de Argentina en la final olímpica de Pekín 2008?",
-    "options": [
-      "Lionel Messi",
-      "Ángel Di María",
-      "Sergio Agüero"
-    ],
-    "answer": 1,
-    "topic": "rk-1026"
-  },
-  {
     "key": "rk-681",
     "category": "olimpicos",
     "difficulty": "easy",
@@ -8295,8 +7785,7 @@
       "Argentina",
       "Brasil"
     ],
-    "answer": 2,
-    "topic": "rk-681"
+    "answer": 2
   },
   {
     "key": "rk-682",
@@ -8308,21 +7797,7 @@
       "Francia",
       "Marruecos"
     ],
-    "answer": 0,
-    "topic": "rk-246"
-  },
-  {
-    "key": "rk-683",
-    "category": "olimpicos",
-    "difficulty": "medium",
-    "prompt": "¿Quién hizo el gol de Argentina en la final olímpica de Atenas 2004?",
-    "options": [
-      "Javier Saviola",
-      "Carlos Tevez",
-      "Andrés D'Alessandro"
-    ],
-    "answer": 1,
-    "topic": "rk-1026"
+    "answer": 0
   },
   {
     "key": "rk-684",
@@ -8334,8 +7809,7 @@
       "México",
       "Brasil"
     ],
-    "answer": 2,
-    "topic": "rk-681"
+    "answer": 2
   },
   {
     "key": "rk-685",
@@ -8347,8 +7821,7 @@
       "Camerún",
       "Ghana"
     ],
-    "answer": 0,
-    "topic": "rk-685"
+    "answer": 0
   },
   {
     "key": "rk-686",
@@ -8384,13 +7857,12 @@
       "Polonia",
       "Ghana"
     ],
-    "answer": 0,
-    "topic": "rk-246"
+    "answer": 0
   },
   {
     "key": "rk-689",
     "category": "olimpicos",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué selección ganó los oros olímpicos de fútbol de 1924 y 1928?",
     "options": [
       "Argentina",
@@ -8409,8 +7881,7 @@
       "Italia",
       "Argentina"
     ],
-    "answer": 2,
-    "topic": "rk-685"
+    "answer": 2
   },
   {
     "key": "rk-691",
@@ -8446,8 +7917,7 @@
       "Inglaterra",
       "Portugal"
     ],
-    "answer": 2,
-    "topic": "rk-693"
+    "answer": 2
   },
   {
     "key": "rk-694",
@@ -8471,8 +7941,7 @@
       "España",
       "Italia"
     ],
-    "answer": 1,
-    "topic": "rk-695"
+    "answer": 1
   },
   {
     "key": "rk-696",
@@ -8484,8 +7953,7 @@
       "Alemania",
       "Portugal"
     ],
-    "answer": 2,
-    "topic": "rk-695"
+    "answer": 2
   },
   {
     "key": "rk-697",
@@ -8497,21 +7965,19 @@
       "Cristiano Ronaldo",
       "Bernardo Silva"
     ],
-    "answer": 0,
-    "topic": "rk-693"
+    "answer": 0
   },
   {
     "key": "rk-698",
     "category": "confederaciones",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección ganó más veces la Copa Confederaciones?",
     "options": [
       "Francia",
       "Brasil",
       "México"
     ],
-    "answer": 1,
-    "topic": "rk-246"
+    "answer": 1
   },
   {
     "key": "rk-699",
@@ -8547,8 +8013,7 @@
       "Brasil",
       "Uruguay"
     ],
-    "answer": 1,
-    "topic": "rk-1032"
+    "answer": 1
   },
   {
     "key": "rk-702",
@@ -8563,33 +8028,9 @@
     "answer": 2
   },
   {
-    "key": "rk-703",
-    "category": "sudamericana",
-    "difficulty": "easy",
-    "prompt": "¿Qué club ganó la Copa Sudamericana 2024 ante el Cruzeiro?",
-    "options": [
-      "Racing",
-      "Lanús",
-      "Defensa y Justicia"
-    ],
-    "answer": 0
-  },
-  {
-    "key": "rk-704",
-    "category": "sudamericana",
-    "difficulty": "medium",
-    "prompt": "¿Qué club ganó la primera Copa Sudamericana, en 2002?",
-    "options": [
-      "Boca Juniors",
-      "San Lorenzo",
-      "Atlético Nacional"
-    ],
-    "answer": 1
-  },
-  {
     "key": "rk-705",
     "category": "sudamericana",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club brasileño fue declarado campeón de la Sudamericana 2016 tras la tragedia aérea?",
     "options": [
       "Internacional",
@@ -8620,8 +8061,7 @@
       "Leagues Cup",
       "Concachampions"
     ],
-    "answer": 1,
-    "topic": "rk-002"
+    "answer": 1
   },
   {
     "key": "rk-708",
@@ -8645,8 +8085,7 @@
       "Seattle Sounders",
       "DC United"
     ],
-    "answer": 0,
-    "topic": "rk-709"
+    "answer": 0
   },
   {
     "key": "rk-710",
@@ -8658,8 +8097,7 @@
       "Leicester City",
       "Manchester City"
     ],
-    "answer": 2,
-    "topic": "rk-420"
+    "answer": 2
   },
   {
     "key": "rk-711",
@@ -8791,8 +8229,7 @@
       "Mason Mount",
       "Declan Rice"
     ],
-    "answer": 2,
-    "topic": "rk-002"
+    "answer": 2
   },
   {
     "key": "rk-722",
@@ -8822,7 +8259,7 @@
     "key": "rk-724",
     "category": "premier",
     "difficulty": "easy",
-    "prompt": "¿Qué capitán histórico del Liverpool jugó allí 17 temporadas con la 8?",
+    "prompt": "¿Qué capitán histórico del Liverpool usaba la 8 y se fue del club en 2015?",
     "options": [
       "Jamie Carragher",
       "Jordan Henderson",
@@ -8872,7 +8309,7 @@
     "difficulty": "easy",
     "prompt": "¿Qué club español tiene un murciélago en el escudo?",
     "options": [
-      "Levante",
+      "Real Betis",
       "Valencia",
       "Villarreal"
     ],
@@ -8889,18 +8326,6 @@
       "Thiago Alcántara"
     ],
     "answer": 0
-  },
-  {
-    "key": "rk-730",
-    "category": "laliga",
-    "difficulty": "easy",
-    "prompt": "¿Qué arquero del Real Madrid fue el capitán de España campeona del mundo 2010?",
-    "options": [
-      "Víctor Valdés",
-      "Pepe Reina",
-      "Iker Casillas"
-    ],
-    "answer": 2
   },
   {
     "key": "rk-731",
@@ -8936,8 +8361,7 @@
       "Luka Modrić",
       "Mateo Kovačić"
     ],
-    "answer": 1,
-    "topic": "rk-670"
+    "answer": 1
   },
   {
     "key": "rk-735",
@@ -8949,8 +8373,7 @@
       "Simon Mignolet",
       "Koen Casteels"
     ],
-    "answer": 0,
-    "topic": "rk-009"
+    "answer": 0
   },
   {
     "key": "rk-736",
@@ -8974,8 +8397,7 @@
       "San Sebastián",
       "Vitoria"
     ],
-    "answer": 1,
-    "topic": "rk-480"
+    "answer": 1
   },
   {
     "key": "rk-738",
@@ -9023,21 +8445,7 @@
       "Ángel Correa",
       "Nahuel Molina"
     ],
-    "answer": 0,
-    "topic": "rk-741"
-  },
-  {
-    "key": "rk-742",
-    "category": "laliga",
-    "difficulty": "easy",
-    "prompt": "¿A qué club se fue Rodrigo De Paul desde el Atlético en 2025?",
-    "options": [
-      "River Plate",
-      "Boca Juniors",
-      "Inter Miami"
-    ],
-    "answer": 2,
-    "topic": "rk-741"
+    "answer": 0
   },
   {
     "key": "rk-744",
@@ -9217,8 +8625,7 @@
       "Mario Gómez",
       "Miroslav Klose"
     ],
-    "answer": 0,
-    "topic": "rk-762"
+    "answer": 0
   },
   {
     "key": "rk-763",
@@ -9230,32 +8637,19 @@
       "Inter Miami",
       "Vancouver Whitecaps"
     ],
-    "answer": 2,
-    "topic": "rk-762"
+    "answer": 2
   },
   {
     "key": "rk-764",
     "category": "bundesliga",
     "difficulty": "easy",
-    "prompt": "¿Qué joven alemán es figura del Bayern y usa la 10 desde 2024?",
+    "prompt": "¿Qué joven alemán del Bayern heredó la 10 de Leroy Sané?",
     "options": [
       "Florian Wirtz",
       "Jamal Musiala",
-      "Leroy Sané"
+      "Kai Havertz"
     ],
     "answer": 1
-  },
-  {
-    "key": "rk-765",
-    "category": "bundesliga",
-    "difficulty": "easy",
-    "prompt": "¿Qué DT llevó a Alemania al título mundial de 2014?",
-    "options": [
-      "Joachim Löw",
-      "Jupp Heynckes",
-      "Hansi Flick"
-    ],
-    "answer": 0
   },
   {
     "key": "rk-767",
@@ -9339,8 +8733,7 @@
       "Porto",
       "Braga"
     ],
-    "answer": 1,
-    "topic": "rk-773"
+    "answer": 1
   },
   {
     "key": "rk-774",
@@ -9352,8 +8745,7 @@
       "Porto",
       "Benfica"
     ],
-    "answer": 0,
-    "topic": "rk-773"
+    "answer": 0
   },
   {
     "key": "rk-775",
@@ -9416,19 +8808,6 @@
     "answer": 1
   },
   {
-    "key": "rk-780",
-    "category": "champions",
-    "difficulty": "easy",
-    "prompt": "¿Qué arquero del Real Madrid atajó en la final de la Champions 2024?",
-    "options": [
-      "Thibaut Courtois",
-      "Andriy Lunin",
-      "Keylor Navas"
-    ],
-    "answer": 0,
-    "topic": "rk-009"
-  },
-  {
     "key": "rk-781",
     "category": "champions",
     "difficulty": "easy",
@@ -9450,47 +8829,7 @@
       "Argentina",
       "Uruguay"
     ],
-    "answer": 1,
-    "topic": "rk-213"
-  },
-  {
-    "key": "rk-783",
-    "category": "copa_america",
-    "difficulty": "easy",
-    "prompt": "¿Quién hizo el gol de Argentina en la final de la Copa América 2024?",
-    "options": [
-      "Lautaro Martínez",
-      "Lionel Messi",
-      "Julián Álvarez"
-    ],
-    "answer": 0,
-    "topic": "rk-213"
-  },
-  {
-    "key": "rk-784",
-    "category": "copa_america",
-    "difficulty": "easy",
-    "prompt": "¿En qué país se jugó la Copa América 2024?",
-    "options": [
-      "Brasil",
-      "México",
-      "Estados Unidos"
-    ],
-    "answer": 2,
-    "topic": "rk-211"
-  },
-  {
-    "key": "rk-785",
-    "category": "copa_america",
-    "difficulty": "easy",
-    "prompt": "¿Quién hizo el gol de Argentina en la final de la Copa América 2021 en el Maracaná?",
-    "options": [
-      "Lionel Messi",
-      "Ángel Di María",
-      "Lautaro Martínez"
-    ],
-    "answer": 1,
-    "topic": "rk-1026"
+    "answer": 1
   },
   {
     "key": "rk-786",
@@ -9502,34 +8841,7 @@
       "Argentina",
       "Colombia"
     ],
-    "answer": 0,
-    "topic": "rk-207"
-  },
-  {
-    "key": "rk-787",
-    "category": "copa_america",
-    "difficulty": "easy",
-    "prompt": "¿Contra qué selección perdió Argentina las finales de la Copa América 2015 y 2016?",
-    "options": [
-      "Brasil",
-      "Colombia",
-      "Chile"
-    ],
-    "answer": 2,
-    "topic": "rk-207"
-  },
-  {
-    "key": "rk-790",
-    "category": "eurocopa",
-    "difficulty": "easy",
-    "prompt": "¿Qué selección ganó la Eurocopa 1992 sin haberse clasificado originalmente?",
-    "options": [
-      "Suecia",
-      "Países Bajos",
-      "Dinamarca"
-    ],
-    "answer": 2,
-    "topic": "rk-1029"
+    "answer": 0
   },
   {
     "key": "rk-792",
@@ -9541,8 +8853,7 @@
       "Alemania",
       "Francia"
     ],
-    "answer": 0,
-    "topic": "rk-246"
+    "answer": 0
   },
   {
     "key": "rk-793",
@@ -9581,31 +8892,6 @@
     "answer": 1
   },
   {
-    "key": "rk-798",
-    "category": "mundial_clubes",
-    "difficulty": "easy",
-    "prompt": "¿Qué clubes argentinos jugaron el Mundial de Clubes 2025?",
-    "options": [
-      "River y Boca",
-      "River y Racing",
-      "Boca y Estudiantes"
-    ],
-    "answer": 0
-  },
-  {
-    "key": "rk-799",
-    "category": "sudamerica",
-    "difficulty": "easy",
-    "prompt": "¿Qué club tiene más Copas Libertadores?",
-    "options": [
-      "Boca Juniors",
-      "Peñarol",
-      "Independiente"
-    ],
-    "answer": 2,
-    "topic": "rk-232"
-  },
-  {
     "key": "rk-800",
     "category": "sudamerica",
     "difficulty": "easy",
@@ -9614,44 +8900,6 @@
       "Palmeiras",
       "Flamengo",
       "Grêmio"
-    ],
-    "answer": 1,
-    "topic": "rk-026"
-  },
-  {
-    "key": "rk-804",
-    "category": "sudamerica",
-    "difficulty": "easy",
-    "prompt": "¿Dónde se jugó la final de la Libertadores 2018 entre River y Boca?",
-    "options": [
-      "Madrid",
-      "Asunción",
-      "Miami"
-    ],
-    "answer": 0
-  },
-  {
-    "key": "rk-805",
-    "category": "sudamerica",
-    "difficulty": "easy",
-    "prompt": "¿Qué club colombiano ganó la Libertadores 1989 con Higuita en el arco?",
-    "options": [
-      "América de Cali",
-      "Millonarios",
-      "Atlético Nacional"
-    ],
-    "answer": 2,
-    "topic": "rk-312"
-  },
-  {
-    "key": "rk-806",
-    "category": "sudamerica",
-    "difficulty": "easy",
-    "prompt": "¿Qué arquero colombiano hizo famosa la atajada del escorpión?",
-    "options": [
-      "David Ospina",
-      "René Higuita",
-      "Óscar Córdoba"
     ],
     "answer": 1
   },
@@ -9665,8 +8913,7 @@
       "Javier Mascherano",
       "Gabriel Milito"
     ],
-    "answer": 0,
-    "topic": "rk-100"
+    "answer": 0
   },
   {
     "key": "rk-808",
@@ -9714,18 +8961,17 @@
       "Aaron Ramsey",
       "Gareth Bale"
     ],
-    "answer": 2,
-    "topic": "rk-029"
+    "answer": 2
   },
   {
     "key": "rk-812",
     "category": "figuras",
     "difficulty": "easy",
-    "prompt": "¿Qué lateral brasileño ganó cinco Champions con el Real Madrid y usaba la 12?",
+    "prompt": "¿Qué lateral brasileño ganó cinco Champions con el Real Madrid?",
     "options": [
-      "Casemiro",
+      "Roberto Carlos",
       "Marcelo",
-      "Vinícius Júnior"
+      "Danilo"
     ],
     "answer": 1
   },
@@ -9733,7 +8979,7 @@
     "key": "rk-813",
     "category": "figuras",
     "difficulty": "easy",
-    "prompt": "¿Qué alemán volante ganó cinco Champions con el Real Madrid?",
+    "prompt": "¿Qué volante alemán ganó cinco Champions con el Real Madrid?",
     "options": [
       "Toni Kroos",
       "Mesut Özil",
@@ -9763,8 +9009,7 @@
       "Virgil van Dijk",
       "Stefan de Vrij"
     ],
-    "answer": 1,
-    "topic": "rk-026"
+    "answer": 1
   },
   {
     "key": "rk-816",
@@ -9803,55 +9048,6 @@
     "answer": 1
   },
   {
-    "key": "rk-820",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿Qué brasileño del Barcelona y el PSG fue récord de venta en 2017?",
-    "options": [
-      "Philippe Coutinho",
-      "Dani Alves",
-      "Neymar"
-    ],
-    "answer": 2,
-    "topic": "rk-120"
-  },
-  {
-    "key": "rk-821",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿Qué país representa Erling Haaland?",
-    "options": [
-      "Suecia",
-      "Noruega",
-      "Dinamarca"
-    ],
-    "answer": 1
-  },
-  {
-    "key": "rk-822",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿Qué país representa Luka Modrić?",
-    "options": [
-      "Croacia",
-      "Serbia",
-      "Eslovenia"
-    ],
-    "answer": 0
-  },
-  {
-    "key": "rk-823",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿Qué país representa Kevin De Bruyne?",
-    "options": [
-      "Países Bajos",
-      "Alemania",
-      "Bélgica"
-    ],
-    "answer": 2
-  },
-  {
     "key": "rk-824",
     "category": "figuras",
     "difficulty": "easy",
@@ -9862,30 +9058,6 @@
       "Ucrania"
     ],
     "answer": 1
-  },
-  {
-    "key": "rk-825",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿Qué país representa Virgil van Dijk?",
-    "options": [
-      "Países Bajos",
-      "Bélgica",
-      "Surinam"
-    ],
-    "answer": 0
-  },
-  {
-    "key": "rk-826",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿Qué país representa Robert Lewandowski?",
-    "options": [
-      "República Checa",
-      "Alemania",
-      "Polonia"
-    ],
-    "answer": 2
   },
   {
     "key": "rk-827",
@@ -9962,7 +9134,7 @@
   {
     "key": "rk-834",
     "category": "premier",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Quién fue el goleador de la Premier 2023/24?",
     "options": [
       "Erling Haaland",
@@ -9970,19 +9142,6 @@
       "Ollie Watkins"
     ],
     "answer": 0
-  },
-  {
-    "key": "rk-835",
-    "category": "premier",
-    "difficulty": "hard",
-    "prompt": "¿Qué club londinense fue campeón de la Conference League 2025?",
-    "options": [
-      "West Ham",
-      "Crystal Palace",
-      "Chelsea"
-    ],
-    "answer": 2,
-    "topic": "rk-158"
   },
   {
     "key": "rk-837",
@@ -10023,7 +9182,7 @@
   {
     "key": "rk-841",
     "category": "laliga",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué delantero camerunés ganó dos Champions con el Barcelona?",
     "options": [
       "Roger Milla",
@@ -10066,8 +9225,7 @@
       "Inter",
       "Juventus"
     ],
-    "answer": 2,
-    "topic": "rk-071"
+    "answer": 2
   },
   {
     "key": "rk-845",
@@ -10084,7 +9242,7 @@
   {
     "key": "rk-846",
     "category": "bundesliga",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué club ganó la DFB-Pokal 2024 siendo campeón invicto?",
     "options": [
       "Bayer Leverkusen",
@@ -10097,7 +9255,7 @@
     "key": "rk-847",
     "category": "bundesliga",
     "difficulty": "hard",
-    "prompt": "¿Qué club ganó la Bundesliga 2001/02 con Matthias Sammer?",
+    "prompt": "¿Qué club ganó la Bundesliga 2001/02, dirigido por Matthias Sammer?",
     "options": [
       "Bayer Leverkusen",
       "Bayern Múnich",
@@ -10163,8 +9321,7 @@
       "Benfica",
       "Sporting Lisboa"
     ],
-    "answer": 0,
-    "topic": "rk-061"
+    "answer": 0
   },
   {
     "key": "rk-856",
@@ -10176,8 +9333,7 @@
       "Porto",
       "Sporting Lisboa"
     ],
-    "answer": 2,
-    "topic": "rk-856"
+    "answer": 2
   },
   {
     "key": "rk-857",
@@ -10189,8 +9345,7 @@
       "PSV",
       "Feyenoord"
     ],
-    "answer": 1,
-    "topic": "rk-447"
+    "answer": 1
   },
   {
     "key": "rk-858",
@@ -10202,8 +9357,7 @@
       "PSV",
       "Ajax"
     ],
-    "answer": 0,
-    "topic": "rk-858"
+    "answer": 0
   },
   {
     "key": "rk-859",
@@ -10220,7 +9374,7 @@
   {
     "key": "rk-860",
     "category": "europa_ligas",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué club portugués ganó la Copa UEFA 2003 con Mourinho?",
     "options": [
       "Benfica",
@@ -10239,26 +9393,24 @@
       "Milan",
       "Juventus"
     ],
-    "answer": 0,
-    "topic": "rk-073"
+    "answer": 0
   },
   {
     "key": "rk-862",
     "category": "figuras",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué argentino jugó en el Inter campeón del triplete 2010 y le dicen «el Cuchu»?",
     "options": [
       "Walter Samuel",
       "Diego Milito",
       "Esteban Cambiasso"
     ],
-    "answer": 2,
-    "topic": "rk-050"
+    "answer": 2
   },
   {
     "key": "rk-863",
     "category": "figuras",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué argentino del Inter le decían «el Príncipe»?",
     "options": [
       "Javier Zanetti",
@@ -10271,7 +9423,7 @@
     "key": "rk-864",
     "category": "figuras",
     "difficulty": "hard",
-    "prompt": "¿Qué argentino jugó en el Manchester United de Ferguson y ganó la Premier 2007?",
+    "prompt": "¿Qué argentino ganó la Premier 2006/07 con el Manchester United de Ferguson?",
     "options": [
       "Gabriel Heinze",
       "Juan Sebastián Verón",
@@ -10290,18 +9442,6 @@
       "Mauricio Pochettino"
     ],
     "answer": 2
-  },
-  {
-    "key": "rk-867",
-    "category": "figuras",
-    "difficulty": "hard",
-    "prompt": "¿Qué arquero ruso es el único que ganó el Balón de Oro?",
-    "options": [
-      "Lev Yashin",
-      "Rinat Dasáev",
-      "Igor Akinféyev"
-    ],
-    "answer": 0
   },
   {
     "key": "rk-868",
@@ -10330,41 +9470,26 @@
   {
     "key": "rk-873",
     "category": "eurocopa",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué selección ganó la Eurocopa 1984 con nueve goles de Platini?",
     "options": [
       "Francia",
       "España",
       "Portugal"
     ],
-    "answer": 0,
-    "topic": "rk-1029"
+    "answer": 0
   },
   {
     "key": "rk-874",
     "category": "eurocopa",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué selección ganó la Eurocopa 1988 con un golazo de Van Basten en la final?",
     "options": [
       "Unión Soviética",
       "Alemania Federal",
       "Países Bajos"
     ],
-    "answer": 2,
-    "topic": "rk-293"
-  },
-  {
-    "key": "rk-876",
-    "category": "champions",
-    "difficulty": "hard",
-    "prompt": "¿Qué club perdió las finales de la Champions 2016 y 2014 ante el Real Madrid?",
-    "options": [
-      "Atlético de Madrid",
-      "Juventus",
-      "Liverpool"
-    ],
-    "answer": 0,
-    "topic": "rk-029"
+    "answer": 2
   },
   {
     "key": "rk-878",
@@ -10489,7 +9614,7 @@
   {
     "key": "rk-888",
     "category": "laliga",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué club ganó la primera Copa del Rey, en 1903?",
     "options": [
       "Athletic Club",
@@ -10501,7 +9626,7 @@
   {
     "key": "rk-889",
     "category": "laliga",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué húngaro fue figura del Barcelona en los 50 y tiene estatua en el club?",
     "options": [
       "Ferenc Puskás",
@@ -10513,7 +9638,7 @@
   {
     "key": "rk-890",
     "category": "laliga",
-    "difficulty": "very_hard",
+    "difficulty": "medium",
     "prompt": "¿Qué húngaro ganó tres Copas de Europa con el Real Madrid?",
     "options": [
       "László Kubala",
@@ -10525,7 +9650,7 @@
   {
     "key": "rk-891",
     "category": "laliga",
-    "difficulty": "very_hard",
+    "difficulty": "medium",
     "prompt": "¿Qué brasileño jugó en el Barcelona, Inter y PSV, y fue Balón de Oro 1997?",
     "options": [
       "Ronaldo Nazário",
@@ -10753,15 +9878,14 @@
   {
     "key": "rk-910",
     "category": "europa_ligas",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué club yugoslavo ganó la Copa Intercontinental 1991?",
     "options": [
       "Partizán",
       "Hajduk Split",
       "Estrella Roja"
     ],
-    "answer": 2,
-    "topic": "rk-087"
+    "answer": 2
   },
   {
     "key": "rk-911",
@@ -10785,21 +9909,19 @@
       "Ajax",
       "PSV"
     ],
-    "answer": 0,
-    "topic": "rk-858"
+    "answer": 0
   },
   {
     "key": "rk-913",
     "category": "europa_ligas",
-    "difficulty": "very_hard",
+    "difficulty": "medium",
     "prompt": "¿Qué club ucraniano ganó la Recopa 1975 y 1986?",
     "options": [
       "Shakhtar Donetsk",
       "Dnipro",
       "Dinamo Kiev"
     ],
-    "answer": 2,
-    "topic": "rk-913"
+    "answer": 2
   },
   {
     "key": "rk-914",
@@ -10811,13 +9933,12 @@
       "Oleh Blokhin",
       "Andriy Shevchenko"
     ],
-    "answer": 1,
-    "topic": "rk-913"
+    "answer": 1
   },
   {
     "key": "rk-919",
     "category": "copa_america",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué selección ganó la primera Copa América (Sudamericano), en 1916?",
     "options": [
       "Argentina",
@@ -10829,77 +9950,12 @@
   {
     "key": "rk-921",
     "category": "eurocopa",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Quién hizo el gol de oro de Alemania en la final de la Eurocopa 1996?",
     "options": [
       "Oliver Bierhoff",
       "Jürgen Klinsmann",
       "Matthias Sammer"
-    ],
-    "answer": 0,
-    "topic": "rk-1029"
-  },
-  {
-    "key": "rk-925",
-    "category": "mundial_clubes",
-    "difficulty": "very_hard",
-    "prompt": "¿Qué club brasileño ganó el Mundial de Clubes 2012 ante el Chelsea?",
-    "options": [
-      "Santos",
-      "Internacional",
-      "Corinthians"
-    ],
-    "answer": 2,
-    "topic": "rk-002"
-  },
-  {
-    "key": "rk-926",
-    "category": "mundial_clubes",
-    "difficulty": "very_hard",
-    "prompt": "¿Qué club brasileño ganó el Mundial de Clubes 2006 ante el Barcelona?",
-    "options": [
-      "São Paulo",
-      "Internacional",
-      "Corinthians"
-    ],
-    "answer": 1,
-    "topic": "rk-059"
-  },
-  {
-    "key": "rk-927",
-    "category": "mundial_clubes",
-    "difficulty": "very_hard",
-    "prompt": "¿Qué club brasileño ganó el Mundial de Clubes 2005 ante el Liverpool?",
-    "options": [
-      "São Paulo",
-      "Internacional",
-      "Corinthians"
-    ],
-    "answer": 0,
-    "topic": "rk-026"
-  },
-  {
-    "key": "rk-928",
-    "category": "sudamerica",
-    "difficulty": "very_hard",
-    "prompt": "¿Qué club ganó la primera Copa Libertadores, en 1960?",
-    "options": [
-      "Olimpia",
-      "Independiente",
-      "Peñarol"
-    ],
-    "answer": 2,
-    "topic": "rk-076"
-  },
-  {
-    "key": "rk-930",
-    "category": "sudamerica",
-    "difficulty": "very_hard",
-    "prompt": "¿Qué club peruano ganó la Sudamericana 2003?",
-    "options": [
-      "Cienciano",
-      "Universitario",
-      "Sporting Cristal"
     ],
     "answer": 0
   },
@@ -10913,8 +9969,7 @@
       "Grêmio",
       "Independiente"
     ],
-    "answer": 1,
-    "topic": "rk-325"
+    "answer": 1
   },
   {
     "key": "rk-933",
@@ -11034,8 +10089,7 @@
       "Flamengo",
       "Botafogo"
     ],
-    "answer": 2,
-    "topic": "rk-299"
+    "answer": 2
   },
   {
     "key": "rk-943",
@@ -11059,8 +10113,7 @@
       "Flamengo",
       "Santos"
     ],
-    "answer": 0,
-    "topic": "rk-709"
+    "answer": 0
   },
   {
     "key": "rk-945",
@@ -11089,7 +10142,7 @@
   {
     "key": "rk-947",
     "category": "brasil",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué club histórico brasileño descendió por primera vez en 2023?",
     "options": [
       "Santos",
@@ -11168,8 +10221,7 @@
       "West Ham",
       "Crystal Palace"
     ],
-    "answer": 0,
-    "topic": "rk-420"
+    "answer": 0
   },
   {
     "key": "rk-954",
@@ -11186,7 +10238,7 @@
   {
     "key": "rk-955",
     "category": "premier",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club ganó la Premier 2021/22 dándole vuelta un 0-2 al Aston Villa en la última fecha?",
     "options": [
       "Liverpool",
@@ -11222,7 +10274,7 @@
   {
     "key": "rk-958",
     "category": "premier",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club pagó 100 millones de libras por Jack Grealish en 2021?",
     "options": [
       "Chelsea",
@@ -11234,7 +10286,7 @@
   {
     "key": "rk-959",
     "category": "premier",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué ecuatoriano compró el Chelsea al Brighton en 2023?",
     "options": [
       "Moisés Caicedo",
@@ -11253,14 +10305,13 @@
       "Norwich",
       "Brighton"
     ],
-    "answer": 2,
-    "topic": "rk-420"
+    "answer": 2
   },
   {
     "key": "rk-961",
     "category": "premier",
-    "difficulty": "hard",
-    "prompt": "¿Qué club ganó la Copa de la Liga 2024 con un gol de Van Dijk en el alargue?",
+    "difficulty": "medium",
+    "prompt": "¿Qué club ganó la Copa de la Liga inglesa 2024 con un gol en el alargue de la final?",
     "options": [
       "Chelsea",
       "Liverpool",
@@ -11338,8 +10389,7 @@
       "Ivan Rakitić",
       "Mateo Kovačić"
     ],
-    "answer": 1,
-    "topic": "rk-038"
+    "answer": 1
   },
   {
     "key": "rk-968",
@@ -11387,8 +10437,7 @@
       "Atlético de Madrid",
       "Athletic Bilbao"
     ],
-    "answer": 0,
-    "topic": "rk-483"
+    "answer": 0
   },
   {
     "key": "rk-972",
@@ -11400,13 +10449,12 @@
       "Real Madrid",
       "Barcelona"
     ],
-    "answer": 2,
-    "topic": "rk-121"
+    "answer": 2
   },
   {
     "key": "rk-973",
     "category": "laliga",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club ganó LaLiga 2019/20, la de la pandemia?",
     "options": [
       "Barcelona",
@@ -11485,8 +10533,7 @@
       "Juventus",
       "Lazio"
     ],
-    "answer": 1,
-    "topic": "rk-141"
+    "answer": 1
   },
   {
     "key": "rk-980",
@@ -11534,8 +10581,7 @@
       "Juventus",
       "Lazio"
     ],
-    "answer": 0,
-    "topic": "rk-002"
+    "answer": 0
   },
   {
     "key": "rk-984",
@@ -11564,7 +10610,7 @@
   {
     "key": "rk-986",
     "category": "bundesliga",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué colombiano jugó cedido en el Bayern entre 2017 y 2019?",
     "options": [
       "James Rodríguez",
@@ -11576,7 +10622,7 @@
   {
     "key": "rk-987",
     "category": "bundesliga",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué peruano fue goleador del Werder Bremen y del Bayern?",
     "options": [
       "Paolo Guerrero",
@@ -11600,7 +10646,7 @@
   {
     "key": "rk-989",
     "category": "ligue1",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué brasileño del Lyon fue un maestro de los tiros libres en los 2000?",
     "options": [
       "Juninho Pernambucano",
@@ -11612,7 +10658,7 @@
   {
     "key": "rk-990",
     "category": "ligue1",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿En qué club francés empezó Ronaldinho su carrera en Europa?",
     "options": [
       "Mónaco",
@@ -11624,7 +10670,7 @@
   {
     "key": "rk-991",
     "category": "ligue1",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué club ganó la Copa de Francia 2025 goleando 3-0 al Reims?",
     "options": [
       "Marsella",
@@ -11636,15 +10682,14 @@
   {
     "key": "rk-992",
     "category": "europa_ligas",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club ganó la liga escocesa 2024/25?",
     "options": [
       "Celtic",
       "Rangers",
       "Aberdeen"
     ],
-    "answer": 0,
-    "topic": "rk-856"
+    "answer": 0
   },
   {
     "key": "rk-993",
@@ -11656,8 +10701,7 @@
       "Beşiktaş",
       "Galatasaray"
     ],
-    "answer": 2,
-    "topic": "rk-856"
+    "answer": 2
   },
   {
     "key": "rk-994",
@@ -11669,8 +10713,7 @@
       "PSV",
       "Ajax"
     ],
-    "answer": 1,
-    "topic": "rk-459"
+    "answer": 1
   },
   {
     "key": "rk-995",
@@ -11682,8 +10725,7 @@
       "Benfica",
       "Porto"
     ],
-    "answer": 0,
-    "topic": "rk-856"
+    "answer": 0
   },
   {
     "key": "rk-996",
@@ -11695,8 +10737,7 @@
       "Sérgio Conceição",
       "Rúben Amorim"
     ],
-    "answer": 2,
-    "topic": "rk-856"
+    "answer": 2
   },
   {
     "key": "rk-997",
@@ -11711,91 +10752,6 @@
     "answer": 1
   },
   {
-    "key": "rk-998",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿En qué club argentino debutó Julián Álvarez?",
-    "options": [
-      "River Plate",
-      "Belgrano",
-      "Talleres"
-    ],
-    "answer": 0
-  },
-  {
-    "key": "rk-999",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿En qué club argentino debutó Enzo Fernández?",
-    "options": [
-      "Defensa y Justicia",
-      "Boca Juniors",
-      "River Plate"
-    ],
-    "answer": 2
-  },
-  {
-    "key": "rk-1000",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿En qué club argentino debutó Lautaro Martínez?",
-    "options": [
-      "Arsenal de Sarandí",
-      "Racing",
-      "Independiente"
-    ],
-    "answer": 1,
-    "topic": "rk-1000"
-  },
-  {
-    "key": "rk-1001",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿En qué club argentino debutó Alexis Mac Allister?",
-    "options": [
-      "Argentinos Juniors",
-      "Boca Juniors",
-      "Huracán"
-    ],
-    "answer": 0
-  },
-  {
-    "key": "rk-1002",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿En qué club argentino debutó Ángel Di María?",
-    "options": [
-      "Newell's",
-      "River Plate",
-      "Rosario Central"
-    ],
-    "answer": 2
-  },
-  {
-    "key": "rk-1003",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿En qué club argentino debutó Sergio Agüero?",
-    "options": [
-      "Racing",
-      "Independiente",
-      "River Plate"
-    ],
-    "answer": 1
-  },
-  {
-    "key": "rk-1004",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿En qué club argentino debutó Gonzalo Higuaín?",
-    "options": [
-      "River Plate",
-      "Boca Juniors",
-      "Estudiantes"
-    ],
-    "answer": 0
-  },
-  {
     "key": "rk-1005",
     "category": "figuras",
     "difficulty": "easy",
@@ -11806,126 +10762,6 @@
       "Boca Juniors"
     ],
     "answer": 2
-  },
-  {
-    "key": "rk-1006",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿En qué club argentino debutó Rodrigo De Paul?",
-    "options": [
-      "Independiente",
-      "Racing",
-      "Vélez"
-    ],
-    "answer": 1
-  },
-  {
-    "key": "rk-1007",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿En qué club argentino debutó el Cuti Romero?",
-    "options": [
-      "Belgrano",
-      "Talleres",
-      "Instituto"
-    ],
-    "answer": 0
-  },
-  {
-    "key": "rk-1008",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿En qué club argentino debutó Nicolás Otamendi?",
-    "options": [
-      "Racing",
-      "San Lorenzo",
-      "Vélez"
-    ],
-    "answer": 2
-  },
-  {
-    "key": "rk-1009",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿En qué club argentino debutó Javier Mascherano?",
-    "options": [
-      "Boca Juniors",
-      "River Plate",
-      "San Lorenzo"
-    ],
-    "answer": 1
-  },
-  {
-    "key": "rk-1010",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿En qué club argentino debutó Gabriel Batistuta?",
-    "options": [
-      "Newell's",
-      "River Plate",
-      "Boca Juniors"
-    ],
-    "answer": 0
-  },
-  {
-    "key": "rk-1011",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿Qué país representa Mohamed Salah?",
-    "options": [
-      "Marruecos",
-      "Argelia",
-      "Egipto"
-    ],
-    "answer": 2
-  },
-  {
-    "key": "rk-1012",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿Qué país representa Son Heung-min?",
-    "options": [
-      "Japón",
-      "Corea del Sur",
-      "China"
-    ],
-    "answer": 1
-  },
-  {
-    "key": "rk-1013",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿Qué país representa Christian Pulisic?",
-    "options": [
-      "Estados Unidos",
-      "Croacia",
-      "Canadá"
-    ],
-    "answer": 0
-  },
-  {
-    "key": "rk-1014",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿Qué país representa Alphonso Davies?",
-    "options": [
-      "Estados Unidos",
-      "Ghana",
-      "Canadá"
-    ],
-    "answer": 2
-  },
-  {
-    "key": "rk-1015",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿Qué país representa Luis Díaz?",
-    "options": [
-      "Venezuela",
-      "Colombia",
-      "Ecuador"
-    ],
-    "answer": 1
   },
   {
     "key": "rk-1016",
@@ -11976,31 +10812,6 @@
     "answer": 0
   },
   {
-    "key": "rk-1020",
-    "category": "figuras",
-    "difficulty": "medium",
-    "prompt": "¿En qué club argentino debutó Lisandro Martínez?",
-    "options": [
-      "Defensa y Justicia",
-      "Rosario Central",
-      "Newell's"
-    ],
-    "answer": 2,
-    "topic": "rk-1000"
-  },
-  {
-    "key": "rk-1021",
-    "category": "figuras",
-    "difficulty": "medium",
-    "prompt": "¿En qué club argentino debutó Diego Simeone?",
-    "options": [
-      "Racing",
-      "Vélez",
-      "Estudiantes"
-    ],
-    "answer": 1
-  },
-  {
     "key": "rk-1022",
     "category": "figuras",
     "difficulty": "medium",
@@ -12025,56 +10836,6 @@
     "answer": 2
   },
   {
-    "key": "rk-1024",
-    "category": "figuras",
-    "difficulty": "hard",
-    "prompt": "¿En qué club debutó Javier Zanetti antes de pasar a Banfield?",
-    "options": [
-      "Independiente",
-      "Talleres de Remedios de Escalada",
-      "Lanús"
-    ],
-    "answer": 1
-  },
-  {
-    "key": "rk-1025",
-    "category": "olimpicos",
-    "difficulty": "hard",
-    "prompt": "¿Qué argentino fue el goleador de los Juegos de Atenas 2004 con 8 goles?",
-    "options": [
-      "Carlos Tevez",
-      "Javier Saviola",
-      "Mauro Rosales"
-    ],
-    "answer": 0
-  },
-  {
-    "key": "rk-1026",
-    "category": "olimpicos",
-    "difficulty": "hard",
-    "prompt": "¿Qué DT llevó a Argentina al oro olímpico de Atenas 2004?",
-    "options": [
-      "José Pékerman",
-      "Sergio Batista",
-      "Marcelo Bielsa"
-    ],
-    "answer": 2,
-    "topic": "rk-1026"
-  },
-  {
-    "key": "rk-1027",
-    "category": "olimpicos",
-    "difficulty": "hard",
-    "prompt": "¿Qué DT llevó a Argentina al oro olímpico de Pekín 2008?",
-    "options": [
-      "Alfio Basile",
-      "Sergio Batista",
-      "Diego Maradona"
-    ],
-    "answer": 1,
-    "topic": "rk-1026"
-  },
-  {
     "key": "rk-1028",
     "category": "olimpicos",
     "difficulty": "very_hard",
@@ -12096,8 +10857,7 @@
       "Yugoslavia",
       "Francia"
     ],
-    "answer": 2,
-    "topic": "rk-1029"
+    "answer": 2
   },
   {
     "key": "rk-1030",
@@ -12124,34 +10884,9 @@
     "answer": 0
   },
   {
-    "key": "rk-1032",
-    "category": "confederaciones",
-    "difficulty": "hard",
-    "prompt": "¿Qué selección le ganó 4-1 a Argentina la final de la Confederaciones 2005?",
-    "options": [
-      "Alemania",
-      "México",
-      "Brasil"
-    ],
-    "answer": 2,
-    "topic": "rk-1032"
-  },
-  {
-    "key": "rk-1033",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿En qué club argentino debutó Leandro Paredes?",
-    "options": [
-      "Boca Juniors",
-      "River Plate",
-      "Argentinos Juniors"
-    ],
-    "answer": 0
-  },
-  {
     "key": "rk-1034",
     "category": "figuras",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "prompt": "¿En qué club argentino debutó Nahuel Molina?",
     "options": [
       "Defensa y Justicia",
@@ -12161,65 +10896,16 @@
     "answer": 1
   },
   {
-    "key": "rk-1035",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿En qué club argentino debutó Exequiel Palacios?",
-    "options": [
-      "Boca Juniors",
-      "Racing",
-      "River Plate"
-    ],
-    "answer": 2
-  },
-  {
-    "key": "rk-1036",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿En qué club argentino debutó Giovani Lo Celso?",
-    "options": [
-      "Rosario Central",
-      "Newell's",
-      "Talleres"
-    ],
-    "answer": 0
-  },
-  {
-    "key": "rk-1037",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿En qué club argentino debutó Germán Pezzella?",
-    "options": [
-      "Estudiantes",
-      "River Plate",
-      "Newell's"
-    ],
-    "answer": 1
-  },
-  {
-    "key": "rk-1038",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿En qué club argentino debutó Juan Foyth?",
-    "options": [
-      "Gimnasia",
-      "Lanús",
-      "Estudiantes"
-    ],
-    "answer": 2
-  },
-  {
     "key": "rk-1039",
     "category": "laliga",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué club ganó LaLiga 2016/17 con Zidane como DT?",
     "options": [
       "Real Madrid",
       "Barcelona",
       "Atlético de Madrid"
     ],
-    "answer": 0,
-    "topic": "rk-029"
+    "answer": 0
   },
   {
     "key": "rk-1040",
@@ -12231,8 +10917,7 @@
       "Barcelona",
       "Atlético de Madrid"
     ],
-    "answer": 1,
-    "topic": "rk-038"
+    "answer": 1
   },
   {
     "key": "rk-1041",
@@ -12261,15 +10946,14 @@
   {
     "key": "rk-1043",
     "category": "premier",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué club ganó la FA Cup 2023 ante el Manchester United?",
     "options": [
       "Chelsea",
       "Manchester City",
       "Liverpool"
     ],
-    "answer": 1,
-    "topic": "rk-002"
+    "answer": 1
   },
   {
     "key": "rk-1044",
@@ -12293,8 +10977,7 @@
       "Manchester United",
       "Arsenal"
     ],
-    "answer": 0,
-    "topic": "rk-002"
+    "answer": 0
   },
   {
     "key": "rk-1046",
@@ -12306,8 +10989,7 @@
       "Juventus",
       "Atalanta"
     ],
-    "answer": 1,
-    "topic": "rk-002"
+    "answer": 1
   },
   {
     "key": "rk-1047",
@@ -12320,17 +11002,5 @@
       "Lille"
     ],
     "answer": 2
-  },
-  {
-    "key": "rk-1048",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿En qué club argentino debutó Marcos Acuña?",
-    "options": [
-      "Ferro Carril Oeste",
-      "Racing",
-      "Huracán"
-    ],
-    "answer": 0
   }
 ]
