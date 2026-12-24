@@ -67,7 +67,9 @@ describe("huecos entre penales y entre partidos (medidos)", () => {
         if (mode === "arg") await enableArgMode(c);
         const { tournamentId } = await startRealTournament(c, 1, mode);
         const g = await driveMeasuring(c, tournamentId);
-        expect(g.inMatch.length).toBeGreaterThan(10);
+        // Una tanda no se define antes de la 3ª ronda → 2 huecos por partido como mínimo. Un número fijo falla solo:
+        // eliminado en grupos con tandas cortas da 10 (2 de 80 torneos medidos el 24/12).
+        expect(g.inMatch.length).toBeGreaterThanOrEqual(2 * g.afterMatches.length);
         expect(new Set(g.inMatch)).toEqual(new Set([TIMING.betweenPenalsS]));
         expect(g.afterMatches.length).toBeGreaterThanOrEqual(3); // 3 (o 5) fechas de grupos
       });
