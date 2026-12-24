@@ -44,7 +44,7 @@ export interface Pair {
   a: Question;
   b: Question;
   score: number;
-  why: "enunciado" | "misma respuesta" | "filtra la respuesta";
+  why: "enunciado" | "misma respuesta" | "filtra la respuesta" | "mismo año y respuesta";
 }
 
 /** ¿El enunciado `prompt` nombra la respuesta correcta `answer`? (palabra completa, sin tildes). */
@@ -67,6 +67,9 @@ const TITLE = new Set(
     " ",
   ),
 );
+
+/** Respuestas que son una cantidad: que dos preguntas de 2022 den "Dos" no las hace parientes. */
+const COUNT = /\d|^(un|uno|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|trece|catorce|quince|dieci\w+|veint\w+|ningun\w*)( |$)/;
 
 const HOST_Q = /organiz|sede|se jugo|se juega|en que pais/;
 
@@ -96,6 +99,7 @@ export function nearDuplicates(qs: Question[]): Pair[] {
   const tk = qs.map((q) => tokens(q.prompt));
   const nums = tk.map(numbers);
   const ans = qs.map((q) => norm(q.options[q.answer]!));
+  const years = tk.map((t) => [...t].filter((x) => YEAR.test(x)));
   const out: Pair[] = [];
   for (let i = 0; i < qs.length; i++) {
     for (let j = i + 1; j < qs.length; j++) {
@@ -115,6 +119,10 @@ export function nearDuplicates(qs: Question[]): Pair[] {
         (names(qs[j]!.prompt, qs[i]!.options[qs[i]!.answer]!) || names(qs[i]!.prompt, qs[j]!.options[qs[j]!.answer]!))
       )
         out.push({ a: qs[i]!, b: qs[j]!, score: s, why: "filtra la respuesta" });
+      // Misma respuesta y mismo año con otra redacción ("goleador en Atenas 2004" ↔ "goleador de Argentina
+      // campeona olímpica 2004"): puede ser el mismo hecho o dos hechos; juntas en un torneo suenan repetidas.
+      else if (ans[i] === ans[j] && !COUNT.test(ans[i]!) && years[i]!.some((y) => years[j]!.includes(y)))
+        out.push({ a: qs[i]!, b: qs[j]!, score: s, why: "mismo año y respuesta" });
     }
   }
   return out.sort((x, y) => y.score - x.score);

@@ -1008,18 +1008,6 @@
     "answer": 1
   },
   {
-    "key": "wc-090",
-    "category": "champions",
-    "difficulty": "easy",
-    "prompt": "La final del Mundial 2006 se definió por penales. ¿Quién fue campeón?",
-    "options": [
-      "Francia",
-      "Italia",
-      "Alemania"
-    ],
-    "answer": 1
-  },
-  {
     "key": "wc-091",
     "category": "players_records",
     "difficulty": "easy",
@@ -1762,18 +1750,6 @@
       "Rose Bowl (Pasadena)"
     ],
     "answer": 2
-  },
-  {
-    "key": "wc-159",
-    "category": "players_records",
-    "difficulty": "hard",
-    "prompt": "¿Quién fue el capitán de Alemania que levantó la Copa en 2014?",
-    "options": [
-      "Bastian Schweinsteiger",
-      "Philipp Lahm",
-      "Manuel Neuer"
-    ],
-    "answer": 1
   },
   {
     "key": "wc-160",
@@ -3972,18 +3948,6 @@
     "answer": 2
   },
   {
-    "key": "wc-377",
-    "category": "champions",
-    "difficulty": "easy",
-    "prompt": "¿Qué selección fue subcampeona del Mundial 2022?",
-    "options": [
-      "Croacia",
-      "Marruecos",
-      "Francia"
-    ],
-    "answer": 2
-  },
-  {
     "key": "wc-382",
     "category": "players_records",
     "difficulty": "easy",
@@ -4272,18 +4236,6 @@
     "answer": 1
   },
   {
-    "key": "wc-406",
-    "category": "players_records",
-    "difficulty": "easy",
-    "prompt": "¿Qué croata fue el cerebro del subcampeonato de 2018 y jugó otra vez en 2022?",
-    "options": [
-      "Ivan Rakitić",
-      "Mateo Kovačić",
-      "Luka Modrić"
-    ],
-    "answer": 2
-  },
-  {
     "key": "wc-407",
     "category": "upsets",
     "difficulty": "medium",
@@ -4424,18 +4376,6 @@
       "Pak Doo-ik",
       "Li Dong-woon",
       "Yang Sung-kook"
-    ],
-    "answer": 0
-  },
-  {
-    "key": "wc-423",
-    "category": "players_records",
-    "difficulty": "medium",
-    "prompt": "¿Quién fue goleador y mejor jugador de Italia campeona en 1982?",
-    "options": [
-      "Paolo Rossi",
-      "Marco Tardelli",
-      "Bruno Conti"
     ],
     "answer": 0
   },
@@ -4990,18 +4930,6 @@
       "Gordon Banks"
     ],
     "answer": 0
-  },
-  {
-    "key": "wc-470",
-    "category": "scorers",
-    "difficulty": "very_hard",
-    "prompt": "¿Qué uruguayo marcó el gol del empate 1-1 en el \"Maracanazo\" de 1950?",
-    "options": [
-      "Alcides Ghiggia",
-      "Obdulio Varela",
-      "Juan Alberto Schiaffino"
-    ],
-    "answer": 2
   },
   {
     "key": "wc-471",
@@ -7176,18 +7104,6 @@
     "answer": 2
   },
   {
-    "key": "wc-681",
-    "category": "scorers",
-    "difficulty": "medium",
-    "prompt": "¿Quién fue el goleador del Mundial 1982 en España?",
-    "options": [
-      "Karl-Heinz Rummenigge",
-      "Paolo Rossi",
-      "Zbigniew Boniek"
-    ],
-    "answer": 1
-  },
-  {
     "key": "wc-682",
     "category": "records",
     "difficulty": "hard",
@@ -7232,18 +7148,6 @@
       "Suecia",
       "Bulgaria",
       "Rumania"
-    ],
-    "answer": 2
-  },
-  {
-    "key": "wc-686",
-    "category": "hosts",
-    "difficulty": "medium",
-    "prompt": "¿En qué estadio se jugó la final del Mundial 2014?",
-    "options": [
-      "Arena Corinthians",
-      "Mineirão",
-      "Maracaná"
     ],
     "answer": 2
   },
@@ -9778,18 +9682,6 @@
       "Tres"
     ],
     "answer": 0
-  },
-  {
-    "key": "wc-903",
-    "category": "hosts",
-    "difficulty": "easy",
-    "prompt": "¿Qué país organizó el Mundial 2014 y había organizado el de 1950?",
-    "options": [
-      "Uruguay",
-      "Brasil",
-      "Argentina"
-    ],
-    "answer": 1
   },
   {
     "key": "wc-904",

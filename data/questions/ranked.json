@@ -1104,18 +1104,6 @@
     "answer": 1
   },
   {
-    "key": "rk-093",
-    "category": "champions",
-    "difficulty": "very_hard",
-    "prompt": "¿Qué club neerlandés fue el primero de su país en ganar la Copa de Europa, en 1970?",
-    "options": [
-      "Ajax",
-      "PSV",
-      "Feyenoord"
-    ],
-    "answer": 2
-  },
-  {
     "key": "rk-094",
     "category": "champions",
     "difficulty": "hard",
@@ -1906,18 +1894,6 @@
       "Sevilla"
     ],
     "answer": 0
-  },
-  {
-    "key": "rk-161",
-    "category": "europa",
-    "difficulty": "very_hard",
-    "prompt": "¿Qué club ganó la Copa UEFA 2009, el último título antes del cambio de nombre?",
-    "options": [
-      "Werder Bremen",
-      "Shakhtar Donetsk",
-      "Zenit"
-    ],
-    "answer": 1
   },
   {
     "key": "rk-162",
@@ -3514,18 +3490,6 @@
       "Alemania"
     ],
     "answer": 0
-  },
-  {
-    "key": "rk-299",
-    "category": "sudamerica",
-    "difficulty": "easy",
-    "prompt": "¿Qué club brasileño ganó la Libertadores 2024?",
-    "options": [
-      "Atlético Mineiro",
-      "Botafogo",
-      "Flamengo"
-    ],
-    "answer": 1
   },
   {
     "key": "rk-301",
@@ -8688,18 +8652,6 @@
     "answer": 1
   },
   {
-    "key": "rk-765",
-    "category": "bundesliga",
-    "difficulty": "easy",
-    "prompt": "¿Qué DT llevó a Alemania al título mundial de 2014?",
-    "options": [
-      "Joachim Löw",
-      "Jupp Heynckes",
-      "Hansi Flick"
-    ],
-    "answer": 0
-  },
-  {
     "key": "rk-767",
     "category": "ligue1",
     "difficulty": "easy",
@@ -8890,18 +8842,6 @@
       "Colombia"
     ],
     "answer": 0
-  },
-  {
-    "key": "rk-790",
-    "category": "eurocopa",
-    "difficulty": "easy",
-    "prompt": "¿Qué selección ganó la Eurocopa 1992 sin haberse clasificado originalmente?",
-    "options": [
-      "Suecia",
-      "Países Bajos",
-      "Dinamarca"
-    ],
-    "answer": 2
   },
   {
     "key": "rk-792",
@@ -9106,18 +9046,6 @@
       "Ruud Gullit"
     ],
     "answer": 1
-  },
-  {
-    "key": "rk-820",
-    "category": "figuras",
-    "difficulty": "easy",
-    "prompt": "¿Qué brasileño del Barcelona y el PSG fue récord de venta en 2017?",
-    "options": [
-      "Philippe Coutinho",
-      "Dani Alves",
-      "Neymar"
-    ],
-    "answer": 2
   },
   {
     "key": "rk-824",
@@ -10906,18 +10834,6 @@
       "Bayern Múnich"
     ],
     "answer": 2
-  },
-  {
-    "key": "rk-1025",
-    "category": "olimpicos",
-    "difficulty": "hard",
-    "prompt": "¿Qué argentino fue el goleador de los Juegos de Atenas 2004 con 8 goles?",
-    "options": [
-      "Carlos Tevez",
-      "Javier Saviola",
-      "Mauro Rosales"
-    ],
-    "answer": 0
   },
   {
     "key": "rk-1028",

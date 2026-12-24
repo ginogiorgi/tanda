@@ -14,6 +14,8 @@
  *  · Filtraciones: dos preguntas sobre el mismo hecho donde el enunciado de una nombra la respuesta
  *    de la otra ("¿Qué club ganó X?" + "¿Qué DT ganó X con Estudiantes?").
  *    Con poco texto en común también cuenta si comparten año y ≥10% del contexto (`sameEvent`).
+ *  · Misma respuesta (que no sea una cantidad) y mismo año: el sorteo no las junta en un torneo. Las
+ *    nuevas hay que mirarlas a mano con `--same-year`: algunas son el mismo hecho con otra redacción.
  *  · Posibles filtraciones lejanas (informativo): una nombra la respuesta de la otra y comparten año
  *    pero casi nada más ("Argentina jugó en 2022" vs "¿quién ganó 2022?"): pistas débiles, no
  *    cuentan como relacionadas; se listan con `--leaks` para revisarlas a mano.
@@ -30,6 +32,7 @@ import { farLeaks, nearDuplicates, relatedOf } from "./pairs";
 const root = join(import.meta.dirname, "..", "..");
 const reportOnly = process.argv.includes("--report");
 const listLeaks = process.argv.includes("--leaks");
+const listSameYear = process.argv.includes("--same-year");
 const pairsOut = process.argv.includes("--pairs") ? process.argv[process.argv.indexOf("--pairs") + 1] : undefined;
 const allPairs: { a: string; b: string; why: string }[] = [];
 
@@ -82,7 +85,9 @@ for (const { mode, qs } of banks) {
 }
 
 const dups = pairs.filter(
-  (d) => d.why !== "filtra la respuesta" && !reviewed.has(`${d.a.key}|${d.b.key}`) && !reviewed.has(`${d.b.key}|${d.a.key}`),
+  (d) =>
+    (d.why === "enunciado" || d.why === "misma respuesta") &&
+    !reviewed.has(`${d.a.key}|${d.b.key}`) && !reviewed.has(`${d.b.key}|${d.a.key}`),
 );
 console.log(`\n━━ entre todos los bancos\ncasi-duplicados: ${dups.length}`);
 for (const d of dups.slice(0, 60)) {
@@ -90,6 +95,10 @@ for (const d of dups.slice(0, 60)) {
 }
 if (dups.length > 60) console.log(`  … y ${dups.length - 60} más`);
 if (dups.length > 0) failed = true;
+
+const sameYear = pairs.filter((d) => d.why === "mismo año y respuesta");
+console.log(`mismo año y misma respuesta (nunca juntas en un torneo): ${sameYear.length}${listSameYear ? "" : " · ver con --same-year"}`);
+if (listSameYear) for (const d of sameYear) console.log(`  ${d.a.key} ~ ${d.b.key}\n    · ${d.a.prompt}\n    · ${d.b.prompt}`);
 
 if (pairsOut) writeFileSync(pairsOut, JSON.stringify(allPairs));
 

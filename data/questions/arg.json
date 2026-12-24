@@ -11172,18 +11172,6 @@
     "answer": 1
   },
   {
-    "key": "arg-948",
-    "category": "historia",
-    "difficulty": "medium",
-    "prompt": "¿Qué club ganó la Copa Libertadores 1960, la primera edición?",
-    "options": [
-      "Independiente",
-      "Olimpia",
-      "Peñarol"
-    ],
-    "answer": 2
-  },
-  {
     "key": "arg-949",
     "category": "historia",
     "difficulty": "medium",
@@ -11962,17 +11950,5 @@
       "Estudiantes"
     ],
     "answer": 2
-  },
-  {
-    "key": "arg-1016",
-    "category": "idolos",
-    "difficulty": "easy",
-    "prompt": "¿A qué club volvió Diego Milito en 2014 para ser campeón?",
-    "options": [
-      "Racing",
-      "Independiente",
-      "Genoa"
-    ],
-    "answer": 0
   }
 ]
