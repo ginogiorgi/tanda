@@ -1,6 +1,6 @@
 // Feedback 3 #16 — no repetir preguntas ENTRE torneos, en todos los modos. `take_tournament_question`
 // excluye lo que vio cualquier humano del torneo (`user_seen_questions`, que registra
-// `open_penalty_internal`), evita sus temas y, con el banco agotado, toma la vista hace más tiempo.
+// `open_penalty_internal`), evita sus parientes y, con el banco agotado, toma la vista hace más tiempo.
 import { afterAll, describe, expect, it } from "vitest";
 import { randomUUID } from "node:crypto";
 import type { PoolClient } from "pg";
@@ -34,12 +34,12 @@ async function tournamentWith(c: PoolClient, mode: Mode, users: string[], seed: 
 }
 
 /** Toma `n` preguntas como lo haría el torneo y las marca vistas por `seenBy` (lo que hace abrir el penal). */
-async function play(c: PoolClient, t: string, n: number, seenBy: string[]): Promise<{ id: string; topic: string | null }[]> {
-  const taken: { id: string; topic: string | null }[] = [];
+async function play(c: PoolClient, t: string, n: number, seenBy: string[]): Promise<{ id: string; key: string; related: string[] }[]> {
+  const taken: { id: string; key: string; related: string[] }[] = [];
   for (let i = 0; i < n; i++) {
-    const { rows } = await c.query<{ id: string; topic: string | null }>(
+    const { rows } = await c.query<{ id: string; key: string; related: string[] }>(
       `with t as (select public.take_tournament_question($1, $2::public.difficulty, $3) as id)
-       select q.id, q.topic from t join public.questions q on q.id = t.id`,
+       select q.id, q.source_key as key, q.related from t join public.questions q on q.id = t.id`,
       [t, DIFFS[i % 3], 7000 + i],
     );
     taken.push(rows[0]!);
@@ -60,7 +60,7 @@ function overlap<T>(a: T[], b: T[]): T[] {
 
 describe("preguntas vistas: no se repiten entre torneos", () => {
   for (const mode of ["worldcup", "arg", "ranked"] as const) {
-    it(`${mode}: 2 torneos de 45 del mismo humano → 0 preguntas y 0 temas repetidos`, async () => {
+    it(`${mode}: 2 torneos de 45 del mismo humano → 0 preguntas y 0 parientes`, async () => {
       await withRollback(async (c) => {
         await enableArgMode(c);
         const u = await createUser(c, `seen_${randomUUID().slice(0, 6)}`);
@@ -70,8 +70,8 @@ describe("preguntas vistas: no se repiten entre torneos", () => {
         const b = await play(c, t2, 45, [u]);
         const all = [...a, ...b];
         expect(new Set(all.map((x) => x.id)).size).toBe(90);
-        const topics = all.map((x) => x.topic).filter((x): x is string => x !== null);
-        expect(new Set(topics).size).toBe(topics.length);
+        const keys = new Set(all.map((x) => x.key));
+        expect(all.flatMap((x) => x.related).filter((k) => keys.has(k))).toEqual([]);
       });
     });
   }

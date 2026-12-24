@@ -123,7 +123,7 @@ Payloads controlados: nunca `correct_index` antes de `resolved`.
 | Grupo | Tablas | Notas |
 |---|---|---|
 | Identidad | `profiles` | `username` único, `avatar jsonb` (v2), `fav_club_id`/`fav_nation_id`, `qa_keep` (QA: no se poda) |
-| Catálogo | `game_modes`, `teams`, `questions` | `teams` con `mode_id`, kit y escudo; `questions` con `difficulty`, `topic`, `correct_index` **server-only** |
+| Catálogo | `game_modes`, `teams`, `questions` | `teams` con `mode_id`, kit y escudo; `questions` con `difficulty`, `related` (parientes que no se juntan), `correct_index` **server-only** |
 | Juego | `rooms`, `tournaments`, `participants`, `matches`, `penalties`, `penalty_answers`, `bot_intents`, `tournament_questions`, `user_seen_questions` | timestamps server; `tournaments.seed` gobierna sorteos y bots |
 | Ranked | `ranked_seasons`, `ranked_players`, `ranked_queue`, `ranked_matches`, `ranked_season_results`, `awards` | §4.3 |
 | Hinchas | `fan_counts` | contadores agregados por club/país |
@@ -212,7 +212,7 @@ open ──(10 s)──▶ resolved                (GOL | ATAJADO)
 
 - Banco en `data/questions/*.json` (700 Mundial + 700 Argentina) → seed generado; `pnpm questions:check` en CI.
 - Una pregunta por (ronda, penal), compartida por todos los partidos con humanos de la ronda; dificultad
-  por fase; **sin repetición** en el torneo (`tournament_questions`), sin repetir `topic`, categoría distinta
+  por fase; **sin repetición** en el torneo (`tournament_questions`), sin juntar parientes (`related`), categoría distinta
   a la del penal anterior, y evitando lo que el usuario ya vio (`user_seen_questions`, poda periódica).
 
 ### 4.3 Ranked 1v1

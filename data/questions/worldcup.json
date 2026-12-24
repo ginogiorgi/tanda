@@ -9,8 +9,7 @@
       "Brasil",
       "Francia"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-002",
@@ -22,8 +21,7 @@
       "Croacia",
       "Bélgica"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-003",
@@ -35,8 +33,7 @@
       "Alemania",
       "Italia"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-004",
@@ -48,8 +45,7 @@
       "Argentina",
       "Sudáfrica"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-005",
@@ -61,8 +57,7 @@
       "Egipto",
       "Sudáfrica"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-006",
@@ -74,8 +69,7 @@
       "Ángel Di María",
       "Emiliano Martínez"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-007",
@@ -87,8 +81,7 @@
       "Croacia",
       "Marruecos"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-008",
@@ -100,8 +93,7 @@
       "Países Bajos",
       "Alemania"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-009",
@@ -125,8 +117,7 @@
       "España",
       "Francia"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-011",
@@ -150,8 +141,7 @@
       "Kylian Mbappé",
       "Julián Álvarez"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-014",
@@ -163,21 +153,19 @@
       "Países Bajos",
       "Alemania"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-015",
     "category": "hosts",
     "difficulty": "easy",
-    "prompt": "¿En qué país se jugó el Mundial 1978, que ganó Argentina?",
+    "prompt": "¿En qué país se jugó el Mundial 1978?",
     "options": [
       "Argentina",
       "Uruguay",
       "Chile"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-016",
@@ -189,8 +177,7 @@
       "5-0",
       "4-0"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-017",
@@ -202,8 +189,7 @@
       "Luís Figo",
       "Bruno Fernandes"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-018",
@@ -215,8 +201,7 @@
       "Alemania",
       "Italia"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-019",
@@ -228,8 +213,7 @@
       "Uruguay",
       "Argentina"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-020",
@@ -241,8 +225,7 @@
       "Brasil",
       "Uruguay"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-021",
@@ -290,8 +273,7 @@
       "Argentina",
       "España"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-025",
@@ -303,8 +285,7 @@
       "Dos",
       "Uno"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-026",
@@ -316,8 +297,7 @@
       "Inglaterra",
       "Brasil"
     ],
-    "answer": 1,
-    "topic": "wc-026"
+    "answer": 1
   },
   {
     "key": "wc-027",
@@ -329,8 +309,7 @@
       "Polonia",
       "Arabia Saudita"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-029",
@@ -342,8 +321,7 @@
       "Bélgica",
       "Inglaterra"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-030",
@@ -355,8 +333,7 @@
       "Brasil",
       "Uruguay"
     ],
-    "answer": 1,
-    "topic": "wc-030"
+    "answer": 1
   },
   {
     "key": "wc-031",
@@ -368,8 +345,7 @@
       "Daniel Bertoni",
       "Leopoldo Luque"
     ],
-    "answer": 0,
-    "topic": "wc-031"
+    "answer": 0
   },
   {
     "key": "wc-032",
@@ -381,8 +357,7 @@
       "Olivier Giroud",
       "Kylian Mbappé"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-033",
@@ -394,8 +369,7 @@
       "Italia",
       "Alemania"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-034",
@@ -407,8 +381,7 @@
       "Argentina",
       "Brasil"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-035",
@@ -420,8 +393,7 @@
       "Francia",
       "Brasil"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-036",
@@ -433,8 +405,7 @@
       "Zinedine Zidane",
       "Lilian Thuram"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-037",
@@ -482,8 +453,7 @@
       "Suecia",
       "Hungría"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-041",
@@ -495,8 +465,7 @@
       "España",
       "Países Bajos"
     ],
-    "answer": 0,
-    "topic": "wc-041"
+    "answer": 0
   },
   {
     "key": "wc-043",
@@ -508,8 +477,7 @@
       "Chile",
       "Argentina"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-044",
@@ -521,8 +489,7 @@
       "Alemania",
       "Brasil"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-045",
@@ -546,8 +513,7 @@
       "Andrés Iniesta",
       "Xavi"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-047",
@@ -571,8 +537,7 @@
       "Alemania",
       "Italia"
     ],
-    "answer": 1,
-    "topic": "wc-048"
+    "answer": 1
   },
   {
     "key": "wc-049",
@@ -596,8 +561,7 @@
       "Alemania Federal",
       "Polonia"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-051",
@@ -609,8 +573,7 @@
       "Thomas Müller",
       "Miroslav Klose"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-052",
@@ -634,8 +597,7 @@
       "Miroslav Klose",
       "Ronaldo"
     ],
-    "answer": 2,
-    "topic": "wc-053"
+    "answer": 2
   },
   {
     "key": "wc-054",
@@ -647,8 +609,7 @@
       "Polonia",
       "Rusia"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-056",
@@ -660,8 +621,7 @@
       "Brasil",
       "Argentina"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-057",
@@ -685,8 +645,7 @@
       "Colombia",
       "Chile"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-059",
@@ -698,8 +657,7 @@
       "Alemania",
       "Brasil"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-060",
@@ -716,28 +674,26 @@
   {
     "key": "wc-061",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección ganó el Mundial 1982 en España?",
     "options": [
       "Italia",
       "Alemania Federal",
       "Brasil"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-062",
     "category": "scorers",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién fue la figura goleadora de Italia en el Mundial 1982?",
     "options": [
       "Bruno Conti",
       "Marco Tardelli",
       "Paolo Rossi"
     ],
-    "answer": 2,
-    "topic": "wc-062"
+    "answer": 2
   },
   {
     "key": "wc-063",
@@ -761,8 +717,7 @@
       "Colombia",
       "Perú"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-065",
@@ -774,8 +729,7 @@
       "Brasil",
       "Chile"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-066",
@@ -787,26 +741,24 @@
       "Geoff Hurst",
       "Roger Hunt"
     ],
-    "answer": 1,
-    "topic": "wc-026"
+    "answer": 1
   },
   {
     "key": "wc-067",
     "category": "upsets",
-    "difficulty": "medium",
-    "prompt": "En 1950 Uruguay venció a Brasil en el Maracaná. ¿Cómo se conoce esa hazaña?",
+    "difficulty": "easy",
+    "prompt": "¿Cómo se conoce el triunfo de Uruguay ante Brasil en el partido decisivo del Mundial 1950?",
     "options": [
       "El Maracanazo",
       "El Mineirazo",
       "El Milagro de Berna"
     ],
-    "answer": 0,
-    "topic": "wc-067"
+    "answer": 0
   },
   {
     "key": "wc-068",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién fue la figura del \"fútbol total\" neerlandés en 1974?",
     "options": [
       "Johan Neeskens",
@@ -819,14 +771,13 @@
     "key": "wc-069",
     "category": "scorers",
     "difficulty": "easy",
-    "prompt": "¿Quién marcó los dos goles de Argentina en el tiempo regular y el alargue de la final del Mundial 2022?",
+    "prompt": "¿Quién hizo dos goles para Argentina en la final del Mundial 2022?",
     "options": [
       "Ángel Di María",
       "Julián Álvarez",
       "Lionel Messi"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-070",
@@ -838,8 +789,7 @@
       "Ronaldo",
       "Romário"
     ],
-    "answer": 1,
-    "topic": "wc-070"
+    "answer": 1
   },
   {
     "key": "wc-071",
@@ -851,34 +801,31 @@
       "Miroslav Klose",
       "Lothar Matthäus"
     ],
-    "answer": 2,
-    "topic": "wc-071"
+    "answer": 2
   },
   {
     "key": "wc-072",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección ganó el \"Milagro de Berna\" en 1954?",
     "options": [
       "Hungría",
       "Alemania Federal",
       "Austria"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-073",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "En la final 1954 Alemania venció a Hungría. ¿Quién era la estrella húngara?",
     "options": [
       "Ferenc Puskás",
       "Sándor Kocsis",
       "Nándor Hidegkuti"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-075",
@@ -890,8 +837,7 @@
       "Lothar Matthäus",
       "Jürgen Klinsmann"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-076",
@@ -908,20 +854,19 @@
   {
     "key": "wc-077",
     "category": "upsets",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección eliminó a Inglaterra en los cuartos de final de Qatar 2022?",
     "options": [
       "Marruecos",
       "Francia",
       "Portugal"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-078",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién falló el penal decisivo para Italia en la final 1994?",
     "options": [
       "Roberto Baggio",
@@ -957,15 +902,14 @@
   {
     "key": "wc-081",
     "category": "hosts",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué estadio brasileño albergó las finales de 1950 y 2014?",
     "options": [
       "Mineirão",
       "Arena Corinthians",
       "Maracaná"
     ],
-    "answer": 2,
-    "topic": "wc-067"
+    "answer": 2
   },
   {
     "key": "wc-082",
@@ -977,8 +921,7 @@
       "Roberto Carlos",
       "Lúcio"
     ],
-    "answer": 0,
-    "topic": "wc-082"
+    "answer": 0
   },
   {
     "key": "wc-083",
@@ -990,8 +933,7 @@
       "Italia",
       "Uruguay"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-084",
@@ -1008,7 +950,7 @@
   {
     "key": "wc-085",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué colombiano marcó en contra y fue asesinado tras el Mundial 1994?",
     "options": [
       "Carlos Valderrama",
@@ -1020,7 +962,7 @@
   {
     "key": "wc-086",
     "category": "hosts",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué estadio mexicano fue sede de las finales de 1970 y 1986?",
     "options": [
       "Estadio Jalisco",
@@ -1039,8 +981,7 @@
       "Corea del Sur",
       "Japón"
     ],
-    "answer": 0,
-    "topic": "wc-087"
+    "answer": 0
   },
   {
     "key": "wc-088",
@@ -1052,8 +993,7 @@
       "Lothar Matthäus",
       "Cristiano Ronaldo"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-089",
@@ -1070,20 +1010,19 @@
   {
     "key": "wc-090",
     "category": "champions",
-    "difficulty": "medium",
-    "prompt": "La final de 2006 se definió por penales. ¿Quién fue campeón?",
+    "difficulty": "easy",
+    "prompt": "La final del Mundial 2006 se definió por penales. ¿Quién fue campeón?",
     "options": [
       "Francia",
       "Italia",
       "Alemania"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-091",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué francés fue expulsado en la final 2006 por un cabezazo a Materazzi?",
     "options": [
       "Thierry Henry",
@@ -1095,7 +1034,7 @@
   {
     "key": "wc-092",
     "category": "hosts",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué país nórdico organizó el Mundial 1958?",
     "options": [
       "Noruega",
@@ -1107,28 +1046,26 @@
   {
     "key": "wc-093",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección fue subcampeona en 2002, perdiendo ante Brasil?",
     "options": [
       "Turquía",
       "Alemania",
       "Corea del Sur"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-094",
     "category": "scorers",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién marcó los dos goles de Brasil en la final 2002?",
     "options": [
       "Ronaldo",
       "Rivaldo",
       "Ronaldinho"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-095",
@@ -1145,15 +1082,14 @@
   {
     "key": "wc-096",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿En qué país ganó Italia el Mundial de 1982?",
     "options": [
       "México",
       "Argentina",
       "España"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-097",
@@ -1170,15 +1106,14 @@
   {
     "key": "wc-098",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección ganó el Mundial 1950?",
     "options": [
       "Brasil",
       "Uruguay",
       "Argentina"
     ],
-    "answer": 1,
-    "topic": "wc-067"
+    "answer": 1
   },
   {
     "key": "wc-100",
@@ -1190,13 +1125,12 @@
       "Jorge Burruchaga",
       "Jorge Valdano"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-101",
     "category": "hosts",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿En qué ciudad se jugó la final del Mundial 2022?",
     "options": [
       "Dubái",
@@ -1215,8 +1149,7 @@
       "Hungría",
       "Países Bajos"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-103",
@@ -1233,7 +1166,7 @@
   {
     "key": "wc-105",
     "category": "upsets",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "En 2022 Marruecos hizo historia para África al llegar a...",
     "options": [
       "Final",
@@ -1257,7 +1190,7 @@
   {
     "key": "wc-107",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué croata ganó el Balón de Oro del Mundial 2018?",
     "options": [
       "Ivan Rakitić",
@@ -1276,21 +1209,19 @@
       "Italia",
       "Suiza"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-109",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué jugador ganó el Balón de Oro del Mundial 2014?",
     "options": [
       "Lionel Messi",
       "Ángel Di María",
       "Neymar"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-110",
@@ -1302,8 +1233,7 @@
       "Italia",
       "Austria"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-111",
@@ -1315,8 +1245,7 @@
       "Ucrania",
       "Bulgaria"
     ],
-    "answer": 0,
-    "topic": "wc-111"
+    "answer": 0
   },
   {
     "key": "wc-112",
@@ -1340,8 +1269,7 @@
       "Italia",
       "Alemania"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-114",
@@ -1365,8 +1293,7 @@
       "Francia",
       "Suecia"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-116",
@@ -1378,8 +1305,7 @@
       "Marruecos",
       "Egipto"
     ],
-    "answer": 1,
-    "topic": "wc-116"
+    "answer": 1
   },
   {
     "key": "wc-117",
@@ -1415,8 +1341,7 @@
       "Argentina",
       "Italia"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-120",
@@ -1493,7 +1418,7 @@
   {
     "key": "wc-126",
     "category": "hosts",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿En qué estadio de Montevideo se jugó la final del primer Mundial 1930?",
     "options": [
       "Gran Parque Central",
@@ -1536,14 +1461,13 @@
       "3-1",
       "4-2"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-130",
     "category": "records",
     "difficulty": "hard",
-    "prompt": "El partido con más goles fue Austria-Suiza en 1954. ¿Cuántos goles se hicieron?",
+    "prompt": "¿Cuántos goles hubo en Austria-Suiza de 1954, el partido con más goles de los Mundiales?",
     "options": [
       "12",
       "10",
@@ -1573,13 +1497,12 @@
       "Helmut Haller",
       "Eusébio"
     ],
-    "answer": 2,
-    "topic": "wc-132"
+    "answer": 2
   },
   {
     "key": "wc-133",
     "category": "players_records",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿De qué selección era Eusébio, figura del Mundial 1966?",
     "options": [
       "Portugal",
@@ -1598,8 +1521,7 @@
       "Johannesburgo",
       "Durban"
     ],
-    "answer": 1,
-    "topic": "wc-134"
+    "answer": 1
   },
   {
     "key": "wc-135",
@@ -1611,27 +1533,25 @@
       "Brasil",
       "Italia"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-136",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección ganó dos Mundiales seguidos en 1958 y 1962?",
     "options": [
       "Brasil",
       "Italia",
       "Uruguay"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-137",
     "category": "players_records",
     "difficulty": "hard",
-    "prompt": "¿Qué brasileño brilló en 1962 supliendo a Pelé lesionado?",
+    "prompt": "¿Qué brasileño fue la gran figura del Mundial 1962, con Pelé lesionado?",
     "options": [
       "Garrincha",
       "Vavá",
@@ -1654,7 +1574,7 @@
   {
     "key": "wc-139",
     "category": "records",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Qué selección de la CONCACAF fue la primera en llegar a una semifinal?",
     "options": [
       "Estados Unidos en 1930",
@@ -1685,8 +1605,7 @@
       "3-1",
       "2-0"
     ],
-    "answer": 0,
-    "topic": "wc-141"
+    "answer": 0
   },
   {
     "key": "wc-143",
@@ -1703,7 +1622,7 @@
   {
     "key": "wc-144",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué alemán superó el récord de goles mundialistas de Gerd Müller en 2014?",
     "options": [
       "Thomas Müller",
@@ -1715,7 +1634,7 @@
   {
     "key": "wc-146",
     "category": "upsets",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "En 1982 Italia eliminó a Brasil con un hat-trick. ¿De quién?",
     "options": [
       "Bruno Conti",
@@ -1727,28 +1646,26 @@
   {
     "key": "wc-147",
     "category": "champions",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué selección fue subcampeona en 1974 ante Alemania Federal?",
     "options": [
       "Polonia",
       "Países Bajos",
       "Suecia"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-148",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién dirigió a Argentina hasta la final del Mundial 2014?",
     "options": [
       "Gerardo Martino",
       "Alejandro Sabella",
       "Lionel Scaloni"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-149",
@@ -1777,15 +1694,14 @@
   {
     "key": "wc-151",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién fue el arquero capitán de España campeona en 2010?",
     "options": [
       "Pepe Reina",
       "Víctor Valdés",
       "Iker Casillas"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-152",
@@ -1845,8 +1761,7 @@
       "Soldier Field",
       "Rose Bowl (Pasadena)"
     ],
-    "answer": 2,
-    "topic": "wc-157"
+    "answer": 2
   },
   {
     "key": "wc-159",
@@ -1858,21 +1773,19 @@
       "Philipp Lahm",
       "Manuel Neuer"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-160",
     "category": "records",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Ante qué selección perdió Países Bajos la final del Mundial 2010?",
     "options": [
       "España",
       "Alemania",
       "Italia"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-161",
@@ -1889,7 +1802,7 @@
   {
     "key": "wc-162",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué uruguayo tapó un gol con la mano sobre la línea ante Ghana en 2010?",
     "options": [
       "Diego Forlán",
@@ -1901,28 +1814,26 @@
   {
     "key": "wc-165",
     "category": "champions",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Cuál fue el marcador de la final 1998 (Francia-Brasil)?",
     "options": [
       "2-1",
       "3-0",
       "3-1"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-166",
     "category": "players_records",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Quién fue el capitán de Italia campeona en 2006?",
     "options": [
       "Francesco Totti",
       "Gianluigi Buffon",
       "Fabio Cannavaro"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-167",
@@ -1939,15 +1850,14 @@
   {
     "key": "wc-168",
     "category": "upsets",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección eliminó a Argentina en octavos del Mundial 2018?",
     "options": [
       "Croacia",
       "Francia",
       "Uruguay"
     ],
-    "answer": 1,
-    "topic": "wc-168"
+    "answer": 1
   },
   {
     "key": "wc-169",
@@ -1971,8 +1881,7 @@
       "Javier Mascherano",
       "Ángel Di María"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-171",
@@ -1984,13 +1893,12 @@
       "Argentina",
       "Italia"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-172",
     "category": "hosts",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué estadio de Buenos Aires fue sede de la final 1978?",
     "options": [
       "Estadio Monumental",
@@ -2002,7 +1910,7 @@
   {
     "key": "wc-173",
     "category": "records",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿En qué Mundial se amplió el torneo a 24 equipos por primera vez?",
     "options": [
       "1978",
@@ -2015,7 +1923,7 @@
     "key": "wc-174",
     "category": "players_records",
     "difficulty": "hard",
-    "prompt": "¿Qué húngaro de los años 50 es recordado como un grande que nunca ganó un Mundial?",
+    "prompt": "¿Qué húngaro, luego figura del Real Madrid, perdió la final del Mundial 1954?",
     "options": [
       "Sándor Kocsis",
       "Ferenc Puskás",
@@ -2050,7 +1958,7 @@
   {
     "key": "wc-177",
     "category": "players_records",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Quién es el jugador más joven en marcar un gol en un Mundial?",
     "options": [
       "Kylian Mbappé",
@@ -2074,7 +1982,7 @@
   {
     "key": "wc-179",
     "category": "hosts",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿En qué estadio se jugó la final del Mundial 2002?",
     "options": [
       "Yokohama",
@@ -2134,7 +2042,7 @@
   {
     "key": "wc-185",
     "category": "players_records",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué alemán jugó cinco Mundiales entre 1982 y 1998?",
     "options": [
       "Franz Beckenbauer",
@@ -2170,41 +2078,38 @@
   {
     "key": "wc-189",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién dirigió a Argentina campeona en 1978?",
     "options": [
       "Carlos Bilardo",
       "César Luis Menotti",
       "Marcelo Bielsa"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-190",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién dirigió a Argentina campeona en 1986?",
     "options": [
       "Carlos Bilardo",
       "César Luis Menotti",
       "Alfio Basile"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-191",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién fue capitán de Francia campeona en 1998 y DT campeón en 2018?",
     "options": [
       "Aimé Jacquet",
       "Didier Deschamps",
       "Zinedine Zidane"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-192",
@@ -2228,8 +2133,7 @@
       "Fritz Walter",
       "Helmut Rahn"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-195",
@@ -2253,8 +2157,7 @@
       "Francia",
       "Alemania"
     ],
-    "answer": 1,
-    "topic": "wc-196"
+    "answer": 1
   },
   {
     "key": "wc-197",
@@ -2266,8 +2169,7 @@
       "Zinedine Zidane",
       "Patrick Vieira"
     ],
-    "answer": 0,
-    "topic": "wc-196"
+    "answer": 0
   },
   {
     "key": "wc-198",
@@ -2279,8 +2181,7 @@
       "Carlos Alberto Parreira",
       "Telê Santana"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-199",
@@ -2292,8 +2193,7 @@
       "Checoslovaquia",
       "Brasil"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-200",
@@ -2329,8 +2229,7 @@
       "México",
       "Italia"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-203",
@@ -2354,8 +2253,7 @@
       "5-2",
       "3-0"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-205",
@@ -2372,7 +2270,7 @@
   {
     "key": "wc-206",
     "category": "upsets",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Con cuántos años debutó Pelé en el Mundial 1958, siendo de los más jóvenes?",
     "options": [
       "17",
@@ -2415,8 +2313,7 @@
       "Pelé",
       "Carlos Alberto Parreira"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-210",
@@ -2428,8 +2325,7 @@
       "México",
       "Corea del Sur"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-211",
@@ -2441,8 +2337,7 @@
       "Corea del Sur",
       "Suecia"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-212",
@@ -2466,8 +2361,7 @@
       "1958",
       "1954"
     ],
-    "answer": 2,
-    "topic": "wc-213"
+    "answer": 2
   },
   {
     "key": "wc-215",
@@ -2496,7 +2390,7 @@
   {
     "key": "wc-217",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿En qué Mundial se usó por primera vez el VAR?",
     "options": [
       "2014",
@@ -2508,7 +2402,7 @@
   {
     "key": "wc-218",
     "category": "hosts",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿En qué estadio de Moscú se jugó la final del Mundial 2018?",
     "options": [
       "Spartak",
@@ -2520,15 +2414,14 @@
   {
     "key": "wc-219",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién marcó por Francia en la final 2018 con apenas 19 años?",
     "options": [
       "Antoine Griezmann",
       "Kylian Mbappé",
       "Paul Pogba"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-221",
@@ -2540,8 +2433,7 @@
       "Estados Unidos",
       "Canadá"
     ],
-    "answer": 0,
-    "topic": "wc-157"
+    "answer": 0
   },
   {
     "key": "wc-223",
@@ -2553,8 +2445,7 @@
       "Trionda",
       "Al Rihla"
     ],
-    "answer": 1,
-    "topic": "wc-223"
+    "answer": 1
   },
   {
     "key": "wc-224",
@@ -2566,8 +2457,7 @@
       "Canadá",
       "Estados Unidos"
     ],
-    "answer": 2,
-    "topic": "wc-157"
+    "answer": 2
   },
   {
     "key": "wc-225",
@@ -2579,8 +2469,7 @@
       "Kylian Mbappé",
       "Luka Modrić"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-226",
@@ -2592,8 +2481,7 @@
       "Mauricio Pochettino",
       "Lionel Scaloni"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-227",
@@ -2605,8 +2493,7 @@
       "Tres",
       "Cuatro"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-228",
@@ -2618,21 +2505,19 @@
       "Tres",
       "Dos"
     ],
-    "answer": 0,
-    "topic": "wc-041"
+    "answer": 0
   },
   {
     "key": "wc-230",
     "category": "trivia",
     "difficulty": "easy",
-    "prompt": "El Mundial 2026 tiene tres mascotas. ¿Qué animal representa a Canadá?",
+    "prompt": "¿Qué animal es Maple, la mascota canadiense del Mundial 2026?",
     "options": [
-      "Un alce (Maple)",
-      "Un jaguar (Zayu)",
-      "Un águila (Clutch)"
+      "Un alce",
+      "Un oso",
+      "Un castor"
     ],
-    "answer": 0,
-    "topic": "wc-230"
+    "answer": 0
   },
   {
     "key": "wc-231",
@@ -2656,8 +2541,7 @@
       "Marruecos",
       "Países Bajos"
     ],
-    "answer": 0,
-    "topic": "wc-233"
+    "answer": 0
   },
   {
     "key": "wc-234",
@@ -2669,8 +2553,7 @@
       "Diez",
       "Siete"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-237",
@@ -2682,8 +2565,7 @@
       "Emiliano Martínez",
       "Gerónimo Rulli"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-238",
@@ -2695,8 +2577,7 @@
       "Dos",
       "Tres"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-241",
@@ -2732,8 +2613,7 @@
       "Dos",
       "Tres"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-245",
@@ -2745,8 +2625,7 @@
       "Nicolás Otamendi",
       "Gonzalo Montiel"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-246",
@@ -2782,8 +2661,7 @@
       "Dieciséis",
       "Veinte"
     ],
-    "answer": 1,
-    "topic": "wc-248"
+    "answer": 1
   },
   {
     "key": "wc-249",
@@ -2860,7 +2738,7 @@
   {
     "key": "wc-255",
     "category": "upsets",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección eliminó a Brasil en los cuartos de final del Mundial 2022?",
     "options": [
       "Países Bajos",
@@ -2872,15 +2750,14 @@
   {
     "key": "wc-256",
     "category": "upsets",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección eliminó a España en octavos del Mundial 2022?",
     "options": [
       "Marruecos",
       "Japón",
       "Suiza"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-257",
@@ -2892,8 +2769,7 @@
       "Gabriel Batistuta",
       "Diego Maradona"
     ],
-    "answer": 0,
-    "topic": "wc-070"
+    "answer": 0
   },
   {
     "key": "wc-258",
@@ -2929,21 +2805,19 @@
       "Alessandro Del Piero",
       "Fabio Grosso"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-261",
     "category": "trivia",
-    "difficulty": "medium",
-    "prompt": "El balón \"Trionda\" del Mundial 2026 significa \"tres olas\". ¿A qué hace referencia?",
+    "difficulty": "easy",
+    "prompt": "¿Qué representan las tres olas del balón Trionda, del Mundial 2026?",
     "options": [
-      "A los tres países anfitriones",
-      "A los tres continentes",
-      "A las tres finales previas"
+      "Los tres países anfitriones",
+      "Tres continentes",
+      "Tres finales anteriores"
     ],
-    "answer": 0,
-    "topic": "wc-223"
+    "answer": 0
   },
   {
     "key": "wc-262",
@@ -2955,34 +2829,31 @@
       "MetLife Stadium",
       "SoFi Stadium"
     ],
-    "answer": 1,
-    "topic": "wc-157"
+    "answer": 1
   },
   {
     "key": "wc-263",
     "category": "hosts",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿En qué estadio se jugó el partido inaugural del Mundial 2026?",
     "options": [
       "Estadio Azteca",
       "Estadio BBVA",
       "MetLife Stadium"
     ],
-    "answer": 0,
-    "topic": "wc-157"
+    "answer": 0
   },
   {
     "key": "wc-264",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién dirigió a España campeona del Mundial 2010?",
     "options": [
       "Luis Aragonés",
       "Luis Enrique",
       "Vicente del Bosque"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-265",
@@ -2994,8 +2865,7 @@
       "Raphaël Varane",
       "Hugo Lloris"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-266",
@@ -3007,8 +2877,7 @@
       "Túnez",
       "Egipto"
     ],
-    "answer": 2,
-    "topic": "wc-266"
+    "answer": 2
   },
   {
     "key": "wc-267",
@@ -3056,8 +2925,7 @@
       "Dos",
       "Tres"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-271",
@@ -3093,8 +2961,7 @@
       "Julián Álvarez",
       "Olivier Giroud"
     ],
-    "answer": 0,
-    "topic": "wc-273"
+    "answer": 0
   },
   {
     "key": "wc-274",
@@ -3123,7 +2990,7 @@
   {
     "key": "wc-276",
     "category": "players_records",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué arquero fue capitán y campeón del mundo a los 40 años, en 1982?",
     "options": [
       "Gianluigi Buffon",
@@ -3142,13 +3009,12 @@
       "Alemania Federal",
       "Argentina"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-278",
     "category": "players_records",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Quién diseñó el actual trofeo de la Copa del Mundo de la FIFA?",
     "options": [
       "Abel Lafleur",
@@ -3179,8 +3045,7 @@
       "Roberto Mancini",
       "Carlos Queiroz"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-283",
@@ -3216,8 +3081,7 @@
       "Zakumi",
       "Fuleco"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-286",
@@ -3229,8 +3093,7 @@
       "Ciao",
       "Footix"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-287",
@@ -3259,7 +3122,7 @@
   {
     "key": "wc-289",
     "category": "champions",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Cuál fue el marcador de la final del Mundial 1986?",
     "options": [
       "3-2",
@@ -3271,15 +3134,14 @@
   {
     "key": "wc-290",
     "category": "champions",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Cuál fue el marcador de la final del Mundial 1990?",
     "options": [
       "1-0",
       "2-0",
       "1-1"
     ],
-    "answer": 0,
-    "topic": "wc-290"
+    "answer": 0
   },
   {
     "key": "wc-291",
@@ -3296,33 +3158,31 @@
   {
     "key": "wc-292",
     "category": "hosts",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "De los tres anfitriones del Mundial 2026, ¿cuál nunca había organizado un Mundial masculino?",
     "options": [
       "Canadá",
       "México",
       "Estados Unidos"
     ],
-    "answer": 0,
-    "topic": "wc-230"
+    "answer": 0
   },
   {
     "key": "wc-293",
     "category": "trivia",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Cómo se llamó la mascota del Mundial 2018 en Rusia?",
     "options": [
       "La'eeb",
       "Zabivaka",
       "Fuleco"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-294",
     "category": "upsets",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué selección eliminó a Portugal de Cristiano Ronaldo en los cuartos del Mundial 2022?",
     "options": [
       "Suiza",
@@ -3353,13 +3213,12 @@
       "Zakumi",
       "Gauchito"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-298",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿En qué año ganó Argentina su primer título mundial?",
     "options": [
       "1986",
@@ -3395,15 +3254,14 @@
   {
     "key": "wc-301",
     "category": "trivia",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Cómo se llamó la mascota del Mundial 1982 en España?",
     "options": [
       "Naranjito",
       "Juanito",
       "Pique"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-303",
@@ -3444,15 +3302,14 @@
   {
     "key": "wc-306",
     "category": "players_records",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Quién dirigió a Italia campeona del Mundial 2006?",
     "options": [
       "Cesare Maldini",
       "Roberto Mancini",
       "Marcello Lippi"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-307",
@@ -3469,7 +3326,7 @@
   {
     "key": "wc-308",
     "category": "records",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "Antes de 2026, ¿cuántos países como máximo habían organizado juntos un mismo Mundial?",
     "options": [
       "Dos",
@@ -3493,28 +3350,26 @@
   {
     "key": "wc-310",
     "category": "upsets",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué campeona defensora quedó eliminada en la primera ronda del Mundial 2002?",
     "options": [
       "Francia",
       "Italia",
       "Brasil"
     ],
-    "answer": 0,
-    "topic": "wc-310"
+    "answer": 0
   },
   {
     "key": "wc-312",
     "category": "upsets",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué selección goleó 5-1 a España, campeona defensora, en el Mundial 2014?",
     "options": [
       "Chile",
       "Australia",
       "Países Bajos"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-313",
@@ -3538,8 +3393,7 @@
       "Ocho",
       "Seis"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-317",
@@ -3556,20 +3410,19 @@
   {
     "key": "wc-318",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién marcó el segundo gol de Argentina (el 2-0) en la final del Mundial 2022?",
     "options": [
       "Ángel Di María",
       "Julián Álvarez",
       "Lautaro Martínez"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-319",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién ganó el premio al mejor jugador joven del Mundial 2022?",
     "options": [
       "Jude Bellingham",
@@ -3654,7 +3507,7 @@
     "key": "wc-327",
     "category": "trivia",
     "difficulty": "hard",
-    "prompt": "¿Qué selección clasificada no jugó el Mundial 1938 por haber sido anexada por Alemania?",
+    "prompt": "¿Qué selección clasificada no jugó el Mundial 1938 porque su país había sido anexado meses antes?",
     "options": [
       "Austria",
       "Checoslovaquia",
@@ -3665,7 +3518,7 @@
   {
     "key": "wc-328",
     "category": "upsets",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "En la fase de grupos de 1954, Hungría goleó a Alemania Federal. ¿Por cuánto?",
     "options": [
       "8-3",
@@ -3689,7 +3542,7 @@
   {
     "key": "wc-330",
     "category": "scorers",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿Contra qué selección hizo Pelé un hat-trick en la semifinal de 1958?",
     "options": [
       "Suecia",
@@ -3744,8 +3597,7 @@
       "Cuatro",
       "Seis"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-336",
@@ -3775,11 +3627,11 @@
     "key": "wc-338",
     "category": "trivia",
     "difficulty": "easy",
-    "prompt": "¿Cómo se apoda a la selección de Países Bajos por su color?",
+    "prompt": "¿Cómo le dicen a la selección de Países Bajos?",
     "options": [
       "La Roja",
       "La Albiceleste",
-      "La Oranje (Naranja)"
+      "La Oranje"
     ],
     "answer": 2
   },
@@ -3841,8 +3693,7 @@
       "México",
       "Canadá"
     ],
-    "answer": 0,
-    "topic": "wc-157"
+    "answer": 0
   },
   {
     "key": "wc-345",
@@ -3854,8 +3705,7 @@
       "Italia",
       "España"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-346",
@@ -3867,8 +3717,7 @@
       "Alemania",
       "Austria"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-351",
@@ -3969,7 +3818,7 @@
   {
     "key": "wc-362",
     "category": "trivia",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué arquero hizo la famosa atajada a un cabezazo de Pelé en el Mundial 1970?",
     "options": [
       "Dino Zoff",
@@ -4000,8 +3849,7 @@
       "Carlos Alberto",
       "Pelé"
     ],
-    "answer": 2,
-    "topic": "wc-141"
+    "answer": 2
   },
   {
     "key": "wc-365",
@@ -4018,15 +3866,14 @@
   {
     "key": "wc-368",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Por cuánto le ganó Argentina a Perú en la segunda fase del Mundial 1978?",
     "options": [
       "4-0",
       "3-1",
       "6-0"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-369",
@@ -4055,7 +3902,7 @@
   {
     "key": "wc-371",
     "category": "hosts",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿Cuántas ciudades de Estados Unidos fueron sede del Mundial 2026?",
     "options": [
       "Diez",
@@ -4074,8 +3921,7 @@
       "Cuatro",
       "Tres"
     ],
-    "answer": 2,
-    "topic": "wc-248"
+    "answer": 2
   },
   {
     "key": "wc-373",
@@ -4087,8 +3933,7 @@
       "Dos",
       "Una"
     ],
-    "answer": 1,
-    "topic": "wc-248"
+    "answer": 1
   },
   {
     "key": "wc-374",
@@ -4105,15 +3950,14 @@
   {
     "key": "wc-375",
     "category": "hosts",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "Además de la capital y Monterrey, ¿qué ciudad mexicana fue sede del Mundial 2026?",
     "options": [
       "Puebla",
       "Cancún",
       "Guadalajara"
     ],
-    "answer": 2,
-    "topic": "wc-116"
+    "answer": 2
   },
   {
     "key": "wc-376",
@@ -4137,8 +3981,7 @@
       "Marruecos",
       "Francia"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-382",
@@ -4150,13 +3993,12 @@
       "Napoli",
       "Boca Juniors"
     ],
-    "answer": 1,
-    "topic": "wc-382"
+    "answer": 1
   },
   {
     "key": "wc-383",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué colombiano de melena rubia es apodado \"El Pibe\"?",
     "options": [
       "Carlos Valderrama",
@@ -4175,8 +4017,7 @@
       "Inglaterra",
       "Italia"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-385",
@@ -4260,14 +4101,13 @@
       "Liverpool",
       "Londres"
     ],
-    "answer": 2,
-    "topic": "wc-391"
+    "answer": 2
   },
   {
     "key": "wc-392",
     "category": "players_records",
-    "difficulty": "medium",
-    "prompt": "¿Qué delantero es la mayor figura histórica de Suecia, activo entre 2000 y 2010?",
+    "difficulty": "easy",
+    "prompt": "¿Qué delantero es el máximo goleador histórico de la selección de Suecia?",
     "options": [
       "Zlatan Ibrahimović",
       "Henrik Larsson",
@@ -4297,8 +4137,7 @@
       "Egipto",
       "Argelia"
     ],
-    "answer": 0,
-    "topic": "wc-266"
+    "answer": 0
   },
   {
     "key": "wc-395",
@@ -4322,14 +4161,13 @@
       "Inglaterra",
       "España"
     ],
-    "answer": 1,
-    "topic": "wc-396"
+    "answer": 1
   },
   {
     "key": "wc-397",
     "category": "champions",
-    "difficulty": "medium",
-    "prompt": "¿Qué puesto obtuvo Portugal en el Mundial 1966, su mejor histórico hasta entonces?",
+    "difficulty": "hard",
+    "prompt": "¿En qué puesto terminó Portugal en el Mundial 1966?",
     "options": [
       "Cuarto",
       "Subcampeón",
@@ -4340,7 +4178,7 @@
   {
     "key": "wc-398",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué búlgaro ganó el Balón de Oro de Europa en 1994, año de su gran Mundial?",
     "options": [
       "Krasimir Balakov",
@@ -4359,13 +4197,12 @@
       "Francia",
       "Croacia"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-400",
     "category": "hosts",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "Por ser anfitrionas, ¿cuántas selecciones de la CONCACAF tuvieron plaza asegurada en 2026?",
     "options": [
       "Tres",
@@ -4377,20 +4214,19 @@
   {
     "key": "wc-401",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué brasileño apodado \"El Fenómeno\" fue goleador del Mundial 2002?",
     "options": [
       "Ronaldo Nazário",
       "Ronaldinho",
       "Rivaldo"
     ],
-    "answer": 0,
-    "topic": "wc-053"
+    "answer": 0
   },
   {
     "key": "wc-402",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué arquero soviético es apodado \"La Araña Negra\"?",
     "options": [
       "Rinat Dasáyev",
@@ -4402,15 +4238,14 @@
   {
     "key": "wc-403",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección perdió la final del primer Mundial, en 1930, ante Uruguay?",
     "options": [
       "Brasil",
       "Argentina",
       "Chile"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-404",
@@ -4427,7 +4262,7 @@
   {
     "key": "wc-405",
     "category": "hosts",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Cuál fue el primer Mundial organizado por dos países?",
     "options": [
       "Alemania 2006",
@@ -4439,7 +4274,7 @@
   {
     "key": "wc-406",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué croata fue el cerebro del subcampeonato de 2018 y jugó otra vez en 2022?",
     "options": [
       "Ivan Rakitić",
@@ -4463,7 +4298,7 @@
   {
     "key": "wc-408",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué colombiano fue la revelación goleadora del Mundial 2014?",
     "options": [
       "Radamel Falcao",
@@ -4475,7 +4310,7 @@
   {
     "key": "wc-409",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué arquero fue la gran figura de Costa Rica en el Mundial 2014?",
     "options": [
       "Keylor Navas",
@@ -4499,7 +4334,7 @@
   {
     "key": "wc-415",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué francés apodado \"Le Roi\" fue figura y dos veces semifinalista en los años 80?",
     "options": [
       "Zinedine Zidane",
@@ -4523,20 +4358,19 @@
   {
     "key": "wc-417",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿En qué club jugaba Lionel Messi cuando ganó el Mundial 2022?",
     "options": [
       "Paris Saint-Germain",
       "FC Barcelona",
       "Inter Miami"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-418",
     "category": "upsets",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "En 2002, ¿qué coanfitrión asiático llegó hasta las semifinales?",
     "options": [
       "República de Corea",
@@ -4548,15 +4382,14 @@
   {
     "key": "wc-419",
     "category": "scorers",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Quién encabezó la tabla de goleadores del Mundial 1962 en Chile?",
     "options": [
       "Varios empatados con cuatro goles",
       "Pelé",
       "Amarildo"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-420",
@@ -4568,8 +4401,7 @@
       "Peter Shilton",
       "Ray Clemence"
     ],
-    "answer": 0,
-    "topic": "wc-026"
+    "answer": 0
   },
   {
     "key": "wc-421",
@@ -4586,33 +4418,31 @@
   {
     "key": "wc-422",
     "category": "upsets",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Quién marcó el gol con que Corea del Norte eliminó a Italia en 1966?",
     "options": [
       "Pak Doo-ik",
       "Li Dong-woon",
       "Yang Sung-kook"
     ],
-    "answer": 0,
-    "topic": "wc-087"
+    "answer": 0
   },
   {
     "key": "wc-423",
     "category": "players_records",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Quién fue goleador y mejor jugador de Italia campeona en 1982?",
     "options": [
       "Paolo Rossi",
       "Marco Tardelli",
       "Bruno Conti"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-424",
     "category": "players_records",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué arquero paraguayo es famoso por marcar goles de tiro libre y penal?",
     "options": [
       "Justo Villar",
@@ -4624,7 +4454,7 @@
   {
     "key": "wc-425",
     "category": "records",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Quién fue el primer futbolista expulsado con tarjeta roja en un Mundial, en 1974?",
     "options": [
       "Carlos Caszely",
@@ -4655,8 +4485,7 @@
       "Alemania",
       "Países Bajos"
     ],
-    "answer": 1,
-    "topic": "wc-427"
+    "answer": 1
   },
   {
     "key": "wc-428",
@@ -4668,8 +4497,7 @@
       "Alemania",
       "Francia"
     ],
-    "answer": 1,
-    "topic": "wc-427"
+    "answer": 1
   },
   {
     "key": "wc-429",
@@ -4686,7 +4514,7 @@
   {
     "key": "wc-430",
     "category": "players_records",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué arquero mexicano fue figura en los Mundiales 2014, 2018 y 2022?",
     "options": [
       "Jorge Campos",
@@ -4698,7 +4526,7 @@
   {
     "key": "wc-431",
     "category": "upsets",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué selección asiática llegó a octavos en 1994, con un recordado gol de Al-Owairan?",
     "options": [
       "Corea del Sur",
@@ -4710,7 +4538,7 @@
   {
     "key": "wc-432",
     "category": "players_records",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Qué neerlandés fue el goleador del subcampeón de 1978?",
     "options": [
       "Ruud Krol",
@@ -4722,7 +4550,7 @@
   {
     "key": "wc-433",
     "category": "hosts",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué país fue el primero de Norteamérica en organizar un Mundial?",
     "options": [
       "Estados Unidos",
@@ -4753,13 +4581,12 @@
       "Bélgica",
       "Croacia"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-436",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué arquero argentino atajó penales claves en las tandas del Mundial 1990?",
     "options": [
       "Sergio Goycochea",
@@ -4778,8 +4605,7 @@
       "Inglaterra",
       "Rusia"
     ],
-    "answer": 1,
-    "topic": "wc-437"
+    "answer": 1
   },
   {
     "key": "wc-438",
@@ -4803,13 +4629,12 @@
       "Mohammed Al-Owais",
       "Salem Al-Dawsari"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-440",
     "category": "records",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Quién superó a Gary Lineker como máximo goleador de Inglaterra en Mundiales?",
     "options": [
       "Harry Kane",
@@ -4828,8 +4653,7 @@
       "Paul Breitner",
       "Berti Vogts"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-442",
@@ -4846,8 +4670,8 @@
   {
     "key": "wc-443",
     "category": "players_records",
-    "difficulty": "hard",
-    "prompt": "¿Qué uruguayo fue la gran figura ofensiva del título de 1950?",
+    "difficulty": "very_hard",
+    "prompt": "¿Quién hizo el primer gol de Uruguay en el partido decisivo de 1950 ante Brasil?",
     "options": [
       "Juan Alberto Schiaffino",
       "Alcides Ghiggia",
@@ -4870,15 +4694,14 @@
   {
     "key": "wc-445",
     "category": "upsets",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué selección eliminó a Argentina por penales en los cuartos de final del Mundial 2006?",
     "options": [
       "Italia",
       "Alemania",
       "Portugal"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-446",
@@ -4895,33 +4718,31 @@
   {
     "key": "wc-447",
     "category": "champions",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Qué selección terminó tercera en el Mundial 1958?",
     "options": [
       "Suecia",
       "Francia",
       "Alemania Federal"
     ],
-    "answer": 1,
-    "topic": "wc-447"
+    "answer": 1
   },
   {
     "key": "wc-448",
     "category": "champions",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Qué selección terminó tercera en el Mundial 1974?",
     "options": [
       "Alemania Federal",
       "Polonia",
       "Países Bajos"
     ],
-    "answer": 1,
-    "topic": "wc-448"
+    "answer": 1
   },
   {
     "key": "wc-449",
     "category": "champions",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Qué selección terminó tercera en el Mundial 1962?",
     "options": [
       "Chile",
@@ -4940,52 +4761,48 @@
       "1966",
       "1974"
     ],
-    "answer": 0,
-    "topic": "wc-213"
+    "answer": 0
   },
   {
     "key": "wc-451",
     "category": "champions",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Qué selección terminó tercera en el Mundial 1982?",
     "options": [
       "Polonia",
       "Francia",
       "Italia"
     ],
-    "answer": 0,
-    "topic": "wc-448"
+    "answer": 0
   },
   {
     "key": "wc-452",
     "category": "champions",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Qué selección terminó tercera en el Mundial 1986?",
     "options": [
       "Francia",
       "Bélgica",
       "Alemania Federal"
     ],
-    "answer": 0,
-    "topic": "wc-447"
+    "answer": 0
   },
   {
     "key": "wc-453",
     "category": "upsets",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué debutante africano venció a Argentina campeona en el inaugural de 1990?",
     "options": [
       "Camerún",
       "Egipto",
       "Nigeria"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-454",
     "category": "champions",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Qué selección europea fue semifinalista en el Mundial de 1930?",
     "options": [
       "Rumania",
@@ -4997,11 +4814,11 @@
   {
     "key": "wc-455",
     "category": "players_records",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué arquero francés ganó el premio al mejor portero del Mundial 1998?",
     "options": [
-      "José Luis Chilavert",
-      "Carlos Roa",
+      "Bernard Lama",
+      "Lionel Charbonnier",
       "Fabien Barthez"
     ],
     "answer": 2
@@ -5009,20 +4826,19 @@
   {
     "key": "wc-456",
     "category": "champions",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Qué selección terminó tercera en el Mundial 1938?",
     "options": [
       "Suecia",
       "Brasil",
       "Hungría"
     ],
-    "answer": 1,
-    "topic": "wc-456"
+    "answer": 1
   },
   {
     "key": "wc-457",
     "category": "champions",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Qué selección terminó tercera en el Mundial 1970?",
     "options": [
       "Alemania Federal",
@@ -5034,15 +4850,14 @@
   {
     "key": "wc-458",
     "category": "champions",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Qué selección terminó cuarta en el Mundial 1970?",
     "options": [
       "Italia",
       "Uruguay",
       "Brasil"
     ],
-    "answer": 1,
-    "topic": "wc-458"
+    "answer": 1
   },
   {
     "key": "wc-459",
@@ -5078,21 +4893,19 @@
       "Alemania",
       "Países Bajos"
     ],
-    "answer": 0,
-    "topic": "wc-458"
+    "answer": 0
   },
   {
     "key": "wc-462",
     "category": "champions",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Qué selección terminó tercera en el Mundial 1934?",
     "options": [
       "Alemania",
       "Italia",
       "Austria"
     ],
-    "answer": 0,
-    "topic": "wc-427"
+    "answer": 0
   },
   {
     "key": "wc-463",
@@ -5110,14 +4923,13 @@
     "key": "wc-464",
     "category": "upsets",
     "difficulty": "medium",
-    "prompt": "¿Qué selección le ganó 1-0 a Italia y la eliminó en la fase de grupos de Brasil 2014?",
+    "prompt": "¿Qué selección eliminó a Italia en la última fecha del grupo en Brasil 2014?",
     "options": [
       "Costa Rica",
       "Inglaterra",
       "Uruguay"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-465",
@@ -5129,8 +4941,7 @@
       "Italia",
       "Austria"
     ],
-    "answer": 0,
-    "topic": "wc-456"
+    "answer": 0
   },
   {
     "key": "wc-466",
@@ -5142,21 +4953,19 @@
       "Chile",
       "Yugoslavia"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-467",
     "category": "records",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Cuántos partidos disputó Lothar Matthäus en Mundiales, récord histórico hasta Messi?",
     "options": [
       "Veintitrés",
       "Veintiuno",
       "Veinticinco"
     ],
-    "answer": 2,
-    "topic": "wc-071"
+    "answer": 2
   },
   {
     "key": "wc-468",
@@ -5168,13 +4977,12 @@
       "Juventus",
       "Benfica"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-469",
     "category": "players_records",
-    "difficulty": "very_hard",
+    "difficulty": "medium",
     "prompt": "¿Qué arquero soviético es el único portero que ganó el Balón de Oro de France Football, en 1963?",
     "options": [
       "Lev Yashin",
@@ -5205,21 +5013,19 @@
       "Walter Bahr",
       "Frank Borghi"
     ],
-    "answer": 0,
-    "topic": "wc-396"
+    "answer": 0
   },
   {
     "key": "wc-472",
     "category": "players_records",
-    "difficulty": "very_hard",
+    "difficulty": "medium",
     "prompt": "¿Qué alemán marcó goles en cuatro Mundiales distintos (2002, 2006, 2010 y 2014)?",
     "options": [
       "Miroslav Klose",
       "Lukas Podolski",
       "Thomas Müller"
     ],
-    "answer": 0,
-    "topic": "wc-1084"
+    "answer": 0
   },
   {
     "key": "wc-473",
@@ -5243,8 +5049,7 @@
       "Barcelona",
       "Inter de Milán"
     ],
-    "answer": 2,
-    "topic": "wc-053"
+    "answer": 2
   },
   {
     "key": "wc-475",
@@ -5256,8 +5061,7 @@
       "Vittorio Pozzo",
       "Ferruccio Valcareggi"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-476",
@@ -5281,8 +5085,7 @@
       "Mário Coluna",
       "Eusébio"
     ],
-    "answer": 2,
-    "topic": "wc-087"
+    "answer": 2
   },
   {
     "key": "wc-478",
@@ -5299,15 +5102,14 @@
   {
     "key": "wc-479",
     "category": "players_records",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿En qué club jugaba Kylian Mbappé cuando ganó el Mundial 2018?",
     "options": [
       "Real Madrid",
       "Paris Saint-Germain",
       "Mónaco"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-480",
@@ -5324,7 +5126,7 @@
   {
     "key": "wc-481",
     "category": "players_records",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué alemán ganó el Mundial como jugador (1974) y como director técnico (1990)?",
     "options": [
       "Franz Beckenbauer",
@@ -5355,13 +5157,12 @@
       "Suecia",
       "Brasil"
     ],
-    "answer": 0,
-    "topic": "wc-111"
+    "answer": 0
   },
   {
     "key": "wc-484",
     "category": "players_records",
-    "difficulty": "very_hard",
+    "difficulty": "medium",
     "prompt": "¿Qué portero colombiano hizo la famosa jugada del \"escorpión\" en Wembley, en 1995?",
     "options": [
       "Óscar Córdoba",
@@ -5385,28 +5186,26 @@
   {
     "key": "wc-486",
     "category": "records",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Qué país fue el primero en organizar dos Mundiales, con 1970 y 1986?",
     "options": [
       "Italia",
       "Francia",
       "México"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-487",
     "category": "players_records",
-    "difficulty": "very_hard",
+    "difficulty": "medium",
     "prompt": "¿En qué club jugaba Andrés Iniesta cuando marcó el gol del título en 2010?",
     "options": [
       "Valencia",
       "FC Barcelona",
       "Villarreal"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-488",
@@ -5435,15 +5234,14 @@
   {
     "key": "wc-490",
     "category": "players_records",
-    "difficulty": "very_hard",
+    "difficulty": "hard",
     "prompt": "¿Quién fue el arquero campeón con Argentina en el Mundial 1978?",
     "options": [
       "Ubaldo Fillol",
       "Amadeo Carrizo",
       "Sergio Goycochea"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-491",
@@ -5455,8 +5253,7 @@
       "Roma",
       "Juventus"
     ],
-    "answer": 2,
-    "topic": "wc-062"
+    "answer": 2
   },
   {
     "key": "wc-492",
@@ -5485,15 +5282,14 @@
   {
     "key": "wc-494",
     "category": "records",
-    "difficulty": "very_hard",
+    "difficulty": "medium",
     "prompt": "¿Contra qué selección marcó Geoff Hurst su triplete en la final de 1966?",
     "options": [
       "Portugal",
       "Argentina",
       "Alemania Federal"
     ],
-    "answer": 2,
-    "topic": "wc-026"
+    "answer": 2
   },
   {
     "key": "wc-495",
@@ -5505,8 +5301,7 @@
       "Bobby Charlton",
       "Gordon Banks"
     ],
-    "answer": 0,
-    "topic": "wc-026"
+    "answer": 0
   },
   {
     "key": "wc-496",
@@ -5518,21 +5313,19 @@
       "River Plate",
       "Valencia"
     ],
-    "answer": 2,
-    "topic": "wc-031"
+    "answer": 2
   },
   {
     "key": "wc-497",
     "category": "upsets",
-    "difficulty": "very_hard",
-    "prompt": "En 1990, ¿qué selección eliminó a Brasil en octavos con gol de Caniggia?",
+    "difficulty": "medium",
+    "prompt": "¿Qué selección eliminó a Brasil en los octavos del Mundial 1990?",
     "options": [
       "Países Bajos",
       "Argentina",
       "Yugoslavia"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-498",
@@ -5544,8 +5337,7 @@
       "Schalke",
       "Bayern Múnich"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-499",
@@ -5557,8 +5349,7 @@
       "Bordeaux",
       "Real Madrid"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-500",
@@ -5594,8 +5385,7 @@
       "Francia",
       "Inglaterra"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-503",
@@ -5619,8 +5409,7 @@
       "Argentina",
       "Francia"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-505",
@@ -5632,8 +5421,7 @@
       "Italia",
       "Polonia"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-506",
@@ -5681,8 +5469,7 @@
       "El Salvador",
       "Bélgica"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-510",
@@ -5742,8 +5529,7 @@
       "Erling Haaland",
       "Kylian Mbappé"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-515",
@@ -5760,7 +5546,7 @@
   {
     "key": "wc-516",
     "category": "scorers",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Quién convirtió el segundo gol de la final del Mundial 1986, a los diez minutos del segundo tiempo?",
     "options": [
       "Jorge Burruchaga",
@@ -5772,7 +5558,7 @@
   {
     "key": "wc-517",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Cómo se definió la final del Mundial 2026?",
     "options": [
       "2-1 en el tiempo regular",
@@ -5784,7 +5570,7 @@
   {
     "key": "wc-518",
     "category": "hosts",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿En qué ciudad, donde Maradona jugaba en su club, se jugó una semifinal del Mundial 1990?",
     "options": [
       "Roma",
@@ -5856,7 +5642,7 @@
   {
     "key": "wc-525",
     "category": "upsets",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Por cuánto goleó Croacia a Alemania en los cuartos de final de 1998?",
     "options": [
       "3-0",
@@ -5892,7 +5678,7 @@
   {
     "key": "wc-528",
     "category": "scorers",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué joven inglés hizo un golazo individual ante Argentina en el Mundial 1998?",
     "options": [
       "Teddy Sheringham",
@@ -5904,7 +5690,7 @@
   {
     "key": "wc-529",
     "category": "trivia",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué brasileño sufrió una convulsión horas antes de la final de 1998 y aun así jugó?",
     "options": [
       "Rivaldo",
@@ -5923,8 +5709,7 @@
       "Julián Álvarez",
       "Ferran Torres"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-531",
@@ -6037,7 +5822,7 @@
   {
     "key": "wc-541",
     "category": "records",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Qué selección quedó eliminada en 2006 sin recibir goles en todo el torneo?",
     "options": [
       "Ucrania",
@@ -6068,8 +5853,7 @@
       "Suiza",
       "Honduras"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-544",
@@ -6086,15 +5870,14 @@
   {
     "key": "wc-545",
     "category": "upsets",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿A qué selección eliminó Argentina en los octavos de 2010, con un gol de Tevez en offside?",
     "options": [
       "México",
       "Nigeria",
       "Grecia"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-546",
@@ -6147,7 +5930,7 @@
   {
     "key": "wc-550",
     "category": "scorers",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué neerlandés hizo un recordado gol 'de palomita' ante España en 2014?",
     "options": [
       "Robin van Persie",
@@ -6190,8 +5973,7 @@
       "Gonzalo Higuaín",
       "Lionel Messi"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-559",
@@ -6220,7 +6002,7 @@
   {
     "key": "wc-561",
     "category": "scorers",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿A qué selección le hizo un colombiano una famosa volea en los octavos de 2014?",
     "options": [
       "Japón",
@@ -6232,7 +6014,7 @@
   {
     "key": "wc-562",
     "category": "trivia",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué colombiano lesionó a Neymar en los cuartos de 2014, dejándolo afuera del Mundial?",
     "options": [
       "Mario Yepes",
@@ -6256,7 +6038,7 @@
   {
     "key": "wc-564",
     "category": "scorers",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Contra qué selección hizo Cristiano Ronaldo un hat-trick en un 3-3 en 2018?",
     "options": [
       "Marruecos",
@@ -6275,8 +6057,7 @@
       "0-1",
       "0-3"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-569",
@@ -6312,8 +6093,7 @@
       "Suiza",
       "Rusia"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-575",
@@ -6325,8 +6105,7 @@
       "Túnez",
       "Panamá"
     ],
-    "answer": 0,
-    "topic": "wc-1014"
+    "answer": 0
   },
   {
     "key": "wc-576",
@@ -6434,13 +6213,12 @@
       "Argentina",
       "Chile"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-587",
     "category": "upsets",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿En qué Mundial quedó Argentina eliminada en la fase de grupos, dirigida por Marcelo Bielsa?",
     "options": [
       "Corea-Japón 2002",
@@ -6476,7 +6254,7 @@
   {
     "key": "wc-594",
     "category": "trivia",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿A quién le tapó el \"Dibu\" Martínez el mano a mano del último minuto en la final de 2022?",
     "options": [
       "Kylian Mbappé",
@@ -6488,7 +6266,7 @@
   {
     "key": "wc-595",
     "category": "upsets",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección eliminó a Italia en octavos de Corea-Japón 2002 con un gol de oro?",
     "options": [
       "Japón",
@@ -6507,8 +6285,7 @@
       "Soccer City",
       "Loftus Versfeld"
     ],
-    "answer": 1,
-    "topic": "wc-134"
+    "answer": 1
   },
   {
     "key": "wc-597",
@@ -6526,7 +6303,7 @@
     "key": "wc-601",
     "category": "champions",
     "difficulty": "hard",
-    "prompt": "¿Quién hizo el primer gol en contra de la historia de las finales, en 2018?",
+    "prompt": "¿Quién hizo en 2018 el primer gol en contra en una final del Mundial?",
     "options": [
       "Ivan Perišić",
       "Mario Mandžukić",
@@ -6568,8 +6345,7 @@
       "Australia",
       "Dinamarca"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-605",
@@ -6581,8 +6357,7 @@
       "Croacia",
       "Portugal"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-606",
@@ -6618,8 +6393,7 @@
       "Tres",
       "Dos"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-609",
@@ -6631,8 +6405,7 @@
       "Australia",
       "México"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-610",
@@ -6644,8 +6417,7 @@
       "Julián Álvarez",
       "Rodrigo De Paul"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-611",
@@ -6657,8 +6429,7 @@
       "Lionel Messi",
       "Alexis Mac Allister"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-612",
@@ -6706,13 +6477,12 @@
       "Túnez",
       "Argelia"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-616",
     "category": "scorers",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué brasileño hizo un golazo de tijera ante Serbia en Qatar 2022?",
     "options": [
       "Vinícius Júnior",
@@ -6731,13 +6501,12 @@
       "Cuartos de final",
       "Fase de grupos"
     ],
-    "answer": 2,
-    "topic": "wc-617"
+    "answer": 2
   },
   {
     "key": "wc-618",
     "category": "champions",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿En cuánto tiempo hizo Mbappé sus dos primeros goles en la final de 2022?",
     "options": [
       "Menos de dos minutos",
@@ -6780,21 +6549,19 @@
       "Francia",
       "Brasil"
     ],
-    "answer": 1,
-    "topic": "wc-447"
+    "answer": 0
   },
   {
     "key": "wc-622",
     "category": "upsets",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué selección eliminó por penales a Alemania en los dieciseisavos del Mundial 2026?",
     "options": [
       "Paraguay",
       "Japón",
       "Ecuador"
     ],
-    "answer": 0,
-    "topic": "wc-622"
+    "answer": 0
   },
   {
     "key": "wc-623",
@@ -6806,8 +6573,7 @@
       "Tres",
       "Cuatro"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-624",
@@ -6848,7 +6614,7 @@
   {
     "key": "wc-627",
     "category": "upsets",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿En qué instancia quedó eliminado México siete Mundiales seguidos, de 1994 a 2018?",
     "options": [
       "Octavos de final",
@@ -6867,34 +6633,31 @@
       "Gérson",
       "Carlos Alberto Torres"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-632",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Cuál fue el marcador de la final del Mundial 2014?",
     "options": [
       "2-0",
       "1-0",
       "2-1"
     ],
-    "answer": 1,
-    "topic": "wc-290"
+    "answer": 1
   },
   {
     "key": "wc-633",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Cuál fue el marcador de la final del Mundial 2018 (Francia-Croacia)?",
     "options": [
       "3-1",
       "4-2",
       "2-1"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-634",
@@ -6918,21 +6681,19 @@
       "Luiz Felipe Scolari",
       "Mário Zagallo"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-636",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién dirigió a Alemania campeona del Mundial 2014?",
     "options": [
       "Jürgen Klinsmann",
       "Hansi Flick",
       "Joachim Löw"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-637",
@@ -6944,13 +6705,12 @@
       "Roger Lemerre",
       "Aimé Jacquet"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-638",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿Cuántas plazas directas tuvo África (CAF) en el Mundial 2026?",
     "options": [
       "Nueve",
@@ -6962,7 +6722,7 @@
   {
     "key": "wc-639",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿Cuántas plazas directas tuvo Asia (AFC) en el Mundial 2026?",
     "options": [
       "Cuatro",
@@ -7005,8 +6765,7 @@
       "Sevilla",
       "Boca Juniors"
     ],
-    "answer": 0,
-    "topic": "wc-382"
+    "answer": 0
   },
   {
     "key": "wc-643",
@@ -7054,21 +6813,19 @@
       "Ghana",
       "Camerún"
     ],
-    "answer": 2,
-    "topic": "wc-617"
+    "answer": 2
   },
   {
     "key": "wc-647",
     "category": "upsets",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección eliminó a Argentina en los cuartos de final del Mundial 2010 con un 4-0?",
     "options": [
       "Brasil",
       "Alemania",
       "España"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-648",
@@ -7080,8 +6837,7 @@
       "Países Bajos",
       "Ghana"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-649",
@@ -7105,8 +6861,7 @@
       "Alessandro Altobelli",
       "Paolo Rossi"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-651",
@@ -7118,13 +6873,12 @@
       "Italia",
       "Inglaterra"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-652",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección fue subcampeona del Mundial 1986?",
     "options": [
       "Bélgica",
@@ -7148,7 +6902,7 @@
   {
     "key": "wc-654",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿Quién ganó el Balón de Oro al mejor jugador del Mundial 1990?",
     "options": [
       "Salvatore Schillaci",
@@ -7160,28 +6914,26 @@
   {
     "key": "wc-655",
     "category": "upsets",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección le ganó a Inglaterra la semifinal del Mundial 2018 en el alargue?",
     "options": [
       "Bélgica",
       "Croacia",
       "Francia"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-659",
     "category": "hosts",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué tres países serán las sedes principales del Mundial 2030?",
     "options": [
       "España, Portugal y Marruecos",
       "Italia, Francia y Suiza",
       "Inglaterra, Irlanda y Gales"
     ],
-    "answer": 0,
-    "topic": "wc-659"
+    "answer": 0
   },
   {
     "key": "wc-660",
@@ -7217,8 +6969,7 @@
       "Marruecos",
       "Croacia"
     ],
-    "answer": 2,
-    "topic": "wc-233"
+    "answer": 2
   },
   {
     "key": "wc-663",
@@ -7230,8 +6981,7 @@
       "Seis",
       "Ocho"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-664",
@@ -7243,8 +6993,7 @@
       "Tres",
       "Dos"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-665",
@@ -7256,8 +7005,7 @@
       "Dos",
       "Uno"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-666",
@@ -7274,7 +7022,7 @@
   {
     "key": "wc-667",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién dirigió a Inglaterra, semifinalista del Mundial 2018?",
     "options": [
       "Roy Hodgson",
@@ -7286,7 +7034,7 @@
   {
     "key": "wc-668",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿Quién dirigió a Países Bajos al subcampeonato del Mundial 2010?",
     "options": [
       "Louis van Gaal",
@@ -7305,8 +7053,7 @@
       "Helmut Schön",
       "Franz Beckenbauer"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-670",
@@ -7318,21 +7065,19 @@
       "Marcello Lippi",
       "Arrigo Sacchi"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-671",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿En qué club jugaba Cafú cuando ganó su primer Mundial en 1994?",
     "options": [
       "Roma",
       "São Paulo",
       "Real Madrid"
     ],
-    "answer": 1,
-    "topic": "wc-082"
+    "answer": 1
   },
   {
     "key": "wc-672",
@@ -7340,12 +7085,11 @@
     "difficulty": "medium",
     "prompt": "¿Qué selección fue la primera en ganar cuatro Mundiales?",
     "options": [
-      "Italia (2006)",
-      "Brasil (1994)",
-      "Alemania (2014)"
+      "Italia",
+      "Brasil",
+      "Alemania"
     ],
-    "answer": 1,
-    "topic": "wc-672"
+    "answer": 1
   },
   {
     "key": "wc-673",
@@ -7357,8 +7101,7 @@
       "Brasil",
       "Italia"
     ],
-    "answer": 1,
-    "topic": "wc-672"
+    "answer": 1
   },
   {
     "key": "wc-674",
@@ -7435,15 +7178,14 @@
   {
     "key": "wc-681",
     "category": "scorers",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Quién fue el goleador del Mundial 1982 en España?",
     "options": [
       "Karl-Heinz Rummenigge",
       "Paolo Rossi",
       "Zbigniew Boniek"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-682",
@@ -7460,7 +7202,7 @@
   {
     "key": "wc-683",
     "category": "records",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Cuántos goles hizo Gerd Müller en total en los Mundiales?",
     "options": [
       "12",
@@ -7496,7 +7238,7 @@
   {
     "key": "wc-686",
     "category": "hosts",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿En qué estadio se jugó la final del Mundial 2014?",
     "options": [
       "Arena Corinthians",
@@ -7508,7 +7250,7 @@
   {
     "key": "wc-687",
     "category": "hosts",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿En qué ciudad se jugó la final del Mundial 1986?",
     "options": [
       "Guadalajara",
@@ -7520,7 +7262,7 @@
   {
     "key": "wc-688",
     "category": "upsets",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué selección eliminó a España en los cuartos del Mundial 2002, por penales?",
     "options": [
       "Estados Unidos",
@@ -7544,15 +7286,14 @@
   {
     "key": "wc-690",
     "category": "records",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Cuántas finales de Mundial disputó Alemania (incluida Alemania Federal)?",
     "options": [
       "Seis",
       "Ocho",
       "Siete"
     ],
-    "answer": 1,
-    "topic": "wc-048"
+    "answer": 1
   },
   {
     "key": "wc-691",
@@ -7581,15 +7322,14 @@
   {
     "key": "wc-693",
     "category": "scorers",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Cuántos goles hizo Eusébio en el Mundial 1966, siendo el goleador?",
     "options": [
       "Seis",
       "Nueve",
       "Siete"
     ],
-    "answer": 1,
-    "topic": "wc-132"
+    "answer": 1
   },
   {
     "key": "wc-694",
@@ -7601,8 +7341,7 @@
       "Última, sin marcar goles",
       "Tercera"
     ],
-    "answer": 1,
-    "topic": "wc-310"
+    "answer": 1
   },
   {
     "key": "wc-695",
@@ -7619,7 +7358,7 @@
   {
     "key": "wc-696",
     "category": "players_records",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué arquero fue figura de Marruecos en su histórico Mundial 2022?",
     "options": [
       "Yassine Bounou",
@@ -7631,20 +7370,19 @@
   {
     "key": "wc-697",
     "category": "scorers",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Quién marcó el primer gol de Argentina (de penal) en la final del Mundial 2022?",
     "options": [
       "Ángel Di María",
       "Julián Álvarez",
       "Lionel Messi"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-698",
     "category": "upsets",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿Qué selección africana llegó por primera vez a semifinales de un Mundial, en 2022?",
     "options": [
       "Senegal",
@@ -7687,13 +7425,12 @@
       "Kylian Mbappé",
       "Rodri"
     ],
-    "answer": 2,
-    "topic": "wc-701"
+    "answer": 2
   },
   {
     "key": "wc-702",
     "category": "records",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "prompt": "¿Quién ganó el Guante de Oro al mejor arquero del Mundial 2026?",
     "options": [
       "Emiliano Martínez",
@@ -7705,7 +7442,7 @@
   {
     "key": "wc-703",
     "category": "records",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "prompt": "¿Quién fue elegido mejor jugador joven del Mundial 2026?",
     "options": [
       "Lamine Yamal",
@@ -7724,8 +7461,7 @@
       "Corea del Sur",
       "Sudáfrica"
     ],
-    "answer": 2,
-    "topic": "wc-157"
+    "answer": 2
   },
   {
     "key": "wc-705",
@@ -7737,8 +7473,7 @@
       "1-0 para Sudáfrica",
       "2-0 para México"
     ],
-    "answer": 2,
-    "topic": "wc-157"
+    "answer": 2
   },
   {
     "key": "wc-706",
@@ -7762,8 +7497,7 @@
       "Portugal",
       "Suiza"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-708",
@@ -7787,8 +7521,7 @@
       "Inglaterra",
       "España"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-710",
@@ -7800,8 +7533,7 @@
       "3-1",
       "2-0"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-711",
@@ -7813,8 +7545,7 @@
       "España",
       "Inglaterra"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-712",
@@ -7862,8 +7593,7 @@
       "Luis de la Fuente",
       "Julen Lopetegui"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-716",
@@ -7887,8 +7617,7 @@
       "Arrowhead Stadium",
       "NRG Stadium"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-718",
@@ -7900,8 +7629,7 @@
       "4-2",
       "3-1"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-719",
@@ -7925,8 +7653,7 @@
       "Brasil",
       "Francia"
     ],
-    "answer": 0,
-    "topic": "wc-116"
+    "answer": 0
   },
   {
     "key": "wc-721",
@@ -7950,8 +7677,7 @@
       "Lionel Messi",
       "Erling Haaland"
     ],
-    "answer": 1,
-    "topic": "wc-273"
+    "answer": 1
   },
   {
     "key": "wc-723",
@@ -7963,8 +7689,7 @@
       "Francia",
       "Suiza"
     ],
-    "answer": 0,
-    "topic": "wc-437"
+    "answer": 1
   },
   {
     "key": "wc-724",
@@ -7976,8 +7701,7 @@
       "Antonio Sanabria",
       "Julio Enciso"
     ],
-    "answer": 2,
-    "topic": "wc-622"
+    "answer": 2
   },
   {
     "key": "wc-725",
@@ -7989,27 +7713,25 @@
       "Orlando Gill",
       "Antony Silva"
     ],
-    "answer": 1,
-    "topic": "wc-622"
+    "answer": 1
   },
   {
     "key": "wc-726",
     "category": "hosts",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿En qué ciudad eliminó Marruecos a Países Bajos en el Mundial 2026?",
     "options": [
       "Monterrey",
       "Guadalajara",
       "Houston"
     ],
-    "answer": 0,
-    "topic": "wc-116"
+    "answer": 0
   },
   {
     "key": "wc-727",
     "category": "records",
-    "difficulty": "medium",
-    "prompt": "¿Cuántos goles promedió por partido el Mundial 2026, con 308 en 104 juegos?",
+    "difficulty": "easy",
+    "prompt": "¿Cuántos goles por partido promedió el Mundial 2026?",
     "options": [
       "Casi dos",
       "Casi cuatro",
@@ -8027,8 +7749,7 @@
       "Alemania Federal",
       "Polonia"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-729",
@@ -8040,8 +7761,7 @@
       "Alemania Federal",
       "Uruguay"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-730",
@@ -8053,8 +7773,7 @@
       "Austria",
       "Checoslovaquia"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-731",
@@ -8066,8 +7785,7 @@
       "Yugoslavia",
       "Rumania"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-732",
@@ -8079,8 +7797,7 @@
       "Bélgica",
       "Bulgaria"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-733",
@@ -8092,8 +7809,7 @@
       "Italia",
       "Croacia"
     ],
-    "answer": 2,
-    "topic": "wc-733"
+    "answer": 2
   },
   {
     "key": "wc-734",
@@ -8105,8 +7821,7 @@
       "Lilian Thuram",
       "Thierry Henry"
     ],
-    "answer": 1,
-    "topic": "wc-733"
+    "answer": 1
   },
   {
     "key": "wc-735",
@@ -8118,8 +7833,7 @@
       "Francia",
       "Portugal"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-736",
@@ -8131,8 +7845,7 @@
       "Uruguay",
       "Bélgica"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-737",
@@ -8144,21 +7857,19 @@
       "Samuel Umtiti",
       "Raphaël Varane"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-738",
     "category": "scorers",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién hizo de cabeza el gol de España en la semifinal 2010 ante Alemania?",
     "options": [
       "Carles Puyol",
       "Gerard Piqué",
       "Sergio Ramos"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-739",
@@ -8170,14 +7881,13 @@
       "Alemania",
       "Países Bajos"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-740",
     "category": "champions",
-    "difficulty": "medium",
-    "prompt": "¿Qué selección eliminó Inglaterra en la semifinal de su Mundial 1966?",
+    "difficulty": "hard",
+    "prompt": "¿A qué selección eliminó Inglaterra en la semifinal de su Mundial 1966?",
     "options": [
       "Unión Soviética",
       "Portugal",
@@ -8195,8 +7905,7 @@
       "Gerd Müller",
       "Sepp Maier"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-742",
@@ -8208,8 +7917,7 @@
       "Roberto Carlos",
       "Cafú"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-743",
@@ -8221,8 +7929,7 @@
       "Lothar Matthäus",
       "Andreas Brehme"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-744",
@@ -8234,8 +7941,7 @@
       "Obdulio Varela",
       "Héctor Scarone"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-745",
@@ -8247,8 +7953,7 @@
       "Alemania Federal",
       "Brasil"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-746",
@@ -8260,8 +7965,7 @@
       "Brasil",
       "Alemania"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-747",
@@ -8273,8 +7977,7 @@
       "Alemania",
       "Uruguay"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-748",
@@ -8286,8 +7989,7 @@
       "Italia",
       "Alemania"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-749",
@@ -8299,8 +8001,7 @@
       "Francia",
       "Brasil"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-750",
@@ -8312,8 +8013,7 @@
       "Alemania",
       "Francia"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-752",
@@ -8325,13 +8025,12 @@
       "Argentina",
       "Alemania"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-753",
     "category": "champions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección europea ganó un Mundial en Sudamérica?",
     "options": [
       "Alemania (2014)",
@@ -8344,14 +8043,13 @@
     "key": "wc-754",
     "category": "champions",
     "difficulty": "easy",
-    "prompt": "¿Qué selección le ganó a Argentina 1-0 de penal con gol de Beckham en 2002?",
+    "prompt": "¿Qué selección le ganó 1-0 a Argentina en la fase de grupos del Mundial 2002?",
     "options": [
       "Suecia",
       "Nigeria",
       "Inglaterra"
     ],
-    "answer": 2,
-    "topic": "wc-754"
+    "answer": 2
   },
   {
     "key": "wc-755",
@@ -8363,8 +8061,7 @@
       "Lionel Messi",
       "Gonzalo Higuaín"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-756",
@@ -8376,8 +8073,7 @@
       "Rodrigo Palacio",
       "Lionel Messi"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-757",
@@ -8413,8 +8109,7 @@
       "Lautaro Martínez",
       "Alexis Mac Allister"
     ],
-    "answer": 0,
-    "topic": "wc-233"
+    "answer": 0
   },
   {
     "key": "wc-760",
@@ -8426,8 +8121,7 @@
       "2-0",
       "3-0"
     ],
-    "answer": 2,
-    "topic": "wc-233"
+    "answer": 2
   },
   {
     "key": "wc-761",
@@ -8439,21 +8133,19 @@
       "Polonia",
       "Arabia Saudita"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-762",
     "category": "scorers",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién hizo el segundo gol de Argentina ante Australia en los octavos de 2022?",
     "options": [
       "Julián Álvarez",
       "Lionel Messi",
       "Enzo Fernández"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-763",
@@ -8465,8 +8157,7 @@
       "Julián Álvarez",
       "Lionel Messi"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-764",
@@ -8478,8 +8169,7 @@
       "Roberto Ayala",
       "Carlos Tevez"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-765",
@@ -8503,21 +8193,19 @@
       "Leopoldo Luque",
       "Daniel Bertoni"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-767",
     "category": "scorers",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Quién hizo el gol de Países Bajos en la final de 1978?",
     "options": [
       "Johnny Rep",
       "Dick Nanninga",
       "Rob Rensenbrink"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-768",
@@ -8553,8 +8241,7 @@
       "Maracaná",
       "Arena Corinthians"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-771",
@@ -8566,34 +8253,31 @@
       "Nigeria",
       "Dinamarca"
     ],
-    "answer": 0,
-    "topic": "wc-754"
+    "answer": 0
   },
   {
     "key": "wc-772",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién fue el capitán de Argentina en el Mundial 2014?",
     "options": [
       "Javier Mascherano",
       "Sergio Romero",
       "Lionel Messi"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-774",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué arquero empezó atajando para Argentina en Qatar 2022 y nunca salió del arco?",
     "options": [
       "Emiliano Martínez",
       "Gerónimo Rulli",
       "Franco Armani"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-775",
@@ -8605,13 +8289,12 @@
       "Olivier Giroud",
       "Lionel Messi"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-776",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué médico y capitán brasileño fue figura del Mundial 1982?",
     "options": [
       "Zico",
@@ -8647,7 +8330,7 @@
   {
     "key": "wc-779",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué alemán era apodado «el Káiser»?",
     "options": [
       "Gerd Müller",
@@ -8693,22 +8376,9 @@
     "answer": 1
   },
   {
-    "key": "wc-783",
-    "category": "players_records",
-    "difficulty": "easy",
-    "prompt": "¿Qué portugués fue el primero en marcar goles en cinco Mundiales distintos, de 2006 a 2022?",
-    "options": [
-      "Cristiano Ronaldo",
-      "Luís Figo",
-      "Pepe"
-    ],
-    "answer": 0,
-    "topic": "wc-001"
-  },
-  {
     "key": "wc-784",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué croata fue el capitán del subcampeón 2018 y del tercero de 2022?",
     "options": [
       "Ivan Perišić",
@@ -8720,7 +8390,7 @@
   {
     "key": "wc-785",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué colombiano usaba la 10 y una melena rubia en los Mundiales 90, 94 y 98?",
     "options": [
       "Faustino Asprilla",
@@ -8732,7 +8402,7 @@
   {
     "key": "wc-786",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué camerunés bailó junto al banderín en sus goles de 1990?",
     "options": [
       "Roger Milla",
@@ -8744,7 +8414,7 @@
   {
     "key": "wc-787",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué belga fue elegido mejor arquero del Mundial 2018?",
     "options": [
       "Simon Mignolet",
@@ -8792,20 +8462,19 @@
   {
     "key": "wc-791",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién ganó el premio al mejor jugador joven del Mundial 2018?",
     "options": [
       "Benjamin Pavard",
       "Kylian Mbappé",
       "Hirving Lozano"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-792",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿Quién ganó el premio al mejor jugador joven del Mundial 2014?",
     "options": [
       "Paul Pogba",
@@ -8817,7 +8486,7 @@
   {
     "key": "wc-793",
     "category": "players_records",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿Quién ganó el premio al mejor jugador joven del Mundial 2006?",
     "options": [
       "Lionel Messi",
@@ -8848,8 +8517,7 @@
       "Old Trafford",
       "Anfield"
     ],
-    "answer": 0,
-    "topic": "wc-391"
+    "answer": 0
   },
   {
     "key": "wc-796",
@@ -8861,21 +8529,19 @@
       "Alemania Federal",
       "Italia"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-797",
     "category": "hosts",
     "difficulty": "easy",
-    "prompt": "¿Qué selección anfitriona llegó a la semifinal de 2014 y perdió 7-1?",
+    "prompt": "¿Qué selección perdió 7-1 la semifinal del Mundial 2014?",
     "options": [
       "Argentina",
       "Brasil",
       "Países Bajos"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-798",
@@ -8887,8 +8553,7 @@
       "Río de Janeiro",
       "San Pablo"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-799",
@@ -8948,8 +8613,7 @@
       "Uruguay, Argentina y Paraguay",
       "Argentina, Colombia y Perú"
     ],
-    "answer": 1,
-    "topic": "wc-659"
+    "answer": 1
   },
   {
     "key": "wc-804",
@@ -9002,7 +8666,7 @@
   {
     "key": "wc-808",
     "category": "hosts",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿Qué estadio fue sede de la final del Mundial 1958?",
     "options": [
       "Ullevi",
@@ -9014,7 +8678,7 @@
   {
     "key": "wc-809",
     "category": "hosts",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Qué estadio fue sede de la final del Mundial 1954?",
     "options": [
       "Letzigrund de Zúrich",
@@ -9038,7 +8702,7 @@
   {
     "key": "wc-811",
     "category": "hosts",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Qué estadio fue sede de la final del Mundial 1934?",
     "options": [
       "San Siro",
@@ -9050,7 +8714,7 @@
   {
     "key": "wc-812",
     "category": "hosts",
-    "difficulty": "hard",
+    "difficulty": "very_hard",
     "prompt": "¿Qué estadio fue sede de la final del Mundial 1938?",
     "options": [
       "Parque de los Príncipes",
@@ -9177,13 +8841,12 @@
       "Alemania",
       "Croacia"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-823",
     "category": "trivia",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección no se clasificó a los Mundiales 2018 y 2022 siendo cuatro veces campeona?",
     "options": [
       "Alemania",
@@ -9243,7 +8906,7 @@
   {
     "key": "wc-828",
     "category": "trivia",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "prompt": "¿En qué Mundial jugó por primera vez Islandia, la selección de menos habitantes hasta entonces?",
     "options": [
       "Rusia 2018",
@@ -9255,7 +8918,7 @@
   {
     "key": "wc-829",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección fue la primera en ganar un Mundial con 48 participantes?",
     "options": [
       "Argentina",
@@ -9263,18 +8926,6 @@
       "España"
     ],
     "answer": 2
-  },
-  {
-    "key": "wc-830",
-    "category": "records",
-    "difficulty": "medium",
-    "prompt": "¿Cuántos partidos dirigió Deschamps en Mundiales, nuevo récord tras 2026?",
-    "options": [
-      "22",
-      "26",
-      "30"
-    ],
-    "answer": 1
   },
   {
     "key": "wc-831",
@@ -9286,8 +8937,7 @@
       "Argentina",
       "Países Bajos"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-832",
@@ -9299,8 +8949,7 @@
       "Suecia",
       "Brasil"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-833",
@@ -9312,8 +8961,7 @@
       "Bélgica",
       "Croacia"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-834",
@@ -9325,8 +8973,7 @@
       "Inglaterra",
       "Japón"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-835",
@@ -9362,8 +9009,7 @@
       "Inglaterra",
       "Países Bajos"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-838",
@@ -9375,8 +9021,7 @@
       "Australia",
       "Francia"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-839",
@@ -9393,15 +9038,14 @@
   {
     "key": "wc-840",
     "category": "upsets",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "prompt": "¿Qué selección eliminó a Italia en la fase de grupos de 2010, siendo campeona vigente?",
     "options": [
       "Paraguay",
       "Eslovaquia",
       "Nueva Zelanda"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-841",
@@ -9413,8 +9057,7 @@
       "Argentina",
       "Alemania"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-842",
@@ -9534,8 +9177,7 @@
       "Portugal",
       "Uruguay"
     ],
-    "answer": 0,
-    "topic": "wc-701"
+    "answer": 0
   },
   {
     "key": "wc-852",
@@ -9811,8 +9453,7 @@
       "Argentina",
       "Brasil"
     ],
-    "answer": 2,
-    "topic": "wc-030"
+    "answer": 2
   },
   {
     "key": "wc-875",
@@ -10076,8 +9717,7 @@
       "Dos",
       "Tres"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-898",
@@ -10089,8 +9729,7 @@
       "Tres",
       "Dos"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-899",
@@ -10102,8 +9741,7 @@
       "Uno",
       "Tres"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-900",
@@ -10121,20 +9759,19 @@
     "key": "wc-901",
     "category": "hosts",
     "difficulty": "easy",
-    "prompt": "¿Cuántos Mundiales organizó México tras el de 2026?",
+    "prompt": "¿Cuántos Mundiales organizó México, contando el de 2026?",
     "options": [
       "Dos",
       "Uno",
       "Tres"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-902",
     "category": "hosts",
     "difficulty": "easy",
-    "prompt": "¿Cuántos Mundiales organizó Estados Unidos tras el de 2026?",
+    "prompt": "¿Cuántos Mundiales organizó Estados Unidos, contando el de 2026?",
     "options": [
       "Dos",
       "Uno",
@@ -10152,8 +9789,7 @@
       "Brasil",
       "Argentina"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-904",
@@ -10177,8 +9813,7 @@
       "Uno",
       "Dos"
     ],
-    "answer": 0,
-    "topic": "wc-905"
+    "answer": 0
   },
   {
     "key": "wc-906",
@@ -10190,8 +9825,7 @@
       "Ninguno",
       "Dos"
     ],
-    "answer": 1,
-    "topic": "wc-905"
+    "answer": 1
   },
   {
     "key": "wc-907",
@@ -10389,20 +10023,19 @@
     "key": "wc-923",
     "category": "scorers",
     "difficulty": "very_hard",
-    "prompt": "¿Quién hizo los dos goles de Brasil en la final de 1958 además de los de Pelé?",
+    "prompt": "¿Qué brasileño hizo dos goles en la final de 1958, igual que Pelé?",
     "options": [
       "Vavá",
       "Garrincha",
       "Zagallo"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-924",
     "category": "records",
     "difficulty": "very_hard",
-    "prompt": "¿Qué selección europea viajó en barco al Mundial 1930 junto a Francia, Bélgica y Rumania?",
+    "prompt": "¿Qué selección europea jugó el Mundial 1930, además de Francia, Bélgica y Rumania?",
     "options": [
       "España",
       "Yugoslavia",
@@ -10414,14 +10047,13 @@
     "key": "wc-925",
     "category": "records",
     "difficulty": "very_hard",
-    "prompt": "¿Qué país anfitrión del Mundial 2026 ganó su primer partido inaugural de la historia?",
+    "prompt": "¿Qué anfitrión ganó en 2026 por primera vez un partido inaugural del Mundial?",
     "options": [
       "Estados Unidos",
       "Canadá",
       "México"
     ],
-    "answer": 2,
-    "topic": "wc-157"
+    "answer": 2
   },
   {
     "key": "wc-926",
@@ -10433,8 +10065,7 @@
       "Julián Quiñones",
       "Edson Álvarez"
     ],
-    "answer": 0,
-    "topic": "wc-157"
+    "answer": 0
   },
   {
     "key": "wc-927",
@@ -10896,14 +10527,13 @@
     "key": "wc-965",
     "category": "nations",
     "difficulty": "easy",
-    "prompt": "¿Con qué selección juega Ferran Torres, autor del gol de la final 2026?",
+    "prompt": "¿Con qué selección juega Ferran Torres?",
     "options": [
       "España",
       "Portugal",
       "Argentina"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-966",
@@ -10975,8 +10605,7 @@
       "Enzo Fernández",
       "Lautaro Martínez"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-972",
@@ -10988,8 +10617,7 @@
       "Ángel Di María",
       "Sergio Agüero"
     ],
-    "answer": 1,
-    "topic": "wc-168"
+    "answer": 1
   },
   {
     "key": "wc-973",
@@ -11001,8 +10629,7 @@
       "Nigeria",
       "Bosnia y Herzegovina"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-974",
@@ -11014,8 +10641,7 @@
       "Corea del Sur",
       "Grecia"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-975",
@@ -11099,8 +10725,7 @@
       "Didier Deschamps",
       "Laurent Blanc"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-982",
@@ -11112,8 +10737,7 @@
       "Brasil",
       "Francia"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-983",
@@ -11125,8 +10749,7 @@
       "España",
       "Brasil"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-984",
@@ -11138,8 +10761,7 @@
       "España",
       "Alemania"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-985",
@@ -11151,8 +10773,7 @@
       "Francia",
       "Italia"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-986",
@@ -11164,8 +10785,7 @@
       "Francia",
       "Italia"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-987",
@@ -11177,8 +10797,7 @@
       "Francia",
       "Alemania"
     ],
-    "answer": 1,
-    "topic": "wc-310"
+    "answer": 1
   },
   {
     "key": "wc-988",
@@ -11190,21 +10809,19 @@
       "Argentina",
       "Brasil"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-989",
     "category": "records",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "prompt": "¿Qué selección defendía el título en Estados Unidos 1994?",
     "options": [
       "Alemania",
       "Argentina",
       "Italia"
     ],
-    "answer": 0,
-    "topic": "wc-157"
+    "answer": 0
   },
   {
     "key": "wc-990",
@@ -11216,8 +10833,7 @@
       "Argentina",
       "Alemania Federal"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-991",
@@ -11229,8 +10845,7 @@
       "Brasil",
       "Italia"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-992",
@@ -11242,8 +10857,7 @@
       "Antoine Griezmann",
       "Lionel Messi"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-993",
@@ -11255,14 +10869,13 @@
       "Zinedine Zidane",
       "Emmanuel Petit"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-994",
     "category": "trivia",
     "difficulty": "easy",
-    "prompt": "¿Qué arquero alemán, Balón de Oro 2002, cometió un error en el primer gol de la final?",
+    "prompt": "¿Qué arquero, Balón de Oro del Mundial 2002, falló en el primer gol de la final?",
     "options": [
       "Jens Lehmann",
       "Andreas Köpke",
@@ -11280,8 +10893,7 @@
       "Lionel Messi",
       "Lautaro Martínez"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-996",
@@ -11293,8 +10905,7 @@
       "Enzo Fernández",
       "Gonzalo Montiel"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-997",
@@ -11318,8 +10929,7 @@
       "Serbia y Montenegro",
       "Países Bajos"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-999",
@@ -11367,21 +10977,19 @@
       "Claudio Caniggia",
       "Jorge Burruchaga"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-1003",
     "category": "scorers",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿Contra qué selección debutó Argentina en México 1986?",
     "options": [
       "Italia",
       "Bulgaria",
       "Corea del Sur"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-1004",
@@ -11393,8 +11001,7 @@
       "Luca Toni",
       "Andrea Pirlo"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-1005",
@@ -11406,8 +11013,7 @@
       "Paul Pogba",
       "Kylian Mbappé"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-1006",
@@ -11436,15 +11042,14 @@
   {
     "key": "wc-1008",
     "category": "scorers",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién fue el goleador de España en Sudáfrica 2010, con cinco goles?",
     "options": [
       "Fernando Torres",
       "David Villa",
       "Andrés Iniesta"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-1009",
@@ -11468,8 +11073,7 @@
       "Miroslav Klose",
       "Toni Kroos"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-1011",
@@ -11493,8 +11097,7 @@
       "Cláudio Taffarel",
       "Marcos"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-1013",
@@ -11518,8 +11121,7 @@
       "Menos tarjetas (fair play)",
       "Sorteo"
     ],
-    "answer": 1,
-    "topic": "wc-1014"
+    "answer": 1
   },
   {
     "key": "wc-1015",
@@ -11531,34 +11133,31 @@
       "Bobby Robson",
       "Alf Ramsey"
     ],
-    "answer": 2,
-    "topic": "wc-026"
+    "answer": 2
   },
   {
     "key": "wc-1016",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿Quién dirigió a Alemania Federal campeona en 1974?",
     "options": [
       "Helmut Schön",
       "Sepp Herberger",
       "Jupp Derwall"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-1017",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién dirigió a Brasil en Qatar 2022?",
     "options": [
       "Dunga",
       "Tite",
       "Luiz Felipe Scolari"
     ],
-    "answer": 1,
-    "topic": "wc-1017"
+    "answer": 1
   },
   {
     "key": "wc-1018",
@@ -11570,8 +11169,7 @@
       "Dunga",
       "Luiz Felipe Scolari"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-1019",
@@ -11583,8 +11181,7 @@
       "Roberto Martínez",
       "Carlos Queiroz"
     ],
-    "answer": 0,
-    "topic": "wc-1017"
+    "answer": 0
   },
   {
     "key": "wc-1020",
@@ -11608,8 +11205,7 @@
       "Julen Lopetegui",
       "Luis Enrique"
     ],
-    "answer": 2,
-    "topic": "wc-1017"
+    "answer": 2
   },
   {
     "key": "wc-1022",
@@ -11621,13 +11217,12 @@
       "Marc Wilmots",
       "Domenico Tedesco"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-1023",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién dirigió a Uruguay en los Mundiales 2010, 2014 y 2018?",
     "options": [
       "Diego Alonso",
@@ -11639,7 +11234,7 @@
   {
     "key": "wc-1024",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién dirigió a Colombia en los Mundiales 2014 y 2018?",
     "options": [
       "Reinaldo Rueda",
@@ -11651,15 +11246,14 @@
   {
     "key": "wc-1025",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién dirigió a Chile en Sudáfrica 2010?",
     "options": [
       "Marcelo Bielsa",
       "Jorge Sampaoli",
       "Claudio Borghi"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-1026",
@@ -11671,8 +11265,7 @@
       "Jorge Sampaoli",
       "Juan Antonio Pizzi"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-1027",
@@ -11725,7 +11318,7 @@
   {
     "key": "wc-1031",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Quién dirigió a Colombia en el Mundial 2026?",
     "options": [
       "Néstor Lorenzo",
@@ -11761,7 +11354,7 @@
   {
     "key": "wc-1034",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección sudamericana nunca jugó un Mundial?",
     "options": [
       "Venezuela",
@@ -11773,7 +11366,7 @@
   {
     "key": "wc-1035",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "prompt": "¿Qué selección debutó en Corea-Japón 2002 junto a China, Senegal y Eslovenia?",
     "options": [
       "Paraguay",
@@ -11797,7 +11390,7 @@
   {
     "key": "wc-1037",
     "category": "records",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "prompt": "¿Qué selección de la CONCACAF jugó más Mundiales?",
     "options": [
       "México",
@@ -11840,8 +11433,7 @@
       "Zagallo",
       "Jairzinho"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-1041",
@@ -11853,21 +11445,19 @@
       "Argentina",
       "Alemania Federal"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-1042",
     "category": "records",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "prompt": "¿Qué selección defendía el título en Argentina 1978?",
     "options": [
       "Brasil",
       "Países Bajos",
       "Alemania Federal"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-1043",
@@ -11879,8 +11469,7 @@
       "Inglaterra",
       "Italia"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-1044",
@@ -11892,8 +11481,7 @@
       "Inglaterra",
       "Alemania Federal"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-1045",
@@ -11905,8 +11493,7 @@
       "España",
       "Argentina"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-1046",
@@ -12158,8 +11745,7 @@
       "Alemania Federal",
       "Brasil"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-1067",
@@ -12171,8 +11757,7 @@
       "Alemania Federal",
       "Uruguay"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-1068",
@@ -12184,8 +11769,7 @@
       "Alemania Federal",
       "Hungría"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-1069",
@@ -12209,8 +11793,7 @@
       "Uruguay",
       "Alemania"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-1071",
@@ -12246,8 +11829,7 @@
       "12",
       "8"
     ],
-    "answer": 0,
-    "topic": "wc-1073"
+    "answer": 0
   },
   {
     "key": "wc-1074",
@@ -12259,8 +11841,7 @@
       "8",
       "6"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-1075",
@@ -12284,8 +11865,7 @@
       "8",
       "12"
     ],
-    "answer": 0,
-    "topic": "wc-1073"
+    "answer": 0
   },
   {
     "key": "wc-1077",
@@ -12297,8 +11877,7 @@
       "8",
       "10"
     ],
-    "answer": 1,
-    "topic": "wc-001"
+    "answer": 1
   },
   {
     "key": "wc-1078",
@@ -12310,8 +11889,7 @@
       "9",
       "13"
     ],
-    "answer": 2,
-    "topic": "wc-001"
+    "answer": 2
   },
   {
     "key": "wc-1079",
@@ -12323,8 +11901,7 @@
       "9",
       "8"
     ],
-    "answer": 0,
-    "topic": "wc-001"
+    "answer": 0
   },
   {
     "key": "wc-1080",
@@ -12372,7 +11949,6 @@
       "7",
       "5"
     ],
-    "answer": 2,
-    "topic": "wc-1084"
+    "answer": 2
   }
 ]

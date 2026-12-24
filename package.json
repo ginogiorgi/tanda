@@ -34,7 +34,6 @@
     "brand:divisions": "python3 scripts/brand/build_divisions.py assets/fonts/BigShouldersDisplay-Black.ttf",
     "crests:build": "python3 scripts/crests/build_crests.py assets/fonts/BigShouldersDisplay-Black.ttf",
     "questions:check": "tsx scripts/questions/check.ts",
-    "questions:topics": "tsx scripts/questions/check.ts --report --write-topics",
     "qa:avatar": "tsx scripts/avatar/qa.mts",
     "qa:celebrations": "tsx scripts/avatar/celebrations-qa.mts",
     "qa:ranked-sim": "tsx scripts/qa/ranked-sim.mts",
