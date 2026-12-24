@@ -42,7 +42,7 @@ async function close(c: PoolClient, penalty: string, ok: boolean): Promise<void>
   await c.query("delete from public.bot_intents where penalty_id = $1", [penalty]);
   await c.query(
     `insert into public.penalty_answers (penalty_id, participant_id, option_index, selected_at, is_correct, is_random, phase)
-     select pe.id, p.pid, case when $2 then q.correct_index else (q.correct_index + 1) % 4 end, now(), $2, false, 'first'
+     select pe.id, p.pid, case when $2 then q.correct_index else (q.correct_index + 1) % 3 end, now(), $2, false, 'first'
        from public.penalties pe join public.questions q on q.id = pe.question_id
        cross join lateral (values (pe.kicker_participant_id), (pe.keeper_participant_id)) p(pid)
       where pe.id = $1`,

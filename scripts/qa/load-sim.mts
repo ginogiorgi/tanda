@@ -23,7 +23,8 @@ const MAX_MINUTES = numArg("minutes", 40);
 const SLACK_S = numArg("slack", 1.5);
 const reportFile = join(outDir, "load-sim.md");
 const STALL_MS = 45_000;
-const DONE_AFTER_NULL_MS = 20_000;
+// El que termina primero espera al último partido de la fecha (con muerte súbita puede pasar el minuto).
+const DONE_AFTER_NULL_MS = 120_000;
 
 interface Phase {
   matchId: string;

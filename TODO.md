@@ -1,11 +1,10 @@
 # TODO — TANDA ⚽
 
 ## Now (2026-12-24)
-- Live: Tanda 2.0 + PR #6 (24/12: false `tick_error` mails, penalty draw, prod migration 20261224000000 applied and checked). `main` clean.
-- Open PRs: #7 question bank (99 repeats retired, difficulty, `related`; after merging apply its 2 migrations with `supabase db push`, first check no open penalties on arg-552 arg-951 arg-997 wc-621 wc-723) · `chore/librerias` (minor/patch libs; Next 16.5 weighs +1.6 KB gz per route → budget raised on 6 routes; `three` 0.188, supabase CLI, @types/node 26 left out).
+- Live: Tanda 2.0 + #6 (false `tick_error` mails, penalty draw) + #7 (question bank: 99 repeats retired, difficulty, `related`) + #8 (minor/patch libs; Next 16.5 weighs +1.6 KB gz per route → budget raised on 6 routes; `three` 0.188, supabase CLI, @types/node 26 left out).
 - Error mails reviewed 24/12: `tick_error` ×4 fixed in #6, `round_stall` fixed 26/11. Nothing else.
 - Phone cost measured 24/12: pitch background 0 repaints, 0.2 % of a core; penalty 3D draws only during the kick. Nothing to change.
-- Load 24/12 (20 players, local): 0 failures; p50 9.23 s between penalties, 81 % stretched by the second-chance barrier.
+- Load 24/12 (20 players, local): 0 failures; gap between penalties p50 9.23 s with the shared clock → 4.16 s with the per-match clock.
 - Per-match clock (Gino OK 24/12): `20261224000003_match_clock.sql` + client `penal:next`. DB first, then client; matches share a question only when they open together.
 - Verify: `~/.claude/bin/check`, then "Run / test / deploy".
 
