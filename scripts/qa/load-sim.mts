@@ -2,8 +2,8 @@
  * Prueba de carga (Plan 5 L): N invitados (`qa_load_*`, persistentes) entran por `quick_play` a UNA sala del
  * Mundial y juegan el torneo entero contra el Supabase del `.env.local` (prod), como el cliente real:
  * `begin_presentation`, poll de `get_active_match` cada 1 s, `select_option` con tiempos de reacción humanos,
- * poke de `resolve_penalty` al vencer el deadline, y Realtime (`match:*` → `penal:start`, `tournament:*` →
- * `round:next` con el poke preciso de `open_next_round`), más el watchdog del cliente.
+ * poke de `resolve_penalty` al vencer el deadline, y Realtime (`match:*` → `penal:start` y `penal:next`, `tournament:*` →
+ * `round:next`, los dos últimos con el poke preciso de `open_next_round`), más el watchdog del cliente.
  *
  * Mide con los timestamps del SERVER: hueco entre penales del mismo partido (esperado `TIMING.betweenPenalsS`),
  * latencia del broadcast `penal:start`, latencia de cada RPC (p50/p95) y trabas (≥45 s sin fase nueva con el
@@ -23,7 +23,8 @@ const MAX_MINUTES = numArg("minutes", 40);
 const SLACK_S = numArg("slack", 1.5);
 const reportFile = join(outDir, "load-sim.md");
 const STALL_MS = 45_000;
-const DONE_AFTER_NULL_MS = 20_000;
+// El que termina primero espera al último partido de la fecha (con muerte súbita puede pasar el minuto).
+const DONE_AFTER_NULL_MS = 120_000;
 
 interface Phase {
   matchId: string;
@@ -50,8 +51,8 @@ interface Player {
 const failures: string[] = [];
 const notes: string[] = [];
 const broadcastLagMs: number[] = [];
-/** `round:next` recibidos: [recibido (hora server), open_at]. Parte el hueco en "cierre del server" y "apertura". */
-const roundNext: { at: number; openAt: number }[] = [];
+/** `penal:next` recibidos: [emitido (hora server), open_at]. Parte el hueco en "cierre del server" y "apertura". */
+const penalNext: { matchId: string; at: number; openAt: number }[] = [];
 const gaps: { kind: "penal" | "second_chance" | "match"; s: number; where: string }[] = [];
 const ms = (iso: string) => new Date(iso).getTime();
 
@@ -73,6 +74,14 @@ async function signIn(url: string, key: string, saved: Record<string, string>, i
   if (error || !data.user) throw new Error(`signInAnonymously ${label}: ${error?.message}`);
   await sb.realtime.setAuth(data.session?.access_token ?? null);
   return { ...base, userId: data.user.id, username };
+}
+
+/** Aviso del próximo arranque → poke de `open_next_round` justo en `open_at`, como el cliente real. */
+function pokeAtOpen(p: Player, tid: string, payload: Record<string, unknown>, matchId?: string): void {
+  const openAt = ms(String(payload.open_at));
+  const at = ms(String(payload.server_now));
+  if (matchId) penalNext.push({ matchId, at, openAt });
+  setTimeout(() => poke(p.sb, "open_next_round", { p_tournament: tid }), Math.max(0, openAt - at));
 }
 
 function subscribe(p: Player, topic: string, events: Record<string, (payload: Record<string, unknown>) => void>) {
@@ -142,15 +151,11 @@ async function play(p: Player, deadline: number) {
       p.lastProgress = Date.now();
       await rpc(p.sb, "begin_presentation", { p_tournament: tid }).catch(() => undefined);
       subscribe(p, `tournament:${tid}`, {
-        "round:next": (payload) => {
-          const openAt = ms(String(payload.open_at));
-          const offset = ms(String(payload.server_now)) - Date.now();
-          roundNext.push({ at: ms(String(payload.server_now)), openAt });
-          setTimeout(() => poke(p.sb, "open_next_round", { p_tournament: tid }), Math.max(0, openAt - (Date.now() + offset)));
-        },
+        "round:next": (payload) => pokeAtOpen(p, tid, payload),
       });
     }
     subscribe(p, `match:${am.match_id}`, {
+      "penal:next": (payload) => pokeAtOpen(p, tid, payload, am.match_id),
       // Latencia del broadcast: llegada (en hora del server, con el offset del poll) - apertura del penal.
       "penal:start": (payload) => broadcastLagMs.push(Date.now() + p.offset - ms(String(payload.started_at))),
     });
@@ -229,7 +234,7 @@ async function main() {
   if (unfinished.length) failures.push(`${unfinished.length} jugadores seguían en partido al cumplirse ${MAX_MINUTES} min`);
   const expected = TIMING.betweenPenalsS;
   const penalGaps = gaps.filter((g) => g.kind === "penal");
-  // Desglose: para cada fase, el último round:next anterior a su apertura → (round:next.at - deadline previo) es lo
+  // Desglose: para cada fase, el último penal:next anterior a su apertura → (penal:next.at - deadline previo) es lo
   // que tardó el server en cerrar la ronda, y (apertura - open_at) lo que tardó en abrirse el penal.
   const closeLag: number[] = [];
   const openLag: number[] = [];
@@ -239,17 +244,14 @@ async function main() {
       const prev = phases[i - 1]!;
       const cur = phases[i]!;
       if (prev.matchId !== cur.matchId) continue;
-      const rn = roundNext.filter((r) => r.at >= prev.deadline - 500 && r.openAt <= cur.start + 500).at(-1);
+      const rn = penalNext.filter((r) => r.matchId === cur.matchId && r.at >= prev.deadline - 500 && r.openAt <= cur.start + 500).at(-1);
       if (!rn) continue;
       closeLag.push((rn.at - prev.deadline) / 1000);
       openLag.push((cur.start - rn.openAt) / 1000);
     }
   }
-  // Barrera por penal (SPEC §3): una segunda chance en CUALQUIER partido de la ronda hace esperar a todos
-  // `secondChanceS` más. Eso es diseño; falla solo lo que excede incluso ese caso.
-  const worst = expected + TIMING.secondChanceS;
-  for (const g of penalGaps) if (g.s > worst + SLACK_S) failures.push(`hueco de ${g.s.toFixed(2)} s entre penales (${g.where}; máximo ${worst} s)`);
-  const barrierShare = penalGaps.filter((g) => g.s > expected + SLACK_S).length / Math.max(1, penalGaps.length);
+  // Cada partido va a su ritmo (SPEC §3.3): el hueco no depende de lo que pase en los demás.
+  for (const g of penalGaps) if (g.s > expected + SLACK_S) failures.push(`hueco de ${g.s.toFixed(2)} s entre penales (${g.where}; esperado ${expected} s)`);
   const stat = (xs: number[]) =>
     xs.length ? `n=${xs.length} · mín ${Math.min(...xs).toFixed(2)} · p50 ${percentile(xs, 50).toFixed(2)} · p95 ${percentile(xs, 95).toFixed(2)} · máx ${Math.max(...xs).toFixed(2)}` : "sin datos";
 
@@ -262,12 +264,11 @@ async function main() {
     ...(failures.length ? [...new Set(failures)].map((f) => `- ${f}`) : ["- ninguna"]),
     "",
     "## Tiempos (s, timestamps del server)",
-    `- Hueco entre penales del mismo partido (esperado ${expected}; ${worst} si hubo segunda chance en la ronda): ${stat(penalGaps.map((g) => g.s))}`,
-    `- Huecos estirados por la barrera de segunda chance: ${Math.round(barrierShare * 100)} %`,
+    `- Hueco entre penales del mismo partido (esperado ${expected}): ${stat(penalGaps.map((g) => g.s))}`,
     `- Segunda chance (deadline → reapertura): ${stat(gaps.filter((g) => g.kind === "second_chance").map((g) => g.s))}`,
     `- Entre partidos: ${stat(gaps.filter((g) => g.kind === "match").map((g) => g.s))}`,
     `- Latencia del broadcast \`penal:start\` (ms): ${stat(broadcastLagMs)}`,
-    `- Cierre de ronda (deadline → \`round:next\`, s): ${stat(closeLag)} · round:next recibidos: ${roundNext.length}`,
+    `- Cierre del penal (deadline → \`penal:next\`, s): ${stat(closeLag)} · penal:next recibidos: ${penalNext.length}`,
     `- Apertura (open_at → penal abierto, s): ${stat(openLag)}`,
     "",
     "## Latencia de RPC",

@@ -1,7 +1,7 @@
 // Feedback 3 #2 / #12 — huecos medidos (ya hubo un bug que llevó el hueco entre tandas a 10 s). En un
 // torneo ENTERO (y en una ranked) se fuerza cada deadline y, tras cada vuelta del cron, se mide el
-// `round_deadline` que dejó la resolución: dentro de un partido = `betweenPenalsS` exacto (incluye 2ª
-// chance y muerte súbita) y al terminar los partidos humanos de la ronda = `betweenMatchesS` (o una
+// reloj que dejó la resolución: dentro de un partido (`next_penal_at`) = `betweenPenalsS` exacto (incluye 2ª
+// chance y muerte súbita) y al terminar los partidos humanos de la fecha (`round_deadline`) = `betweenMatchesS` (o una
 // pausa de fase, que tiene su propia key). Como `now()` es fijo en la transacción, la medida es exacta
 // y no puede acumular drift: cada hueco se ancla a la resolución, no al hueco anterior.
 import { afterAll, describe, expect, it } from "vitest";
@@ -34,12 +34,14 @@ async function driveMeasuring(c: PoolClient, t: string): Promise<Gaps> {
     );
     if (resolving.rowCount === 0) {
       await c.query("update public.tournaments set round_deadline = now() - interval '1 second' where id = $1 and round_deadline is not null", [t]);
+      await c.query("update public.matches set next_penal_at = now() - interval '1 second' where tournament_id = $1 and next_penal_at is not null", [t]);
     }
     await c.query("select public.tick()");
     if (resolving.rowCount === 0) continue;
     // Recién resuelta una ronda: ¿qué hueco dejó el server?
     const { rows } = await c.query<{ gap: number | null; open: boolean; live: boolean }>(
-      `select extract(epoch from t.round_deadline - now())::float8 gap,
+      `select extract(epoch from coalesce(
+                (select max(m.next_penal_at) from public.matches m where m.tournament_id = t.id), t.round_deadline) - now())::float8 gap,
               exists (select 1 from public.penalties pe join public.matches m on m.id = pe.match_id
                        where m.tournament_id = t.id and not m.is_bot_only and pe.status in ('open','second_chance')) open,
               exists (select 1 from public.matches m where m.tournament_id = t.id and not m.is_bot_only

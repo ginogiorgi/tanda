@@ -93,12 +93,12 @@ contra el `deadline` server.
 ### 1.4 Concurrencia de ronda (feedback 4, punto 20)
 
 Dos penales de partidos distintos que vencen en el mismo instante se resolvían en transacciones paralelas y
-cada `resolve_round` veía al otro todavía `open` → nadie fijaba `round_deadline` → torneo congelado.
+cada `resolve_round` veía al otro todavía `open` → nadie agendaba lo que seguía → torneo congelado.
 `resolve_penalty`, `resolve_round` y `open_next_round` toman el **advisory lock de ronda del torneo** antes de
 tocar filas (orden advisory → filas). Test con dos conexiones reales: `supabase/tests/round_race.test.ts`.
 
-Contramedida: **watchdog en `tick()`**. Un torneo en estado muerto (partidos en curso, ningún penal abierto,
-sin deadline) se destraba solo (`round_deadline = now()`) y queda en `ops_events` (`round_stall_healed`); los
+Contramedida: **watchdog en `tick()`**. Un partido en estado muerto (en curso, sin penal abierto
+ni próximo agendado) se destraba solo (`next_penal_at = now()`) y queda en `ops_events` (`round_stall_healed`); los
 fallos de los barridos se registran como `tick_error` (deduplicados por minuto). Los dos tipos avisan por
 mail (§11.4).
 
@@ -181,14 +181,16 @@ open ──(10 s)──▶ resolved                (GOL | ATAJADO)
   **muerte súbita** (de a uno por lado) hasta que uno meta y el otro no.
 - Lógica en `lib/engine/match.ts` (`advanceMatch`) ↔ `engine_advance_match`.
 
-### 3.3 Reloj de ronda
+### 3.3 Reloj por partido y por fecha
 
-- Una **ronda** = jornada de grupos o fase de eliminación. El penal `k` abre a la vez en todos los partidos
-  con humanos, con **la misma pregunta** (§4.2).
-- **Barrier por penal:** el `k+1` abre cuando todos cerraron el `k` (una segunda chance hace esperar al resto
-  ≤5 s). Entre penales del mismo partido: `betweenPenalsS`; entre partidos: `betweenMatchesS`.
-- El server avisa el próximo arranque con **`round:next`** (`open_at`): el cliente pokea `open_next_round`
-  justo ahí; `tick()` es el respaldo.
+- Una **ronda** = jornada de grupos o fase de eliminación. El primer penal abre a la vez en todos los
+  partidos con humanos.
+- **Cada partido va a su ritmo:** su próximo penal abre `betweenPenalsS` después de cerrar el anterior
+  (`matches.next_penal_at`), pase lo que pase en los demás. Una segunda chance solo demora a ese partido.
+- **Todos se esperan al final de la ronda:** la siguiente arranca `betweenMatchesS` después de que termina el
+  último partido con humanos (`tournaments.round_deadline`).
+- El server avisa cada arranque con `open_at`: **`penal:next`** (canal del partido) y **`round:next`** (canal
+  del torneo). El cliente pokea `open_next_round` justo ahí; `tick()` es el respaldo.
 - **Grupos → KO:** `advance_tournament` marca `groups_closed_at` y deja ver las tablas finales `groupsCloseS`;
   recién ahí `build_knockout` + `bracketLeadInS` para ver los cruces.
 - **Presentación:** arranca cuando el humano entra a `/partido` (`begin_presentation`), con respaldo.
@@ -211,7 +213,8 @@ open ──(10 s)──▶ resolved                (GOL | ATAJADO)
 ### 4.2 Preguntas
 
 - Banco en `data/questions/*.json` (700 Mundial + 700 Argentina) → seed generado; `pnpm questions:check` en CI.
-- Una pregunta por (ronda, penal), compartida por todos los partidos con humanos de la ronda; dificultad
+- Los partidos que abren un penal en el mismo instante (el primero de cada ronda) comparten pregunta; después
+  cada uno tiene la suya, para que el que va adelantado no le pase la respuesta a otro. Dificultad
   por fase; **sin repetición** en el torneo (`tournament_questions`), sin juntar parientes (`related`), categoría distinta
   a la del penal anterior, y evitando lo que el usuario ya vio (`user_seen_questions`, poda periódica).
 

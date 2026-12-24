@@ -1,6 +1,6 @@
 // Driver de torneo para los e2e: "fast-forward" sin dormir. Como `now()` es constante dentro de la
 // transacción del test, en cada vuelta vencemos a mano los deadlines de los penales abiertos y el
-// tiempo muerto entre rondas, y llamamos `tick()` (el mismo backstop autoritativo de pg_cron) para
+// tiempo muerto (el de cada partido y el de la fecha), y llamamos `tick()` (el mismo backstop autoritativo de pg_cron) para
 // resolver la ronda y abrir la siguiente. El humano del test nunca responde → resolución por bot /
 // ausente, igual el torneo corre hasta el campeón.
 import type { PoolClient } from "pg";
@@ -31,6 +31,11 @@ export async function driveTournament(
     await c.query(
       `update public.tournaments set round_deadline = now() - interval '1 second'
         where id = $1 and round_deadline is not null`,
+      [tournamentId],
+    );
+    await c.query(
+      `update public.matches set next_penal_at = now() - interval '1 second'
+        where tournament_id = $1 and next_penal_at is not null`,
       [tournamentId],
     );
     await c.query("select public.tick()");

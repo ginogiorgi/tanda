@@ -108,7 +108,7 @@ export function RankedLive({ tournamentId }: { tournamentId: string }) {
     return () => clearInterval(id);
   }, [everPlayed]);
 
-  if (showPenal && matchId) return <PenalLive key={matchId} matchId={matchId} ranked onResult={onResult} serverPenal={serverPenal} />;
+  if (showPenal && matchId) return <PenalLive key={matchId} matchId={matchId} tournamentId={tournamentId} ranked onResult={onResult} serverPenal={serverPenal} />;
 
   return <Page center>{rankedBody(view, loadError, everPlayed, offset, now)}</Page>;
 }

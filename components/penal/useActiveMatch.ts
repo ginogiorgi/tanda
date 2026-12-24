@@ -13,7 +13,7 @@ import type { Database } from "@/lib/supabase/database.types";
  *  • `am == null` → terminó mi partido: el último cartel se ve completo (linger desde que LLEGÓ su resultado,
  *    feedback 3 #12) y después se suelta la escena.
  *
- * Poke de respaldo a `open_next_round`: el preciso lo hace `round:next` (torneos) y `tick()` corre cada 1 s,
+ * Poke de respaldo a `open_next_round`: el preciso lo hacen `penal:next` y `round:next`, y `tick()` corre cada 1 s,
  * así que el cliente solo pokea si ya pasó casi todo el hueco entre penales sin penal a la vista (antes pokeaba
  * CADA segundo de cada hueco: ~1 RPC/s por jugador que casi siempre era no-op).
  */

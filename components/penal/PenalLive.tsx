@@ -11,6 +11,7 @@ import {
   remainingMs,
   resubscribeDelayMs,
   type PenalStartPayload,
+  type PenalNextPayload,
   type PenalResultPayload,
   type ActiveMatch,
   type MatchScene,
@@ -40,6 +41,8 @@ const ErrorScreen = dynamic(() => import("@/components/feedback/ErrorScreen").th
 
 type PenalLiveProps = {
   matchId: string;
+  /** Torneo del partido: el poke del próximo penal (`open_next_round`) va por torneo. */
+  tournamentId: string;
   /** Ranked: abandonar es derrota inmediata (y cuesta puntos) → se avisa en la confirmación. */
   ranked?: boolean;
   /**
@@ -86,7 +89,7 @@ export function PenalLive(props: PenalLiveProps) {
   );
 }
 
-function PenalView({ matchId, ranked = false, onResult, serverPenal = null }: PenalLiveProps) {
+function PenalView({ matchId, tournamentId, ranked = false, onResult, serverPenal = null }: PenalLiveProps) {
   const router = useNav();
   const [supabase] = useState(() => createClient());
   const [penal, setPenal] = useState<PenalStartPayload | null>(null);
@@ -266,6 +269,7 @@ function PenalView({ matchId, ranked = false, onResult, serverPenal = null }: Pe
     let attempt = 0;
     let retryTimer: ReturnType<typeof setTimeout> | null = null;
     let subscribedOnce = false;
+    let nextTimer: ReturnType<typeof setTimeout> | null = null;
 
     const onNewPhase = ({ payload }: { payload: unknown }) => {
       const next = payload as PenalStartPayload;
@@ -322,6 +326,14 @@ function PenalView({ matchId, ranked = false, onResult, serverPenal = null }: Pe
           // 10.8/10.12: marcador + audio por perspectiva + tablero (idempotente por penalty_id).
           applyResult(payload as PenalResultPayload);
         })
+        // El server avisa cuándo abre el próximo penal de este partido → se lo pide EXACTO en ese instante.
+        .on("broadcast", { event: "penal:next" }, ({ payload }) => {
+          const p = payload as PenalNextPayload;
+          if (nextTimer) clearTimeout(nextTimer);
+          nextTimer = setTimeout(() => {
+            fire(supabase.rpc("open_next_round", { p_tournament: tournamentId }), "open_next_round");
+          }, remainingMs(p.open_at, clockOffset(p.server_now)));
+        })
         .subscribe((status) => {
           if (!active || channel !== ch) return; // un canal ya descartado no decide nada
           if (status === "SUBSCRIBED") {
@@ -374,10 +386,11 @@ function PenalView({ matchId, ranked = false, onResult, serverPenal = null }: Pe
       aliveRef.current = false;
       subscription.unsubscribe();
       if (retryTimer) clearTimeout(retryTimer);
+      if (nextTimer) clearTimeout(nextTimer);
       if (channel) void supabase.removeChannel(channel);
       channel = null;
     };
-  }, [supabase, matchId, applyResult, adoptPhase, hydrate]);
+  }, [supabase, matchId, tournamentId, applyResult, adoptPhase, hydrate]);
 
   // Watchdog del cliente (feedback 4 F): si el partido no avanza cuando debería —sin `penal:start` pasado
   // el hueco entre penales + 3 s, o sin resultado 3 s después del deadline— rehidrata y pokea al server
