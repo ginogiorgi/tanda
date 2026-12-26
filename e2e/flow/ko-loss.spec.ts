@@ -4,7 +4,8 @@ import { answerCorrectUntil, assertLocalSupabase, enterAsGuest, openPlay } from 
 /**
  * P5 (feedback 2): derrota en eliminatoria. Gana los grupos acertando, en el primer partido de KO
  * erra a propósito → los CRUCES (bracket con la ronda nueva) aparecen ANTES del resumen; el resumen
- * ofrece "Ver cómo sigue" (torneo en juego) → espectador con la cinta → "Ver mi resultado" vuelve.
+ * ofrece ver el cuadro → espectador con la cinta, y ahí se queda aunque los bots terminen el torneo en un
+ * segundo (Gino, 25/12: te echaba solo) → "Volver" muestra el resumen otra vez.
  * Lento (~6 min, penales de 10 s reales): `E2E_SLOW=1 pnpm test:e2e:flow ko-loss`.
  */
 
@@ -35,7 +36,7 @@ test("invitado → pierde en KO → cruces → resumen → ver cómo sigue", asy
 
   await test.step("resumen: tres acciones del mismo alto → espectador → volver", async () => {
     const actions = page.getByTestId("result-actions");
-    const spectate = actions.getByRole("button", { name: "Ver cómo sigue" });
+    const spectate = actions.getByRole("button", { name: /^Ver cómo (sigue|terminó)$/ });
     await expect(spectate).toBeVisible();
     const hs = await Promise.all(
       [actions.getByRole("button", { name: "Jugar de nuevo" }), spectate, actions.getByRole("link", { name: "Volver al inicio" })].map(
@@ -44,8 +45,13 @@ test("invitado → pierde en KO → cruces → resumen → ver cómo sigue", asy
     );
     expect(new Set(hs).size).toBe(1);
     await spectate.click();
-    await expect(page.getByTestId("spectator-banner")).toContainText(/Estás mirando · quedaste afuera en/);
-    await page.getByRole("button", { name: "Ver mi resultado" }).click();
+    const banner = page.getByTestId("spectator-banner");
+    await expect(banner).toContainText(/(Estás mirando|Terminó el torneo) · quedaste afuera en/);
+    // Más de un refresco del cuadro (5 s): sin tocar nada, sigo acá.
+    await page.waitForTimeout(12_000);
+    await expect(view).toHaveAttribute("data-view", "spectator");
+    await expect(banner).toBeVisible();
+    await page.getByRole("button", { name: "Volver" }).click();
     await expect(page.getByText(/^Eliminado en /)).toBeVisible();
   });
 

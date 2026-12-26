@@ -8,7 +8,6 @@ const base: FlowFacts = {
   penalActive: false,
   revealExpired: true,
   me: { hasTeam: true, eliminatedPhase: null, placement: null },
-  tournamentFinished: false,
   nextRoundReady: false,
   crossingsElapsed: false,
   championElapsed: false,
@@ -54,11 +53,10 @@ describe("flujo del torneo", () => {
     expect(v({ ...out(null, 1), championElapsed: true })).toBe("summary");
   });
 
-  it("Ver cómo sigue → espectador; Ver mi resultado → resumen; fin del torneo → resumen", () => {
+  it("Ver cómo sigue → espectador hasta tocar Volver, aunque el torneo ya haya terminado", () => {
     const done = { ...out("quarters"), crossingsElapsed: true, nextRoundReady: true };
     expect(v({ ...done, spectating: true })).toBe("spectator");
     expect(v({ ...done, spectating: false })).toBe("summary");
-    expect(v({ ...done, spectating: true, tournamentFinished: true })).toBe("summary");
   });
 
   it("ningún estado queda sin salida (todas las combinaciones llegan a una vista conocida)", () => {

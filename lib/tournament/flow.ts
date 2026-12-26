@@ -5,8 +5,9 @@
  * los HECHOS (datos del server + relojes ya vencidos) y devuelve la vista. TournamentLive solo la pinta.
  *
  *   REVEAL → BRACKET ⇄ PENAL → (fin de partido) → BRACKET (gané) | CRUCES (perdí) | CAMPEÓN (gané la final)
- *   CRUCES → RESUMEN · CAMPEÓN → RESUMEN · RESUMEN ⇄ ESPECTADOR ("Ver cómo sigue" / "Ver mi resultado")
- *   ESPECTADOR → RESUMEN cuando termina el torneo.
+ *   CRUCES → RESUMEN · CAMPEÓN → RESUMEN · RESUMEN ⇄ ESPECTADOR ("Ver cómo sigue" / "Volver")
+ *   Del ESPECTADOR se sale SOLO tocando "Volver" (Gino, 25/12): contra bots, lo que queda del torneo se
+ *   simula en un segundo, y volver al resumen al terminar te echaba de la pantalla apenas entrabas.
  */
 import type { MatchPhase } from "@/lib/realtime/score";
 
@@ -34,14 +35,13 @@ export interface FlowFacts {
   penalActive: boolean;
   revealExpired: boolean;
   me: { hasTeam: boolean; eliminatedPhase: MatchPhase | null; placement: number | null } | null;
-  tournamentFinished: boolean;
   /** Ya existen los partidos de la ronda siguiente a la mía (o no hay ronda siguiente). */
   nextRoundReady: boolean;
   /** Pasaron ≥ CROSSINGS_MIN_MS desde que quedé afuera. */
   crossingsElapsed: boolean;
   /** Pasaron ≥ CHAMPION_MS desde que salí campeón. */
   championElapsed: boolean;
-  /** Elegí "Ver cómo sigue" desde el resumen. */
+  /** Elegí "Ver cómo sigue" desde el resumen y todavía no toqué "Volver". */
   spectating: boolean;
 }
 
@@ -59,7 +59,7 @@ export function tournamentView(f: FlowFacts): TournamentView {
   }
 
   if (f.me?.placement === 1) return f.championElapsed ? "summary" : "champion";
-  if (f.spectating) return f.tournamentFinished ? "summary" : "spectator";
+  if (f.spectating) return "spectator";
   // Afuera (KO, grupos, final o 3er puesto): ver cómo quedaron los cruces con la ronda nueva armada.
   return f.crossingsElapsed && f.nextRoundReady ? "summary" : "crossings";
 }

@@ -3,7 +3,7 @@
 /**
  * Resumen de fin de partido/torneo (8.6): se muestra cuando la corrida del jugador terminó
  * (eliminado o campeón). Marcador final del último partido + penal a penal + tu desenlace, con
- * acciones de `ResultActions` (P5): Jugar de nuevo (quick_play) / Ver cómo sigue (si el torneo sigue) /
+ * acciones de `ResultActions` (P5): Jugar de nuevo (quick_play) / Ver cómo sigue (o "cómo terminó") /
  * Volver al inicio, y la invitación a crear cuenta para el invitado.
  */
 
@@ -55,7 +55,7 @@ export function RunSummary({
   snapshot: BracketSnapshot;
   myParticipantId: string | null;
   isGuest: boolean;
-  /** "Ver cómo sigue": solo mientras el torneo está en juego (si no, el botón no aparece). */
+  /** Abre el cuadro del torneo. El campeón no lo recibe: ya lo vio entero. */
   onSpectate?: () => void;
 }) {
   const router = useNav();
@@ -100,7 +100,7 @@ export function RunSummary({
   );
   const home: ResultAction = { label: "Volver al inicio", href: "/" };
   const secondary: [ResultAction] | [ResultAction, ResultAction] = onSpectate
-    ? [{ label: "Ver cómo sigue", onClick: onSpectate }, home]
+    ? [{ label: snapshot.current_phase === "finished" ? "Ver cómo terminó" : "Ver cómo sigue", onClick: onSpectate }, home]
     : [home];
 
   async function playAgain() {
