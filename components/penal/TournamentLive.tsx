@@ -35,6 +35,7 @@ import {
 import { usePreload3D } from "@/components/penal/usePreload3D";
 import { useActiveMatch } from "@/components/penal/useActiveMatch";
 import { Page } from "@/components/ui/Page";
+import { ScreenHeader } from "@/components/ui/ScreenHeader";
 import { Confetti } from "@/components/penal/Confetti";
 import { getMode, phaseInText } from "@/lib/modes";
 import {
@@ -185,7 +186,6 @@ export function TournamentLive({
     penalActive: showPenal && currentMatchId != null,
     revealExpired,
     me: me ? { hasTeam: me.team_name != null, eliminatedPhase: me.eliminated_phase, placement: me.placement } : null,
-    tournamentFinished: finished,
     nextRoundReady: nextRoundReady(
       me?.eliminated_phase ?? null,
       snapshot?.matches.map((m) => m.phase) ?? [],
@@ -266,7 +266,7 @@ export function TournamentLive({
           snapshot={snapshot}
           myParticipantId={snapshot.my_participant_id}
           isGuest={isGuest}
-          onSpectate={finished ? undefined : () => setSpectating(true)}
+          onSpectate={championNow ? undefined : () => setSpectating(true)}
         />
       </Page>
     );
@@ -274,36 +274,38 @@ export function TournamentLive({
 
   if (view === "spectator") {
     return (
-      <Page width="wide" center>
-        <div
-          data-testid="spectator-banner"
-          className="fade-in relative z-10 flex flex-wrap items-center justify-center gap-3 rounded-md border-2 border-ink bg-bg-elevated px-4 py-2 text-sm font-semibold text-fg shadow-card"
-        >
-          <span>
-            Estás mirando · quedaste afuera en{" "}
+      <>
+        <ScreenHeader
+          title={finished ? "Cómo terminó" : "Cómo sigue"}
+          onBack={() => setSpectating(false)}
+          backLabel="Volver"
+        />
+        <Page width="wide" center>
+          <p
+            data-testid="spectator-banner"
+            className="fade-in relative z-10 rounded-md border-2 border-ink bg-bg-elevated px-4 py-2 text-center text-sm font-semibold text-fg shadow-card"
+          >
+            {finished ? "Terminó el torneo" : "Estás mirando"} · quedaste afuera en{" "}
             {me?.eliminated_phase ? phaseInText(mode, me.eliminated_phase) : "el torneo"}
-          </span>
-          <Button type="button" variant="outline" size="sm" onClick={() => setSpectating(false)}>
-            Ver mi resultado
-          </Button>
-        </div>
-        <span hidden data-testid="tournament-view" data-view={view} />
-        <Bracket view={buildBracketView(snapshot, live)} />
-      </Page>
+          </p>
+          <span hidden data-testid="tournament-view" data-view={view} />
+          <Bracket view={buildBracketView(snapshot, live)} />
+        </Page>
+      </>
     );
   }
 
   // "crossings" (quedé afuera: cuadro con la ronda nueva armada) y "bracket" (sigo en carrera).
   return (
     <Page width="wide" center>
-      {/* B5.2: mi tanda resolvió pero la ronda sigue (otros humanos terminando) → aviso de espera sobre
-          el bracket. No en la presentación inicial (everPlayed=false) ni en los cruces. */}
+      {/* B5.2: mi tanda ya resolvió y falta que se arme mi próximo partido → aviso de espera sobre el
+          bracket. No en la presentación inicial (everPlayed=false) ni en los cruces. */}
       {everPlayed && view === "bracket" && (
         <div className="fade-in relative z-10 flex items-center gap-2 rounded-full border border-border bg-bg-elevated/80 px-4 py-1.5 text-xs font-medium text-fg-muted backdrop-blur-sm">
           <span className="flex gap-1" aria-hidden>
             <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-brand" />
           </span>
-          Esperando que todos terminen su tanda…
+          Esperando a tu oponente…
         </div>
       )}
       <span hidden data-testid="tournament-view" data-view={view} />

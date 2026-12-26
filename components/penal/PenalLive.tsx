@@ -749,7 +749,7 @@ function PenalView({ matchId, tournamentId, ranked = false, onResult, serverPena
       {/* 10.11: confirmación de que tu respuesta quedó fija + el segundo exacto. */}
       {answered && !locked && answeredAtSec != null && (
         <p className="text-center text-xs text-fg-subtle">
-          Respondiste a los {answeredAtSec.toFixed(1)}s · esperando el resto
+          Respondiste a los {answeredAtSec.toFixed(1)}s · esperando a tu oponente
         </p>
       )}
 

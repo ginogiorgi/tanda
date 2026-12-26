@@ -1,11 +1,13 @@
 # TODO — TANDA ⚽
 
-## Now (2026-12-24)
-- Live: Tanda 2.0 + #6 (false `tick_error` mails, penalty draw) + #7 (question bank: 99 repeats retired, difficulty, `related`) + #8 (minor/patch libs; Next 16.5 weighs +1.6 KB gz per route → budget raised on 6 routes; `three` 0.188, supabase CLI, @types/node 26 left out).
-- Error mails reviewed 24/12: `tick_error` ×4 fixed in #6, `round_stall` fixed 26/11. Nothing else.
-- Phone cost measured 24/12: pitch background 0 repaints, 0.2 % of a core; penalty 3D draws only during the kick. Nothing to change.
-- Load 24/12 (20 players, local): 0 failures; gap between penalties p50 9.23 s with the shared clock → 4.16 s with the per-match clock.
-- Per-match clock (Gino OK 24/12): `20261224000003_match_clock.sql` + client `penal:next`. DB first, then client; matches share a question only when they open together.
+## Now (2026-12-26)
+- Live: Tanda 2.0 + #6 (false `tick_error` mails, penalty draw) + #7 (question bank, `related`) + #8 (libs; Next 16.5) + #9 (per-match clock: DB `20261224000003_match_clock.sql` first, then client `penal:next`) + #10 (Sentry org/project names, `too_early` not reported).
+- Gino 25/12, branch `fix/esperar-oponente-y-volver`:
+  - waiting text = "Esperando a tu oponente…" (the server still waits for the whole matchday between rounds; wording is his).
+  - knocked out → "Ver cómo sigue/terminó" stays on the tree until "Volver", even if the cup ends (bots-only cups finish in a second). `tournamentView` = `spectating` wins over everything but playing; `TournamentLive.test.tsx` covers it.
+  - finished tree uses full width (tablet was cut at quarter finals). `/partido` +1.6 KB gz (shared `ScreenHeader`) → budget 254 → 256.
+- Load 24/12 (20 players, local): 0 failures; gap between penalties p50 9.23 s shared clock → 4.16 s per-match clock.
+- `next dev` adds an "agent-upgrade" block to `AGENTS.md` by itself: not wanted, `git checkout AGENTS.md`.
 - Verify: `~/.claude/bin/check`, then "Run / test / deploy".
 
 ## Feedback 4 — DONE (22/11)

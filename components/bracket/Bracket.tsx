@@ -307,7 +307,7 @@ export function Bracket({ view }: { view: BracketView }) {
   // Campeón coronado → banner (la pantalla dedicada de campeón es RunSummary).
   if (view.champion) {
     return (
-      <div className="fade-in relative z-10 flex w-full max-w-md flex-col items-center gap-4">
+      <div className="fade-in relative z-10 flex w-full flex-col items-center gap-4">
         <div className="flex flex-col items-center gap-1 text-center">
           <span className="text-4xl">🏆</span>
           <TeamMark flag={view.champion.flag} crest={view.champion.crest} name={view.champion.team_name} className="h-8" />

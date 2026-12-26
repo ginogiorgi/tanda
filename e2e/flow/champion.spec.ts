@@ -34,13 +34,13 @@ test("invitado → torneo completo → campeón", async ({ page }) => {
     await expect(page.getByText("¡Campeón!", { exact: true })).toBeVisible();
     await expect(page.getByRole("button", { name: "Jugar de nuevo" })).toBeVisible();
     await expect(page.getByRole("link", { name: /creá tu cuenta/i })).toBeVisible();
-    // P5: acciones del mismo alto; torneo terminado → sin "Ver cómo sigue".
+    // P5: acciones del mismo alto; el campeón ya vio todo el cuadro → sin "Ver cómo…".
     const actions = page.getByTestId("result-actions");
     const play = await actions.getByRole("button", { name: "Jugar de nuevo" }).boundingBox();
     const home = await actions.getByRole("link", { name: "Volver al inicio" }).boundingBox();
     expect(play?.height).toBeGreaterThan(0);
     expect(Math.abs((home?.height ?? 0) - (play?.height ?? 0))).toBeLessThan(0.5); // subpíxel
-    await expect(actions.getByRole("button", { name: "Ver cómo sigue" })).toHaveCount(0);
+    await expect(actions.getByRole("button", { name: /^Ver cómo/ })).toHaveCount(0);
     // Feedback 3 #6: los papelitos son FONDO — sobre el título y los botones, lo primero no es un papelito.
     await expect(page.getByTestId("confetti")).toHaveCount(1);
     await page.waitForTimeout(3500); // termina el vuelo
