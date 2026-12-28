@@ -17,7 +17,7 @@ export function Footer({ className }: { className?: string }) {
       <p className="text-xs text-fg-subtle">
         Hecho por{" "}
         <a
-          href="https://www.pyrux.com.ar/es/creator/gino-ruben-giorgi"
+          href="https://www.pyrux.com.ar/es/gino-giorgi"
           target="_blank"
           rel="noopener noreferrer"
           className="font-semibold text-pyrux-ink underline-offset-2 hover:underline"
