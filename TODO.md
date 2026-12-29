@@ -1,12 +1,13 @@
 # TODO — TANDA ⚽
 
-## Now (2026-12-26)
-- Live: Tanda 2.0 + #6 (false `tick_error` mails, penalty draw) + #7 (question bank, `related`) + #8 (libs; Next 16.5) + #9 (per-match clock: DB `20261224000003_match_clock.sql` first, then client `penal:next`) + #10 (Sentry org/project names, `too_early` not reported).
-- Gino 25/12, branch `fix/esperar-oponente-y-volver`:
+## Now (2026-12-29)
+- Live: Tanda 2.0 + #6 (false `tick_error` mails, penalty draw) + #7 (question bank, `related`) + #8 (libs; Next 16.5) + #9 (per-match clock: DB `20261224000003_match_clock.sql` first, then client `penal:next`) + #10 (Sentry org/project names, `too_early` not reported) + #11 (below) + #12 (footer link).
+- Gino 25/12, live (#11):
   - waiting text = "Esperando a tu oponente…" (the server still waits for the whole matchday between rounds; wording is his).
   - knocked out → "Ver cómo sigue/terminó" stays on the tree until "Volver", even if the cup ends (bots-only cups finish in a second). `tournamentView` = `spectating` wins over everything but playing; `TournamentLive.test.tsx` covers it.
   - finished tree uses full width (tablet was cut at quarter finals). `/partido` +1.6 KB gz (shared `ScreenHeader`) → budget 254 → 256.
 - Load 24/12 (20 players, local): 0 failures; gap between penalties p50 9.23 s shared clock → 4.16 s per-match clock.
+- CI red on slow runners (4 of the last 6 failures): `e2e/flow/game.spec.ts` now ends the match when the scoreboard is back to zero, not after 3 s of silence; gaps there 4.3–5.9 s, cap 7 s. Exact value: `reveal_gaps.test.ts`.
 - `next dev` adds an "agent-upgrade" block to `AGENTS.md` by itself: not wanted, `git checkout AGENTS.md`.
 - Verify: `~/.claude/bin/check`, then "Run / test / deploy".
 
