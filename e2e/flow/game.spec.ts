@@ -11,8 +11,11 @@ import { assertLayout, VIEWPORTS } from "../_layout";
 
 test.beforeAll(assertLocalSupabase);
 
-/** Línea de tiempo del penal en el DOM (instante de cada transición): jugada sin cartel, cartel, pregunta. */
-type Ev = { at: number; kind: "playing" | "card" | "card-end" | "question" };
+/**
+ * Línea de tiempo del penal en el DOM (instante de cada transición): jugada sin cartel, cartel, pregunta.
+ * `played` (solo en la pregunta) = penales ya resueltos en el tablero; 0 después de un cartel = empezó otro partido.
+ */
+type Ev = { at: number; kind: "playing" | "card" | "card-end" | "question"; played?: number };
 declare global {
   interface Window {
     __penalEvents?: Ev[];
@@ -34,7 +37,10 @@ test("invitado → sala → partido → penal resuelto", async ({ page }) => {
       if (now.playing && !state.playing) evs.push({ at, kind: "playing" });
       if (now.card && !state.card) evs.push({ at, kind: "card" });
       if (!now.card && state.card) evs.push({ at, kind: "card-end" });
-      if (now.question && !state.question) evs.push({ at, kind: "question" });
+      if (now.question && !state.question) {
+        const played = document.querySelectorAll('[data-dot="scored"], [data-dot="missed"]').length;
+        evs.push({ at, kind: "question", played });
+      }
       state = now;
     };
     new MutationObserver(check).observe(document, { subtree: true, childList: true });
@@ -136,18 +142,16 @@ test("invitado → sala → partido → penal resuelto", async ({ page }) => {
   });
 
   await test.step("revelado y huecos con reloj real: jugada sin cartel → cartel ≥2,4 s → próximo penal", async () => {
-    // Se espera al fin del primer partido de grupos: un cartel que se va y nada en los 3 s siguientes. Se busca en la
-    // historia y no en el último evento: el partido que sigue arranca a los ~4 s y un poll lento se perdía ese hueco.
-    // Lo que venga después de ese corte es de otro partido y no se mide.
+    // Se espera al fin del primer partido de grupos = la primera pregunta con el tablero en cero después de un cartel.
+    // (Antes: 3 s sin nada después de un cartel. En un runner lento ese silencio se achica, se juntaban dos partidos y el
+    // descanso entre ellos, 8,3 s, se contaba como pausa.) Lo que venga después de ese corte no se mide.
     const firstMatch = () =>
       page.evaluate(() => {
         const all = window.__penalEvents ?? [];
-        const end = all.findIndex((e, i) => {
-          if (e.kind !== "card-end") return false;
-          const nextAt = all[i + 1]?.at ?? performance.timeOrigin + performance.now();
-          return nextAt - e.at > 3000 && all.slice(0, i).filter((x) => x.kind === "card").length >= 2;
-        });
-        return end === -1 ? null : all.slice(0, end + 1);
+        const next = all.findIndex(
+          (e, i) => e.kind === "question" && e.played === 0 && all.slice(0, i).some((x) => x.kind === "card-end"),
+        );
+        return next === -1 ? null : all.slice(0, next);
       });
     await expect.poll(async () => (await firstMatch()) !== null, { timeout: 200_000, intervals: [1000] }).toBe(true);
     const evs = (await firstMatch()) ?? [];
@@ -177,14 +181,14 @@ test("invitado → sala → partido → penal resuelto", async ({ page }) => {
     });
     // El cartel aparece recién cuando la jugada terminó (~1,6 s), nunca con la pelota en vuelo.
     for (const d of reveals) expect(d).toBeGreaterThanOrEqual(1500);
-    // Resultado → próximo penal = betweenPenalsS (4,1 s) ± 1 s (incluye el ≤1 s del cron). El runner de CI, más lento,
-    // suma ~1 s observado desde el cliente (medido 20/11: 5,0–5,2 s) → ± 1,5 s ahí. Un hueco de 10 s falla igual.
+    // Resultado → próximo penal = betweenPenalsS (4,1 s) + ≤1 s del cron. Una máquina lenta solo suma demora (CI, 24–28/12:
+    // 29 huecos de 4,3 a 5,9 s) → el hueco más corto es el que muestra el diseño, y ninguno puede acercarse a los ~9 s de un
+    // reloj compartido o un aviso perdido. El valor exacto lo mide `supabase/tests/reveal_gaps.test.ts` en la base.
     const slack = process.env.CI ? 1500 : 1000;
     expect(gaps.length).toBeGreaterThanOrEqual(1);
-    for (const d of gaps) {
-      expect(d).toBeGreaterThanOrEqual(4100 - slack);
-      expect(d).toBeLessThanOrEqual(4100 + slack);
-    }
+    for (const d of gaps) expect(d).toBeGreaterThanOrEqual(4100 - slack);
+    expect(Math.min(...gaps)).toBeLessThanOrEqual(4100 + slack);
+    expect(Math.max(...gaps)).toBeLessThanOrEqual(7000);
   });
 
   expect(errors).toEqual([]);
