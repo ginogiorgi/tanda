@@ -1,7 +1,7 @@
 # TODO — TANDA ⚽
 
-## Now (2026-12-29)
-- Live: Tanda 2.0 + #6 (false `tick_error` mails, penalty draw) + #7 (question bank, `related`) + #8 (libs; Next 16.5) + #9 (per-match clock: DB `20261224000003_match_clock.sql` first, then client `penal:next`) + #10 (Sentry org/project names, `too_early` not reported) + #11 (below) + #12 (footer link).
+## Now (2026-12-31)
+- Live: Tanda 2.0 + #6 (false `tick_error` mails, penalty draw) + #7 (question bank, `related`) + #8 (libs; Next 16.5) + #9 (per-match clock: DB `20261224000003_match_clock.sql` first, then client `penal:next`) + #10 (Sentry org/project names, `too_early` not reported) + #11 (below) + #12 (footer link) + libraries up to date 2026-12-31 (Dependabot, grouped weekly).
 - Gino 25/12, live (#11):
   - waiting text = "Esperando a tu oponente…" (the server still waits for the whole matchday between rounds; wording is his).
   - knocked out → "Ver cómo sigue/terminó" stays on the tree until "Volver", even if the cup ends (bots-only cups finish in a second). `tournamentView` = `spectating` wins over everything but playing; `TournamentLive.test.tsx` covers it.
